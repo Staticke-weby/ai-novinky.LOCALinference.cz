@@ -1,0 +1,16 @@
+# 1y7x3a3
+**H3-Motion-Context 0.8 přináší Chain Upscale**
+
+r/StableDiffusion · u/Sad_Berry_4621 · 28. listopadu 2026, 22:28 · 429 bodů / 85 komentářů · [diskuse](https://www.reddit.com/r/StableDiffusion/comments/1y7x3a3/)
+
+V prostředí ComfyUI vyšla verze 0.8 nástroje H3-Motion-Context pro řetězení videa z modelu MiniMax H3, kterou autor označuje za dosud největší aktualizaci. Hlavní novinkou je Chain Upscale: řetěz se nejprve vyrobí v rozlišení, které grafická karta zvládne, a pak se upscaleuje jako celek tak, aby spoje mezi klipy zůstaly uzavřené. Ke spuštění přiloženého workflow jsou potřeba vlastní nody ze dvou repozitářů na GitHubu.
+
+Princip je v tom, že samostatný upscale každého klipu každý spoj znovu otevře, protože si vymyslí vlastní jemné detaily. Nový postup proto každý klip zjemňuje s hotovým upscalem předchozího klipu uzamčeným v jeho začátku, takže se kresba přenáší rovnou přes střih. Dekódování jde přímo na disk, takže se čtyřnásobný klip nemusí vejít do paměti, což má pomoci i uživatelům se slabší kartou, hotové video se pak spojí pouhým kopírováním klipů bez nového překódování. Autor jako důkaz uvádí testovací řetěz ze šesti klipů o délce čtyřicet sekund, po dvojnásobném zvětšení prý spoje nenašel on ani Roycho při společném streamu. K tomu přibyl zamaskovaný přesah bez probliknutí jasu na spoji, vypuštění posledních lehce degradovaných snímků H3 a několik menších nodů na dekódování, úsporný přesah a nastavení šumu.
+
+Diskuse se nejvíc točí kolem toho, že je to celé zdarma. u/PinComplete8515 děkuje, že to lidé dávají komunitě a ne za paywall, u/StrawberryMost2093 oceňuje, kolik práce autor odvádí bez placení, a ještě chválí vtipný skeč ve videu. Nejvýraznější chválu napsal u/ShutUpYoureWrong_: pokud to funguje, jak je popsáno, lidé s téměř jakýmkoli hardwarem teď mohou dělat dlouhá plynulá videa ve 4K s téměř žádnou degradací, což by měl být jeden z nejlépe hodnocených příspěvků v historii subredditu. Sám se prý těší, až to vyzkouší na staré sestavě s kartou 3080, což o sobě prý ještě nikdy u ničeho neřekl.
+
+Druhá linka vlákna řeší samotné video. u/LongLiveLettuce to shrnuje lakonicky, že vidí klaunskou holku a dává hlas nahoru, u/TizocWarrior přiznává, že je tu jen kvůli ní. Několik lidí se směje hlášce o vydechnutí čerstvého vzduchu, která v klipu zazní. u/Saucermote si naopak rýpne, že Minimax asi nepochopil, že Vader nosí masku a neměla by mu pod ní jezdit ústa.
+
+Vedle nadšení se ozývají i začátečníci a praktické potíže. u/DefloN92 se před stažením ptá, jestli je to nekonečné špagetové zapojení nodů, do kterého se jako nováček nechce pouštět, u/Independent-Frequent žádá verzi pro pětileté a ptá se, jestli jde o prodlužovač videa. u/MastMaithun si ujasňuje postup, tedy že se nejprve vyrobí klipy z jednotlivých promptů a pak se jejich latenty pošlou do upscalu, z něhož vypadne jediné video. Na opačném konci stojí u/Dogluvr2905 s dlouhou chybovou hláškou o chybějícím upscale modelu a neplatných vstupech po aktualizaci ComfyUI a u/Upstairs-Share-5589, který balíček po vlastních problémech rovnou smazal.
+
+Pro běžného diváka je pointa prostá: dlouhé video ve vysokém rozlišení už nemusí znamenat špičkovou kartu, stačí chytré navázání klipů.

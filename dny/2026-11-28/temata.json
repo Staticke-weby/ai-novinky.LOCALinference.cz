@@ -1,0 +1,345 @@
+{
+ "date": "2026-11-28",
+ "clanky": 40,
+ "temata": [
+  {
+   "title": "Tim Sweeney tvrdí, že singularita už nastala",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y7k5lv"
+   }
+  },
+  {
+   "title": "Projekt Heretic končí, autor archivoval repozitář",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1y7k1gb",
+    "hn": "50676672"
+   }
+  },
+  {
+   "title": "Anthropic popírá sabotáž Claude, ale přiznává skryté limity",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1y7ged8",
+    "hn": "50676390"
+   }
+  },
+  {
+   "title": "DeepCrossAttention: stejná kvalita modelu až třikrát rychleji",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50672565"
+   }
+  },
+  {
+   "title": "Na Hugging Face našli GGUF modely se skrytým malwarem",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1y7fupb",
+    "hn": "50676752"
+   }
+  },
+  {
+   "title": "Knuth vyhlásil moratorium na hlášení chyb, nestíhá kvůli LLM",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50674452"
+   }
+  },
+  {
+   "title": "Běžného člověka nezajímá důkaz Riemannovy hypotézy",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y7e90c"
+   }
+  },
+  {
+   "title": "Google vydal průvodce fine-tuningem modelů Gemma",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y7kwv7"
+   }
+  },
+  {
+   "title": "AI asistent slíbil odklad nájmu, nájemnice přišla o bydlení",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50673521"
+   }
+  },
+  {
+   "title": "Na MacBooku rozjel 40 linuxových desktopů pro Claude",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y7gwr0"
+   }
+  },
+  {
+   "title": "Závod o AI není nevyhnutelný",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50680085"
+   }
+  },
+  {
+   "title": "H3-Motion-Context 0.8 přináší Chain Upscale",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y7x3a3"
+   }
+  },
+  {
+   "title": "Physics Breakthrough Simulator: satira na AI fyzikální objevy",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50678273"
+   }
+  },
+  {
+   "title": "Prolomila AI internetové šifrování? Nature tlumí spekulace",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y79x58"
+   }
+  },
+  {
+   "title": "AffrescoUI: aplikace v Clojure, které uživatel mění přes AI",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50677861"
+   }
+  },
+  {
+   "title": "Co všechno Claude umí? Lidé sdílejí nečekané případy",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y7o9gy"
+   }
+  },
+  {
+   "title": "Jazykové modely jako komprese: co říká papír z ICLR",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50681474"
+   }
+  },
+  {
+   "title": "Na X se objevily automatizované anti-AI účty",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y7ieha"
+   }
+  },
+  {
+   "title": "Vogelsovy predikce pro rok 2027: AI, robotika a biopočítání",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50681878"
+   }
+  },
+  {
+   "title": "Automechanik postavil s Claudem dashboard pro rodinu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y79evf"
+   }
+  },
+  {
+   "title": "Bankrot Character.ai: aukce 21 milionů soukromých konverzací",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50681538"
+   }
+  },
+  {
+   "title": "79 procent AI GPU je podle videa nevyužitých",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y7uje9"
+   }
+  },
+  {
+   "title": "AI není tak nebezpečná, nebezpečné jsou firmy za ní",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50678186"
+   }
+  },
+  {
+   "title": "AI hračka se z ničeho nic přepnula do mandarínštiny",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y7b3yh"
+   }
+  },
+  {
+   "title": "Když AI vezme všechnu práci, kdo bude nakupovat?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50679023"
+   }
+  },
+  {
+   "title": "V100 má díky modu vyšší propustnost než RTX 3090",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y7fmxq"
+   }
+  },
+  {
+   "title": "AI navržený LTE modem funguje, zvládá hovory i SMS",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50677822"
+   }
+  },
+  {
+   "title": "Aschenbrenner slibuje zkázu i bilionové bohatství",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y7r2lk"
+   }
+  },
+  {
+   "title": "Qwen3.5-2B běží v prohlížeči díky 76KB WebAssembly enginu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50673018"
+   }
+  },
+  {
+   "title": "Jak chtějí Anthropic a OpenAI dlouhodobě porazit Google?",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y7seya"
+   }
+  },
+  {
+   "title": "Fleetlayer propojuje agenty na více strojích a účtech",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50675831"
+   }
+  },
+  {
+   "title": "AIBrushManga kreslí manga tahy pomocí LLM, ne difuze",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y788my"
+   }
+  },
+  {
+   "title": "Pippin: zprávy agentům z telefonu přes QR a šifrovaný pokoj",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50680411"
+   }
+  },
+  {
+   "title": "OpenAI přiznalo chybu: limity GPT-6.2 přijdou dřív",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y7oe8v"
+   }
+  },
+  {
+   "title": "Agent v Pythonu maluje scény anime z 90. let",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50672829"
+   }
+  },
+  {
+   "title": "Experiment: Gemini zaplnilo místnost tím, co o vás ví",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y7t9wi"
+   }
+  },
+  {
+   "title": "AI klonuje GTA 6 pro PC dřív, než vyjde oficiálně",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50676233"
+   }
+  }
+ ]
+}

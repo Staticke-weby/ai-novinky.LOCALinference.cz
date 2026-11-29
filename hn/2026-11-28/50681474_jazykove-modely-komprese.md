@@ -1,0 +1,16 @@
+# 50681474
+**Jazykové modely jako komprese: co říká papír z ICLR**
+
+Hacker News · gmays · 28. listopadu 2026, 21:03 · 89 bodů / 17 komentářů · [diskuse](https://news.ycombinator.com/item?id=50681474)
+
+Myšlenka, že trénování jazykového modelu je v podstatě budování kompresního slovníku a předpovídání dalšího slova je forma komprese, se na Hacker News vrátila přes konferenční papír Language Modeling Is Compression z ICLR 2024. Jeho základní teze zní, že predikce a komprese jsou dvě strany téže mince, a trénink modelu je pak hledání co nejúspornějšího slovníku pro svět textu, kódu i dalších sekvencí.
+
+Nejživější ohlas vyvolala historická vsuvka uživatele cyanydeez: rané pokusy se zipem prý předpověděly poměry komprese napříč jazykovými rodinami, protože dynamická komprese používá slovníky a sdílený slovník komprimuje lépe. Čím bližší si jazyky jsou, tím vyšší poměr sdílejí, a trénink velké jazykové modely v tomto čtení jen opakuje ve velkém. Na to navazuje uživatel devindotcom s postřehem, že model naučený na jednom jazyce funguje i na druhém tím lépe, čím podobnější mají pravidla, a úložiště i kód jsou pak jen další strojově čitelný jazyk s předvídatelnými vztahy mezi slovy.
+
+Společným jmenovatelem vlákna se stala třídílná série 3Blue1Brown o kompresi a inteligenci, kterou doporučují hned dva diskutující. Uživatel dtf si všímá, že čerstvý blog OpenAI o perplexitě a inteligenci používá slova kompresor a komprese hned čtyřikrát, a uživatel serioussecurity dodává, že perplexita a křížová entropie se v učebnicích běžně chápou jako kompresní míry. Uživatel Joel_Mckay k tomu přidává knihu o daty řízené vědě a poznámku, že slovo inteligence je nepřesné a model nemusí překročit žádný práh, aby uživatelům pomohl, nebo naopak způsobil škodu.
+
+Filozofická linka řeší, kde metafora končí. Uživatel delichon se ptá, zda není každá inteligence kompresí, když i vzorec nebo výrok o chuti pizzy shrnuje nespočet jevů do krátké věty a Einstein je jejím avatarem právě díky zkratkám typu ekvivalence hmoty a energie. Uživatel PowerElectronix oponuje rozlišením, že moudrost je komprese a inteligence je schopnost razit nové cesty: dojdeš dlouhou úvahou k závěru a příště už tu vzdálenost urazíš v jediném kroku. Uživatel sigbottle souhlasí, že predikce je komprese, ale varuje, že v určitém bodě se analogie vyprazdňují jako antické disputace nebo jako darwinismus aplikovaný na všechno.
+
+Praktičtější námitky míří na měření a škálování. Uživatel augment_me popisuje zkušenost ze soutěží typu Hutter Prize nebo ARC-AGI-3, kde po letech drobných přírůstků přinesl skok osm megabajtů přetrénovaný malý transformer rychlý na procesoru a kde dnes rozhoduje hlavně to, kolik inference se vymáčkne z přiděleného hardwaru. Uživatel za_creature připomíná, že kompresní poměr se obvykle měří bez kódu dekompresoru, jinak by šlo cokoli smrsknout na nula bajtů schovaným blobem, a ptá se, zda lepší poměr sedmdesátimiliardového modelu proti PNG či FLAC neznamená buď zbytky schované ve vahách, nebo objev algoritmu, který by měl jít zapsat i bez vah. Uživatel zmmmmm dodává, že schopnosti se objevily až v mimořádném měřítku, což se těžko vysvětluje pouhým ukládáním, a uživatel gertlabs navrhuje čistší definici, že predikce je komprese plus simulace.
+
+Z vlákna tak zůstává obraz komprese jako mocné, ale ne všespasitelné metafory pro to, co jazykové modely dělají.

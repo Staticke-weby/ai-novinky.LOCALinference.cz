@@ -1,0 +1,16 @@
+# 50672565
+**DeepCrossAttention: stejná kvalita modelu až třikrát rychleji**
+
+Hacker News · ComputedCamp995 · 28. listopadu 2026, 00:06 · 604 bodů / 207 komentářů · [diskuse](https://news.ycombinator.com/item?id=50672565)
+
+Google Research představil architekturu DeepCrossAttention (DCA), která zobecňuje klasická reziduální spojení v transformeru. Místo prostého přičtení vstupu vrstvy k jejímu výstupu nechává každou vrstvu dynamicky vybírat a vážit výstupy všech předchozích vrstev pro každý token zvlášť. Podle Googlu díky tomu modely dosahují stejné kvality až třikrát rychleji s jen nepatrným nárůstem počtu parametrů. Práce vyšla na konferenci ICML 2025 a je dostupná jako arXiv 2502.06785.
+
+Blog přirovnává hlubokou síť ke hře na tichou poštu, kde se původní signál po desítkách vrstev rozmělní, protože prosté sčítání zachází se všemi předchozími reprezentacemi stejně. DCA to řeší dvěma mechanismy: dynamickým směrováním vrstev podle kontextu tokenu a hloubkovou cross-attention, která neporovnává tokeny mezi sebou, ale vrstvy pod sebou. Na benchmarcích LM1B a C4 tak stačilo 30 vrstev s DCA tam, kde klasický transformer potřeboval 42 vrstev pro perplexitu pod 14, samotný modul přidává méně než 0,2 % parametrů a krátké dotrénování už hotového modelu snížilo perplexitu o 0,19.
+
+Technická část diskuse se rychle stočila k tomu, že papír je z roku 2025, což jsou v letech strojového učení skoro věky. ACCount39 ho zařadil do dlouhé řady pokusů aplikovat pozornost do hloubky sítě a připomněl známější příbuznou metodu AttnRes. Hned několik lidí pak řešilo stejnou kombinaci: spojit hloubkovou pozornost se smyčkovanými transformery typu GLM-5.4, kde se stejné vrstvy procházejí opakovaně, a vytěžit tak ze stejných parametrů ještě víc. xiaogui917 k tomu ale přidal otazník, který rezonoval dál: zda zrychlení z tréninku přežije nasazení, kde o ceně rozhoduje spíš paměťová propustnost a KV cache než hrubý počet operací.
+
+Do toho zapadla poznámka uživatele Alpha3031, že nový model Inkling podle blogu používá oboje, tedy Block AttnRes i DCA s rozděleným Q/K/V, jen zatím chybí ablace ukazující přínos každé části zvlášť. Kolem data se mezitím rozjelo suché vtipkování, když octoberfranklin napsal jen „(2025)" a stavros se ptal, jestli to našli vytesané do kamenné desky. Vážnější přestřelku vyvolal serioussecurity tezí, že když to Google publikoval, tak to asi nepoužívá, na což dmd opáčil odkazem na „Attention is all you need" a phoamxxx dodal, že tajnůstkařením jsou pověstné spíš Anthropic a OpenAI.
+
+Nejdelší odbočka nakonec s architekturou souvisí jen volně a patří modelu Gemini Neon. spankalee napsal, že přemýšlí o zrušení předplatného Claude, protože Neon mu přijde srovnatelně dobrý, a přitom ho na rozdíl od Cloudova limitu nedokáže vyčerpat. Přidali se kardianos, pkulak nebo lp92 s historkami o přechodu od Claude po vydání Argonu a Neonu, chválou ceny i vysvětlování kódu. Protiváhu vnesl seizethecheese s daty z Agent Duel, podle nichž je Neon na úkol pomalejší než Opus 5.5 i Astra 6.2, a Overdrivr s opačnou zkušeností, že firemní kvótu pro Gemini spálil za dvě hodiny i bez náročné práce.
+
+Z článku tak zůstává hlavně příslib levnější cesty ke stejné kvalitě: nechat vrstvy, ať si samy řeknou, kterou minulost potřebují.

@@ -1,0 +1,16 @@
+# 50690687
+**Wideband: paušál za inferenci omezený rychlostí, ne tokeny**
+
+Hacker News · valliveeti · 29. listopadu 2026, 19:35 · 26 bodů / 34 komentářů · [diskuse](https://news.ycombinator.com/item?id=50690687)
+
+Autor valliveeti v rubrice Show HN představil Wideband, paušální přístup k inferenci, kde limitem není počet tokenů, ale rychlost. Služba zatím běží na vlastním full-stacku na Azure a nabízí jediný model, DeepSeek V4.1 Flash 1017. Cílí na věc, kterou běžná předplatná frontier modelů nedávají: plnohodnotný přístup přes API. Slibuje přitom, že vstupy ani odpovědi nepoužívá k trénování, po odeslání odpovědi je neuchovává a model nikdy nekvantuje.
+
+Odkazovaná stránka aplikace ukazuje, jak projekt zatím vypadá z pohledu zákazníka. Kapacita je momentálně plná, takže se zájemci zapisují na čekací listinu a na e-mail čekají, až se uvolní místo. Klíče k API začnou fungovat teprve po aktivaci placeného plánu, jméno klíče se přitom zobrazí jen jednou.
+
+Nejživější debata se točí kolem rychlosti a toho, co vlastně limit znamená. LoganDark se diví, že služba nabízí jen kolem stovky tokenů za sekundu, a raději by viděl lehce kvantovanou verzi běžící dvojnásobkem. Autor odpovídá, že při jeho cenách je ekonomicky mnohem schůdnější držet se pod stovkou než hnát se za dvoustovkou i za dvojnásobnou cenu, protože vyšší rychlost by si vyžádala limity znemožňující nepřetržité využití. Podobně to vidí karmakaze, kterému vadí, že titulek mluví o omezení rychlostí, ale teprve po hledání se ukáže, že jde o jeden souběžný stream na tarif za 25 dolarů měsíčně. Stěžuje si také, že u pronajatých modelů je těžké najít slušnou latenci a kvalita se často potichu vymění za silně kvantovanou variantu.
+
+Druhá linka diskuse řeší, jestli tahle ekonomika vůbec může vyjít. Rendaw nadhazuje, že problémem bude cache pro uživatele, kteří platí málo a drží velké objemy dat. Autor oponuje, že přeprodávání cizích tokenů je slepá ulička a jedinou cestou je vlastní hardware, který mění náklady z variabilních na fixní. Na přímý dotaz, zda si sám hostuje a vlastní serverovou farmu, přiznává, že provoz zatím dotují kredity a vlastní hosting začne dávat smysl až s větším měřítkem. Dullaz mezitím navrhuje, aby se lidé skládali do společného fondu na inference po vzoru těžařských poolů, na což autor odpovídá, že samotné grafické karty pro flash modely vyjdou zhruba na 8 až 9 tisíc dolarů měsíčně.
+
+Zbytek vláken patří hlavně zpětné vazbě na prezentaci. Tombot žádá, aby autor přenesl kontext z příspěvku přímo na úvodní stránku, a joshwillik upozorňuje, že odkaz ze Show HN vede rovnou na registraci bez možnosti si službu nejdřív prohlédnout, což autor slibuje změnit. Teekert si utahuje z přirovnání k vodě z kohoutku, když doma platí za každý kubík stejně jako za tokeny, a wuschel nerozumí žargonu o cestě od nuly k jedničce, tedy od ničeho k fungujícímu produktu s platícími uživateli. Skeledrew shrnuje náladu, když píše, že neomezené použití za fixní cenu s rychlostí jako proměnnou mu dává smysl, i když zatím zůstává u předplatných Claude a OpenCode Go. Tečku obstará jasonm23 s hláškou o spamu, na kterou autor lakonicky odpovídá, aby lidé klikali.
+
+Z Widebandu se tak rýsuje sázka, že budoucnost inference není v účtování za tokeny, ale v trubce s garantovanou propustností.

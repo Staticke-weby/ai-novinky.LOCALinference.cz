@@ -1,0 +1,16 @@
+# 1y8aq67
+**Gemini 4 Neon: Hassabis sdílí mem, uživatelé řeší kvóty**
+
+r/singularity · u/Boring_Aioli7916 · 29. listopadu 2026, 10:31 · 2454 bodů / 388 komentářů · [diskuse](https://www.reddit.com/r/singularity/comments/1y8aq67/)
+
+Demis Hassabis na X sdílel meme, které přirovnává přechod z Claude Fable 5.2 a Opus 5.5 na Gemini 4 Neon ke změně drogy. Příspěvek s označením Shitposting, který meme přenesl na r/singularity, rozpoutal debatu, v níž se mísí nadšení z nejschopnějšího modelu s nedůvěrou k přehnaným slibům.
+
+Nejvýše míří pochybovačné otázky. u/Kanute3333 se ptá, jestli je Neon opravdu tak schopný, když Fable 5.2 považuje za nejlepší model, jaký kdy viděl, nebo jestli za rozdílem stojí jen bezpečnostní omezení Anthropicu. Na něj navazuje u/chispica otázkou, zda je to pravda, nebo jen marketing Googlu, a jestli je jejich umělá inteligence v programování opravdu lepší než Fable, a u/derivedabsurdity77 si posteskne, že všichni opakují, jak je Neon nejlepší v historii, ale konkrétní důvody slyší málokdy. Skepsi shrnuje u/llelouchh: jde prý hlavně o propagandu pro kliky a Fable s Opusem zůstávají celkově schopnější.
+
+Věcnější tón vnášejí lidé, kteří s modely denně pracují. u/LaLoix píše, že od února vyvíjí s Claude živý produkt pro reálné klienty a výkon Opusu 5.5 ho velmi těší, poslední dny ale běžnou práci ve stavebním inženýrství zkouší s Neonem a Google podle něj začíná dohánět a v některých oblastech Opus i předhánět. Podobně to vidí u/Candid_Cat: Neon je pro něj první model mimo Anthropic, který by mohl Opus 5.5 při programování nahradit, jen mu Opus připadá vytříbenější – jako zkušený inženýr, který ví, kdy má smysl zkratka, zatímco Neon úkol splní, ale jako snaživý začátečník vše dělá přesně podle příručky. Opačnou zkušenost hlásí u/Heath_co, kterého Neon na dlouhých úkolech zklamal, protože vždy slíbí víc, než splní, a u dotazů na vlastní kód tvrdí, že zvládne víc, než pak dokáže.
+
+Přesah dodávají dvě víkendové diskuse, na které vlákno odkazuje. Uživatel u/ngvenks popsal, jak s Neonem rozebral provoz gimbalu DJI Osmo Mobile 8 přes Bluetooth HCI log, napsal od nuly dekodér pro více než 13 tisíc záznamů a přes 12 tisíc DUML rámců a místo zhruba 757MB aplikace DJI Mimo si zkompiloval vlastní 44KB aplikaci, která zkratky gimbalu mapuje rovnou do nativního foťáku, a cestu do Rádžasthánu řešil přes WhatsApp, kde Neon prošel recenze, oslovil přes 20 prodejců, hlídal nabídky v tabulce a osmidenní itinerář s vozem Innova Crysta srazil z počátečních 70 až 85 tisíc rupií na zhruba 45 tisíc. Druhá debata řeší kvóty: u/Late_Meal_6034 tvrdí, že Neon dokončí úkoly s menším počtem tokenů na krok i menším počtem kroků na úkol a Google ho v předplatném dotuje víc než Hydrogen, takže se pro úsporu vyplatí spíš ubrat Neonovi úsilí než přepínat na Hydrogen.
+
+Právě tady se debata láme. u/bonsoir-world uznává, že modely jsou fantastické, ale podle něj Google rozjel válku botů a placeného chválení a v mnohém modely pořád zaostávají, a u/spicysandwich80 píše, že se mu na algoritmu tlačí tolik chvály na Neon, že jí raději nevěří.
+
+Z vlákna tak zůstává dvojí obraz: pro část uživatelů praktický pomocník, který nahradí nafouklé aplikace a odbaví otravné vyřizování, pro druhou zatím hlavně dobře živený humbuk kolem dalšího střídání nejlepšího modelu.

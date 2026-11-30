@@ -1,0 +1,14 @@
+# 1y82f0g
+**Stavbař vyvíjí simulátor s Claudem, ChatGPT a Gemini**
+
+r/ClaudeAI · u/TechStandpoint · 29. listopadu 2026, 02:42 · 176 bodů / 51 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1y82f0g/)
+
+Stavební dělník, který o sobě tvrdí, že není vývojář, po měsíci práce ukazuje svůj simulátor zemních prací v Unreal Enginu 5. Většinu kódu píše Claude, pomáhají modely Gemini Carbon a ChatGPT, díly strojů generuje Tripo a autor je pak čistí a uvazuje v Blenderu. Hotová je kopatelná zemina po celé mapě, osm strojů, pokládání rohožových cest, odkryv zasypaného vedení hydrobagrem i nakládání náklaďáků, zatímco ovládání a samotné kopání ještě působí nepřirozeně a ke každému realistickému detailu vedou dlouhé iterace.
+
+Odpověď komunity na otázku, jestli má pokračovat, je téměř jednohlasné ano. Nejvýše hodnocený komentář od u/drakoman ho ale zároveň kárá za recyklaci: video prý vidí už potřetí za týden a sebepropagace začíná být otravná. Autor vysvětluje, že předchozí příspěvek mu smazali kvůli partnerskému odkazu na Tripo, a slibuje, že to už neudělá. Jiní se ho naopak zastávají, chválí pokrok za měsíc a vtipkují, že „kopej dál", nebo navrhují import vlastních fotek parku či čtvrti, které by umělá inteligence přestavěla na kopatelnou scénu.
+
+Nejvěcnější linka se točí kolem dělby práce mezi člověkem a modely. Uživatel u/Praeferox1 píše, že znalost toho, jak skutečná hydrovacová zakázka běhá, žádný model nenasimuluje, a kód je dnes ta snazší polovina. Rozbité ovládání měsíc po startu je podle něj jen ladění. Na dotaz u/rLanx, jak se mu povedly modely vozidel, autor popisuje kombinaci promptování Tria přes Clauda, práce v Blenderu a hromady referenčních fotek. Uživatel u/yooodel by zase chtěl věrnější pohyb zeminy do lžíce bagru a z ní, i když chápe, jak těžké to je.
+
+Zbytek vlákna patří návrhům, co ze simulátoru udělat. Uživatel u/screenlink67 ho vidí jako Minecraft stavbařiny, kde půjde použít všechno od vozidel přes terén po vybavení, ale potřeboval by cíle a mise, rostoucí partu pracovníků a jednoduchý příběh, aby to nebyla jen naleštěná flotila na okrasu. Uživatel u/npmaker sní o balíku bláznivých her s bagry, od fotbalu s bagry jako brankáři přes kuželky až po srub z klád, a u/Character_Quarter864 navrhuje propojení s BIM softwarem.
+
+Nechybí ani humor a rýpnutí. Uživatel u/KenTrotts připomíná, že k realismu patří i sedm chlapů, co postávají kolem a koukají, zatímco jeden kope, a u/FrugalityPays vtipkuje, že nic takového, jeho pětileté dítě tohle dělá celý den na zahradě. Proti tvrzení „jsem stavební dělník, ne vývojář" se ozval u/Apprehensive_Rub3897, který v profilu autora našel technologické recenze pro Kanadu a USA. Vedle pár strohých „ne" tak převažuje povzbuzení, že proti záplavě odfláknutých her generovaných umělou inteligencí tenhle projekt vypadá poctivě a má smysl v něm pokračovat.

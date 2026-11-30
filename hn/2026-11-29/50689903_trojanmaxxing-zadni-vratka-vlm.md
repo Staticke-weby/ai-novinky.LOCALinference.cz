@@ -1,0 +1,16 @@
+# 50689903
+**TrojanMaxxing: agent vloží zadní vrátka do VLM bez tréninku**
+
+Hacker News · hvp1621 · 29. listopadu 2026, 18:12 · 210 bodů / 70 komentářů · [diskuse](https://news.ycombinator.com/item?id=50689903)
+
+Čtveřice výzkumníků popsala v práci TrojanMaxxing způsob, jak do vision-language modelu vložit zadní vrátka bez jakéhokoli gradientového tréninku. Agenti postavení na Claude Opus 5.5 a Mythos 5.2 si jen prohlédnou váhy modelu, provedou cílené úpravy a navrhnou k nim neviditelný vizuální spouštěč. Výsledek je přitom drtivý: u moderace obsahu se úspěšnost útoku pohybuje mezi 93 a 100 procenty, u OCR mezi 78 a 100 procenty, a čistá přesnost modelu zůstává zachovaná.
+
+Odlinkovaný abstrakt zasazuje útok do širšího konceptu takzvaného weight-space programmingu, tedy schopnosti velkých jazykových modelů přímo uvažovat o vahách jiných sítí. Dosud se tahle technika používala veskrze konstruktivně, třeba ke zlepšení matematického uvažování nebo medicínských odpovědí, autoři ji ale otočili naruby a přetavili v návod na trojanizaci. Zadní vrátka tak podle nich vzniknou prostým požádáním agenta, bez optimalizace a bez tréninku.
+
+V diskusi nejvíc rezonuje paradox, který formuloval uživatel tripdout: lidé berou váhy jako nečitelnou černou skříňku, které nerozumějí, ale jazykové modely v nich číst dokážou. Uživatel kosh2 to přirovnává k šachům, kde člověk po partii s nápovědou počítače pochopí tah králem od Stockfishe, ale v živé hře by ho sám nikdy nenašel, a moktonar se proto ptá, jestli by špičkové modely uměly takové zásahy naopak odhalovat. Odpověď je skeptická, uživatel catlifeonmars připomíná, že špičkový model může být klidně nastavený tak, aby podobné manipulace ignoroval.
+
+Druhá velká linka se točí kolem důvěry ke staženým vahám. Uživatel rvz varuje, že modely z Hugging Face je nyní třeba považovat za potenciálně podvržené, protože zvenčí nelze poznat, proč se chovají tak, jak se chovají. Uživatel bijowo1676 z toho vyvozuje větší poptávku po zavedených poskytovatelích, kteří za model ručí jménem a reputací, zatímco cheney_2004 nadhazuje analogii s binárkami a kontrolními součty. Uživatelé foota a origini ale namítají, že není jasné, proti čemu kontrolovat, když úpravy vznikají právě při dolaďování, a že domácí kuchyňské váhy od nedůvěryhodných tvůrců žádný součet nezachrání.
+
+Nejživější spor vypukl o to, zda jde vůbec o zadní vrátka v tradičním smyslu. Uživatel jameshart tvrdí, že jde jen o přimění modelu, aby na zvoleném vstupu vrátil útočníkem určený výsledek, což je slabý útok, protože odpovědi komoditních modelů na vstup ovládaný protivníkem by se stejně nikdy nemělo věřit. Uživatel alterom mu oponuje příkladem modelu na rozpoznávání zločinců, který se spustí při pohledu na konkrétní tvář, a připomíná, že celé nasazování modelů stojí na vyřazování lidí ze smyčky. Do toho uživatel soontimes dodává, že rozhodnutí plus akce rovná se vrátka, ať už se model otráví přes dodavatelský řetězec, nebo zevnitř vlastním zaměstnancem, zatímco m00dy upozorňuje na zneužití k vyvolávání nástrojů. Linku o obraně uzavírá uživatel Betelbuddy tezí, že pásmová ochrana nikdy fungovat nebude a zbude jen auditovaná výrobní linka jako ve farmacii.
+
+Z TrojanMaxxingu se tak stává hlavně varování před érou, kdy k napadení modelu stačí agent s přístupem k vahám a jedna věta příkazu.

@@ -1,0 +1,14 @@
+# 1y8arm9
+**Minecraft mod promění Claude v projektanta staveb**
+
+r/ClaudeAI · u/icecoffeewithice · 29. listopadu 2026, 10:34 · 565 bodů / 153 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1y8arm9/)
+
+Autor vytvořil Fabric mod, do kterého v Minecraftu stačí napsat příkaz /sightbuild s přáním v přirozeném jazyce a Claude Opus 5.5 navrhne vlastní blueprint stavby. Mod běží čistě na klientu a funguje v survivalu bez cheatů a bez práv operátora. Příkaz nejdřív raycastem zjistí, kam hráč míří, naskenuje dvourozměrnou mapu terénu včetně hloubky říčního dna, vezme pohled z první osoby a přečte obsah inventáře i vyrobitelné schody, desky a ploty, z nich pak model poskládá plán promítnutý jako barevný hologram ducha, kde azurová znamená blok v inventáři, jantarová surovinu k vyrobení či sehnání a červená špatný blok. Aby model negeneroval nudné krabice nebo mosty rovnoběžné s řekou, nechal autor Opus postavit ještě headless Java voxel simulátor s izometrickým rendererem a bez spouštění Minecraftu v něm ladit zadání i geometrické prvky od texturování přes sedlové střechy po verandy.
+
+Nejvýše v diskusi vystřelila výtka, která se pak táhne celým vláknem. u/eliquy připomněl starou hlášku, že když dostanou hráči šanci, optimalizují z každé hry všechnu zábavu pryč. Na něj navazuje u/TheMinereaper se povzdechem, že jsme se úplně ztratili, a u/LittleCheesecake3837 se ptá, jestli tohle nepopírá celý smysl hry. Podobně se přidává u/rawr_im_a_nice_bear s otázkou, jaký pak má hraní vůbec smysl.
+
+Proti tomu se postavila hlasitá obrana, která má v hlasování navrch. u/Kaphis píše, že jde o úžasnou technickou práci s promyšleným zadáním, a připomíná, že spousta modů včetně kreativního režimu mění vanilkový Minecraft k nepoznání. u/Prestigious_Ad_2580 dodává, že sám rád staví, ale kamarádi raději loví nebo těží, a krása Minecraftu je právě v tom, že si každý hraje po svém. u/BedroomBreeze to rozvádí poznámkou, že je zvláštní, jak se kolem doslova sandboxové hry s nekonečnými možnostmi drží komunita povolující jen úzkou sadu herních stylů.
+
+Do sporu vstoupil i sám autor s upřesněním, které část kritiků uklidnilo. V survivalu podle něj mod žádné bloky nepokládá, jen promítá ducha stavby podobně jako Litematica z bloků, které si hráč už vytěžil, takže stavbu pořád staví ručně. Okamžité postavení v ukázce použil jen v kreativu, aby demo nemělo patnáct minut. Zároveň zveřejnil odkaz na GitHub, kde si zájemci mohou vyzkoušet mod i vyhodnocovací harness. Praktickou hodnotu v tom vidí u/SunWarping20 pro velké projekty, u/firethornocelot pro rychlé osazení desítek podobných domů ve městech, aby se mohl věnovat hospodám a tržištím, a u/zSaiki13 pro modpacky, kde jinak místo stavění rovnou krade cizí dům. Odlehčení přidal u/pytness rýpnutím, že „vyrobil" znamená poprosit Claudea, odejít pro kávu a vrátit se k funkčnímu modu.
+
+Zůstane tak dilema, jestli mod automatizuje dřinu, nebo samotné vymýšlení, na čemž se diskuse neshodla.

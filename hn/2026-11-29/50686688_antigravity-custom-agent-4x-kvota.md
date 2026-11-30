@@ -1,0 +1,16 @@
+# 50686688
+**Google Antigravity s custom-agentem spotřebuje čtyřikrát víc kvóty**
+
+Hacker News · bloopernova · 29. 11. 2026, 11:46 · 621 bodů / 302 komentářů · [diskuse](https://news.ycombinator.com/item?id=50686688)
+
+Příkaz agy acp s vlastním agentem ve verzi 1.5.17 Antigravity CLI ukrajuje z týdenní i pět hodinové kvóty Gemini čtyřikrát rychleji na token než verze 1.5.16. Jde o stejného minimálního agenta bez nástrojů, stejný model Gemini 4 Neon i stejný dotaz na prvních pětadvacet prvočísel, zatímco výchozí agent bez přepínače --agent si v obou verzích drží stejnou spotřebu.
+
+Hlášení s číslem 1890 v repozitáři google-antigravity/antigravity-cli sepsal mascarenhas nezvykle pečlivě: v prázdném adresáři s minimálním agentem notools-custom měřil zbývající kvótu příkazem s výstupem ve formátu JSON, dokud se dvě čtení neshodla, a úbytek porovnal se skutečnou spotřebou tokenů v lokální databázi konverzací. Každý běh udělal přesně dvě volání streamGenerateContent bez nástrojů a bezpečnostních kontrol, v poznámkách k verzi přitom o žádném příplatku pro vlastní agenty nic nestálo, a autor se tak ptá, zda jde o nezamýšlenou chybu, nebo záměrnou změnu.
+
+Odpověď přišla od spolupracovníka yaoshengzhe a diskusi spíš zapálila: konverzace vlastních agentů se prý účtují jako požadavky custom-agent se zvýšenou sazbou, nejde o regresi, a kdo chce standardní sazbu, má pokyny dát do pravidel nebo skillů a obejít se bez přepínače --agent. Uživatelé pod hlášením přitom popisují, že se jim pět hodinová kvóta vypařila za 45 minut místo čtyř až pěti hodin, u jiného dokonce za deset minut, a odkaz na toto vysvětlení pak na Hacker News přinesl skywal_l jako důkaz záměru.
+
+Jádro hádky shrnul saagarjha větou, že tokeny jsou tokeny, a vadí mu nepřehledná matice situací, kdy je stejný požadavek jednou dotovaný a podruhé najednou ne. Proti tomu BoorishBears namítá, že levné tokeny v produktu bojujícím o podíl na trhu jsou dotace a nikoli samozřejmost, jeroenhd dodává, že dotace má zamknout uživatele do workflow, které vyhovuje sponzorovi, a grey-area s odkazem na cenovou diskriminaci připomíná, že prodávat stejné tokeny různě draze zvyšuje tržby. V podobném duchu awongh píše, že firmy těžko dobrovolně komoditizují vlastní produkty přes rozhraní připomínající API, a lvl256 varuje, že právě harness se stává rozhraním a modely se bez něj stávají zaměnitelným zbožím.
+
+Praktičtější větev hledá, jak z toho ven a zda vyšší sazba platí všude. aberoham na projektu Gemini Enterprise Plus po šesti střídavých bězích výchozího a vlastního agenta rozdíl v čerpání sdílené kvóty neviděl a žádá dokumentaci, pro které tarify přirážka platí. wbkepler potvrzuje, že headless běh agy -p bez přepínače --agent s rolí nahranou přes SKILL.md drží spotřebu kolem normálu a k tomu přidává srovnání stavěných agentů proti headless pracovníkům s nižší spotřebou tokenů na krok. Mezitím mkagenius přiznává, že ho mate samotný pojem vlastní agent, ZyanWu v tom vidí snahu odříznout cizí harnessy, a odlehčení dodávají nxtvoid lakonickým povzdechem nad Googlem a jin2lv poznámkou, že o nejlepším kódovacím agentovi se lze přít, o nejhorším ne.
+
+Kdo staví na vlastních agentech v Antigravity, měl by zatím zůstat na starší verzi, nebo přepsat instrukce do pravidel a skillů a obejít se bez vlastního agenta.

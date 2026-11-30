@@ -1,0 +1,343 @@
+{
+ "date": "2026-11-29",
+ "clanky": 39,
+ "temata": [
+  {
+   "title": "Gemini 4 Neon: Hassabis sdílí mem, uživatelé řeší kvóty",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y8aq67"
+   }
+  },
+  {
+   "title": "Google Antigravity s custom-agentem spotřebuje čtyřikrát víc kvóty",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50686688"
+   }
+  },
+  {
+   "title": "Šéf DeepMind přiznal rekurzivní sebezdokonalování modelů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y8cyd1"
+   }
+  },
+  {
+   "title": "Google masově ruší účty, část byl omyl",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1y8lcln",
+    "hn": "50687973"
+   }
+  },
+  {
+   "title": "Matematik potvrdil, že OpenAI vyřešilo čtyři slavné problémy",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y8ij65"
+   }
+  },
+  {
+   "title": "Autoři žalují Nvidii: pirátské knihy prý nahrávala dál",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50689389"
+   }
+  },
+  {
+   "title": "Inkling-2-Mini-3D-Coder zvládne scény s mnohem méně tokeny",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y82vb1"
+   }
+  },
+  {
+   "title": "Čtyři federální případy odhalily trasu čipů Nvidia do Číny za 974 milionů dolarů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50690625"
+   }
+  },
+  {
+   "title": "Minecraft mod promění Claude v projektanta staveb",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y8arm9"
+   }
+  },
+  {
+   "title": "FP64, INT8 i FP4: jak emulovat přesnost maticových operací na GPU",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50685643"
+   }
+  },
+  {
+   "title": "PCIe karta promění jeden slot na čtyři GPU pro lokální AI",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y8bk3b"
+   }
+  },
+  {
+   "title": "TrojanMaxxing: agent vloží zadní vrátka do VLM bez tréninku",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50689903"
+   }
+  },
+  {
+   "title": "Neil Tyson: datová centra ve vesmíru narazí na chlazení",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y8bkxh"
+   }
+  },
+  {
+   "title": "Rozhodovací modely Perplexity a Cloudflare měly prý čínskou zaujatost",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50688934"
+   }
+  },
+  {
+   "title": "Kde jsou otevřené váhy Qwen 4? Komunita čeká a spekuluje",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y8ifrq"
+   }
+  },
+  {
+   "title": "Dav AI agentů se veřejně pokouší vyřešit P vs NP",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50687817"
+   }
+  },
+  {
+   "title": "Američané nechtějí Silicon Valley utopii bez práce",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1y8hn6r",
+    "hn": "50689977"
+   }
+  },
+  {
+   "title": "Pacienti žalují chirurgy za „chytrá“ kolena bez souhlasu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50683483"
+   }
+  },
+  {
+   "title": "Konec učení robotů? Esej zpochybňuje další výzkumnou agendu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50692592"
+   }
+  },
+  {
+   "title": "Metoda QA, která zbaví vibecoded aplikace nedodělků",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y8nfht"
+   }
+  },
+  {
+   "title": "Drony nanosily 55 tun solárních panelů na střechu Bentley",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50687944"
+   }
+  },
+  {
+   "title": "Dimon se podle Yanga bojí, že AI přepíše zůstatky v bankách",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y8gfh5"
+   }
+  },
+  {
+   "title": "Paint a Plate 1.12 zvládne VFX na 16 GB VRAM",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y86les"
+   }
+  },
+  {
+   "title": "Hacker News už automaticky maže komentáře psané AI",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50685061"
+   }
+  },
+  {
+   "title": "Stavbař vyvíjí simulátor s Claudem, ChatGPT a Gemini",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y82f0g"
+   }
+  },
+  {
+   "title": "Když je software dostupný hlavně agentům, ne lidem",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50690417"
+   }
+  },
+  {
+   "title": "Nevidomý vývojář: Claude Code mi postavil aplikaci pro 50 zemí",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y8ktn8"
+   }
+  },
+  {
+   "title": "WebBrain: open-source agent do prohlížeče pro lokální LLM",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50684551"
+   }
+  },
+  {
+   "title": "Claude jako tutor: student dosáhl průměru 4,0",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y8r4en"
+   }
+  },
+  {
+   "title": "Wideband: paušál za inferenci omezený rychlostí, ne tokeny",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50690687"
+   }
+  },
+  {
+   "title": "ChatGPT si v noci sám pokračoval v konverzaci",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y8r97v"
+   }
+  },
+  {
+   "title": "Čipy, Trump a Huang: kdo vyzbrojuje soupeře Ameriky",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y8p0fp"
+   }
+  },
+  {
+   "title": "Počítač zrychlil sám sebe o 70 procent? Komunita krotí hype",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y88v2i"
+   }
+  },
+  {
+   "title": "Minimax H3 rozhýbal sprite animaci",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y83go9"
+   }
+  },
+  {
+   "title": "Sonnet 5.5 možná běží u vybraných testerů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y8hjin"
+   }
+  },
+  {
+   "title": "Cyber filtry blokují i ovladač k televizi",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y8bahw"
+   }
+  },
+  {
+   "title": "Gemini si prohodilo role a položilo neodpověditelnou otázku",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y80bbx"
+   }
+  }
+ ]
+}

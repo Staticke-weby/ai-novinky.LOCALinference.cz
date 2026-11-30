@@ -1,0 +1,14 @@
+# 50689389
+**Autoři žalují Nvidii: pirátské knihy prý nahrávala dál**
+
+Hacker News · DeepLogin · 29. listopadu 2026, 17:24 · 323 bodů / 86 komentářů · [diskuse](https://news.ycombinator.com/item?id=50689389)
+
+Skupina autorů v čele s Abdi Nazemianem a Susan Orlean obviňuje Nvidii, že své modely trénovala na pirátských knihách z Annina archivu a LibGenu a části stažených souborů přitom přes BitTorrent dál sdílela s ostatními. Podle upravené hromadné žaloby firma stahovala nástroji aria2c a put.io a nahrávání nikdy úplně nezablokovala, takže útržky knih odesílala už během stahování a hotové soubory pak seedovala.
+
+Soudce Jon Tigar autorům v pondělí povolil žalobu doplnit na základě interních dokumentů a torrentového kódu, které Nvidia vydala mezi dubnem a červencem. Nvidia přitom letos žádala, aby soud všechna torrentová tvrzení škrtnul, ale neuspěla. Nová verze žaloby navíc tvrdí, že Nvidia knihy předala obchodním partnerům – přes projekt extrakce PDF o 250 milionech stran společnosti Adobe výměnou za nasazení jejích jazykových modelů a tréninková data sdílela i s Cohere a Imbue. Podobný spor o seeding přitom přežil i výrok o fair use v kauze proti Metě, což může ohrozit i obhajobu Nvidie.
+
+Diskuse se nejvíc baví absurditou situace, kdy se soud přou o to, zda byla firma dost dobrý „leecher“. Uživatel csomar kroutí hlavou, že firma za biliony dolarů nedokáže vypnout seedování, aby se vyhnula právním problémům. Uživatel zamadatix to shrnuje jako vtip, který by mu před dvaceti lety připadal jako z Marsu: multibilionové firmy žalované za to, že na torrentech s knihami nebyly leečeři. Uživatel kmeisthax ale dodává technickou korekci, že čistý leecher je v BitTorrentu téměř mýtus – klient běžně odesílá i to, co už má, a nulový upload znamená kvůli principu „něco za něco“ i mizerný download.
+
+Druhá linka debaty řeší, co by z toho mělo plynout. Uživatel echelon žádá, aby každé váhy natrénované bez licence na chráněných datech musely být otevřené, stejně jako navazující syntetické datasety. Uživatel PeterStuer to glosuje slovy, že duševní vlastnictví platí pro tebe, ale ne pro mě, a uživatel sdoering k tomu přidává římské „co je dovoleno Jovovi, není dovoleno volovi“. Uživatel Legend2440 pak poznamenává, že po vyrovnání s Anthropicem teď žaloba čeká každou firmu, která brala data z LibGenu – na což uživatel nvr219 odpovídá prostým souhlasem.
+
+Zajímavě se stočila řeč k Adobe. Uživatel bonsai_spool se ptá, odkud má Adobe svůj „legální“ model a zda se tu nerýsují další příběhy o přeprání dat. Uživatel orev tipuje, že si Adobe práva zajistilo cloudovými smlouvami, protože jeho produkty vyžadují předplatné. Uživatel jerrythegerbil tvrdí, že nakladatelé do knih patnáct let vkládají neviditelné vodoznaky přežívající i OCR, takže o původu tréninkových dat není pochyb – a varuje, že lhostejnost k pirátství se vrátí ve chvíli, kdy o léčbě rozhodnou modely trénované na ukradených medicínských textech.

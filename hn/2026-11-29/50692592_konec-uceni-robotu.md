@@ -1,0 +1,18 @@
+# 50692592
+**Konec učení robotů? Esej zpochybňuje další výzkumnou agendu**
+
+Hacker News · gmays · 29. listopadu 2026, 22:48 · 59 bodů / 28 komentářů · [diskuse](https://news.ycombinator.com/item?id=50692592)
+
+Esej Kylea Veddera na vedder.io tvrdí, že dosavadní přístup k učení robotů narazil na strop a obor potřebuje novou výzkumnou agendu. Vedder, který dělal doktorát v oblasti autonomních vozidel, v ní zpochybňuje představu, že nasbíraná data sama o sobě vydláždí cestu k obecné robotice.
+
+Nejživější výměnu rozpoutal komentář uživatele sashank_1509, který se představil jako člověk z oboru. Hraje si na ďáblova advokáta: samořízení má k dispozici obrovské množství dobře popsaných dat z lidského řízení a přesto se trápí, zatímco humanoidi v reálném světě nemají nic srovnatelného. Nevíme ani, jak sbírat demonstrace zručných úkolů pro pětiprstou ruku, a úloha je navíc většinou špatně definovaná. Uživatel whatever1 k tomu přidal názorné přirovnání: řízení má jen tři stupně volnosti, úhel volantu a procenta plynu a brzdy, což se s rukou nedá srovnávat.
+
+Do diskuse se vložil i sám autor pod přezdívkou kylevedder a míty o datech korigoval. Waymo má k říjnu 2026 zhruba 300 milionů mil, což při flotilovém průměru kolem 20 mil za hodinu dělá asi 15 milionů hodin, tedy zdaleka ne miliardy hodin. Zároveň připomněl, že Waymo funguje docela dobře, a zmínil, že Build AI už otevřelo milion hodin egocentrických dat z jízdy, byť s výhradou k jejich kvalitě.
+
+Druhá velká linka se točí kolem toho, kde se mají roboti učit. Uživatel lukeinator42 popisoval přednášku Richarda Suttona o projektu Tashan/Openmind Robot Kindergarten, jejíž hlavní tezí je, že roboti se nakonec budou muset učit průběžně z reálné zkušenosti bez lidské zpětné vazby a simulace se simulačním přenosem jsou slepá ulička. Tým proto vyvíjí roboty, které mohou zkoušet náhodné akce, aniž by se fyzicky zničily, a staví od pavlovovského učení přes signály bolesti až po pokročilejší posilované učení. Právě ta bolest vyděsila uživatele gradus_ad: dokud je umělá inteligence jen čistá inteligence bez emocí, nutkání a bolesti, necítí obavy, ale jakmile se začne chovat sebezáchovně, je to velmi nebezpečná cesta.
+
+Nejpestřejší odpověď na otázku, zda robot někdy vyleze na strom jako veverka, nabídl uživatel krisoft. Řešení vidí ve společném trénování simulačního a řídicího modelu, kdy každý nepovedený pokus o šplhání poslouží jako další data pro zmenšení rozdílu mezi simulací a realitou. Zároveň ale tvrdí, že nás nebrzdí ani tak software jako mizerný hardware: naše aktuátory, hmatové senzory i energeticky úsporné řízení se veverčím svalům, smyslům a mozku neblíží. Veverka si vystačí s asi devíti watty, když se zraní, v mezích se sama uzdraví, a pár veverek vyrobí z potravy čtyři až deset nových veverek ročně.
+
+Podobně skeptický je pohled uživatele Animats na současné humanoidy. Nestrukturovaná manipulace podle něj pořád moc nefunguje, a přesto už humanoidi sjíždějí z výrobních linek po tisících: zmiňuje komerčně dostupný Agibot s asi deseti tisíci nasazenými kusy, Ubtech s několika tisíci kusy i více než stovku humanoidů Figure, kteří bloumají po hale a pozemku a moc toho nedělají. Nejlepší předvedená manipulace je skládání ručníků, Google dělá třídění z přepravek s přesností 96 procent, což prý není moc dobré, a roboti přebírají štafetu po předražených domácích skládačkách oblečení. Vypadá to, píše, jako by obor spoléhal na víru, že se manipulace vyřeší do roka, než se začnou hromadit haldy neprodaných neužitečných robotů.
+
+Z diskuse tak vychází spíš střízlivý závěr: samořízení se s menšími daty, než se traduje, nakonec rozjelo, ale přenést stejný recept na humanoidy s desítkami kloubů, bez dat a s křehkým hardwarem zatím nikdo neumí.

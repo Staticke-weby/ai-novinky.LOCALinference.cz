@@ -1,0 +1,16 @@
+# 50698903
+**nvdriver: čistě napsaný Rust ovladač pro Nvidia GPU odemyká hardware i vGPU**
+
+Hacker News · rreyes1979 · 30. listopadu 2026, 13:24 · 843 bodů / 418 komentářů · [diskuse](https://news.ycombinator.com/item?id=50698903)
+
+Projekt nvdriver od QuixiAI slibuje čistě napsaný open-source ovladač pro grafiky Nvidia v jazyce Rust bez standardní knihovny, který má být přímou náhradou proprietárního jaderného ovladače. Funguje s neupraveným userspace včetně CUDA, PyTorch, cuDNN, NCCL, llama.cpp i nvidia-smi a zvládne i původní doprovodné moduly pro správu paměti a zobrazení.
+
+Podle repozitáře na GitHubu přitom ruší umělé softwarové zámky uzavřeného driveru: PCIe a BAR1 P2P napříč herními i datacentrovými kartami, Resizable BAR1 ve výchozím nastavení, GPUDirect RDMA, neomezené NVENC session a vGPU a SR-IOV bez kontrol hypervizoru a licenčních časovačů. Na Tesle V100 zvedá takt pamětí HBM2 na 1107 MHz, tedy tovární specifikaci V100S s propustností 1 041,7 GB/s na kartu a 8,33 TB/s na osmi kartách, a autoři hlásí ověření na reálném stroji s osmi V100 včetně testu parity CUDA či tréninku v PyTorch.
+
+Největší spor se v diskusi strhl kolem slova čistý. Uživatel mattr03 se rovnou ptá, jak může jít o reimplementaci z čistého stolu, když vznikala s pomocí velkých jazykových modelů. Uživatel embedding-shape rozlišuje mezi čistým návrhem a čistým vývojem a pochybuje, že to první s takovými nástroji vůbec jde, uživatel spystath dodává, že když se kód dotkne jazykový model, je bezpečnější čistotu raději netvrdit. Uživatel Pannoniae pak po nahlédnutí do souboru s pokyny pro agenty otočil a přiznal omyl: nejde o izolovaný čistý pokoj, ale o práci postavenou na reverzním inženýrství a dekompilaci driveru.
+
+Druhá linka řeší, co odemčení udělá s trhem. Uživatel MitPitt doufá, že otevřený driver umožní provozovat herní RTX v datacentrech a zlevní pronájem výpočetního výkonu, uživatel oarsinsync naopak čeká, že právě proto herní karty ještě zdraží. Uživatel the8472 připomíná, že brzdou nejsou jen licence, ale i pojištění, které na herní karty v serverovně často nevztahuje, a uživatel preisschild kontruje, že jednodušší je podporovat výrobce s otevřenými drivery. Do toho uživatel throw1234567891 poznamenává, že virtualizace MIG si licenci žádá dál.
+
+Nejosobnější ohlas patří majiteli osmi GV100. Uživatel mootothemax popisuje čtyřjednotkový server Supermicro s osmi kartami s 32 GB paměti jako nejhlučnější stroj, jaký kdy slyšel, a zároveň velkou laboratoř na hraní, kde ho limity GV100 bolely. Když se uživatel embedding-shape ptá, co konkrétně ho trápilo, vlákno se stáčí k hluku chlazení a k naději, že alternativní ovladač omezení smaže. Uživatel SillyUsername za to autorovi děkuje jako za práci, která dává starým datacentrovým kartám budoucnost, a ptá se, zda přibudou hardwarové hacky i pro Pascal. Sám autor Eric Hartford z QuixiAI se v diskusi nabídl, že zodpoví dotazy, za což sklidil první gratulaci, ale uživatel embedding-shape mu vyčítá, že místo odpovídání na už položené otázky založil nové vlákno.
+
+Z čtenářského pohledu tak nvdriver zatím vypadá jako technicky lákavý zkrat pro majitele starého železa, jehož právní čistota i podpora novějších čipů teprve projdou zatěžkávací zkouškou.

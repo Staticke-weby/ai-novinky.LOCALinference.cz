@@ -1,0 +1,18 @@
+# 1y9610l
+**Spellcast3D: open-source pipeline vyrobí dávku 3D assetů na 8GB GPU**
+
+r/StableDiffusion · u/ai_happy · 30. listopadu 2026, 12:39 · 431 bodů / 55 komentářů · [diskuse](https://www.reddit.com/r/StableDiffusion/comments/1y9610l/)
+
+Autor známý z nástroje StableProjectorz a optimalizace Trellisu pro 8GB karty představil Spellcast3D, zdarma dostupný lokální pipeline pro rychlou tvorbu dávek herních 3D assetů na Windows i Linuxu. Stojí na kombinaci Qwen Image 2.1 a Pixal3D/Hi3D pro texturovaný retopo a vystačí si s 8 GB VRAM u Nvidie a 16 GB RAM. Hlavní trik je v dávkování: místo aby pro každý asset opakovaně načítal mnoho sítí tam a zpět, načte jednu síť, zpracuje s ní všechny assety a pak teprve přejde na další.
+
+Pod kapotou slibuje 1536 voxelů pro generování geometrie, multiview převod přes Pixal3D a Hi3D a 4K textury i na slabších kartách. Generování obrázků obstarává Qwen Image 2.1 Turbo v pouhých osmi krocích, doplněný autorovou vlastní Albedo LoRA, následný detail pak 4xNomos2 a SeedVR2-3B. Retopo řeší TriFlow, LATO.2 a InstantMeshes s ovládáním štětcem a přenos textury z high-poly na low-poly, přičemž velkou část těžkých C++ a CUDA optimalizací podle autora napsal Claude Fable, od překrývání načítání po nasazení int8 tam, kde to nemá viditelný dopad.
+
+Největší rozruch vzbudilo právě to spojení zdarma, open-source a retopo. u/Bigbagdaddy9x19 vtipkuje, že retopo by každý 3D grafik nejraději zadal zakázku prokletému démonovi, a ptá se, jak si pipeline vede na hard-surface proti organice. u/bronkula kontruje, že retopo je zatím hrubé, ale lepší než nic, a u/NakedxCrusader se ptá, jestli jde výsledek exportovat do CADu a zda je mesh použitelný pro animaci nebo tisk.
+
+Do debaty o tisku se nejhlasitěji vložil u/ghost_010010001, který popisuje odyseu s Trellis2 v ComfyUI: starší verze sice byla pomalejší a méně kvalitní, ale vyráběla modely bez děr, takže šly krájet pro tiskárnu. Novější verze je rychlejší a hezčí, ale zanechává v objektech tisíce děr, které žádný software na zacelování nezvládl, takže to s lokálním generováním pro tisk vzdal. Právě proto chce Spellcast3D vyzkoušet, protože funkční soubor pro tisk nesmí mít v meshi díry a výborné online nástroje jsou placené, drahé a s omezenými kredity. Podobným směrem míří i stručná otázka u/aizumanga, jestli se to hodí pro 3D tisk.
+
+Srovnání s Trellis2 se vrací ve více vláknech. u/silver_404, který si píše podobnou aplikaci pro vlastní potřebu, se ptá, proč si autor vybral Pixal místo Trellis 2, a u/und3rtow623 se ptá prostě, jak si proti Trellis 2 stojí. Praktickou odpověď přidává u/dwarvenstyle, kterému to skvěle běží na mobilní 5070 s 8 GB, chválí intuitivní workflow a překvapivě dobré výsledky. Podobně u/tipsy_Pup po vyzkoušení oceňuje jednoduchost a rychlost i na slabém hardwaru, ale vadí mu, že nejdou předem vypnout funkce, které nepotřebuje, aby program zbytečně nenačítal modely, a že po zavření okna konzole proces zůstává viset v paměti a musí se zabíjet ručně.
+
+Zbytek vlákna je seznam přání. u/_half_real_ by chtěl možnost opravit texturu nebo geometrii v místech, která se nepovedou, podobně jako se u obrázků dělá ruční inpainting. u/intermundia řeší automatický rigging a u/hideo_kuze_ sní o animacích do budoucna, tedy o automatickém vytvoření kostry a animace třeba podle videa nebo pokynů jazykového agenta. u/Hironmaiden nadhazuje podporu Vulkanu, protože i když je Nvidia pro AI králem, kvalita za rozumnou cenu se shání těžko, a u/IronDrop děkuje za free a open-source a chválí pěkné rozhraní, které je proti dřívějšímu StableProjectorz mnohem přívětivější.
+
+Kdo má 8GB Nvidii a hromadí herní modely, dostal lokální nástroj, který místo překlikávání mezi sítěmi sází na dávky, retopo a 4K textury.

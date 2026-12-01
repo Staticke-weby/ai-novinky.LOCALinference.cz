@@ -1,0 +1,311 @@
+{
+ "date": "2026-11-30",
+ "clanky": 37,
+ "temata": [
+  {
+   "title": "Čtyři roky ChatGPT: od počítání R ve slově strawberry k útokům na Riemannovu hypotézu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y906fx"
+   }
+  },
+  {
+   "title": "nvdriver: čistě napsaný Rust ovladač pro Nvidia GPU odemyká hardware i vGPU",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50698903"
+   }
+  },
+  {
+   "title": "Anthropic odkládá další model o šest týdnů, chce ho nejdřív zbezpečnit",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1y99f6i",
+    "hn": "50699609"
+   }
+  },
+  {
+   "title": "Váhy jako kód: Gemini 4 napsalo 97 % bajtů modelu z korpusových statistik",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1y97wv9",
+    "hn": "50699217"
+   }
+  },
+  {
+   "title": "Altman navrhuje stropy inteligence, Dario Amodei chce pace the frontier",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y9hfcp"
+   }
+  },
+  {
+   "title": "Google na OpenRouteru přeskočil Anthropic, Gemini Neon mění žebříček",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1y9db9z",
+    "hn": "50704827"
+   }
+  },
+  {
+   "title": "CrowdGPT chce postavit model za nula dolarů, bez datacentra a pod kontrolou všech",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50705136"
+   }
+  },
+  {
+   "title": "Google od úterý zdvojnásobí ceny API pro Gemini 4 Carbon a Argon",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y9ae2b"
+   }
+  },
+  {
+   "title": "RTX 5090 má víc tranzistorů než celá planeta v roce 1972",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50703799"
+   }
+  },
+  {
+   "title": "ChatGPT sloučí Chat, Work a Codex. Uživatelé se bojí, že přijdou o kvóty",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y8w4es"
+   }
+  },
+  {
+   "title": "George Hotz: AI mě v programování předčila, přiznávám to veřejně",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1y9d2is",
+    "hn": "50699176"
+   }
+  },
+  {
+   "title": "Vizuální průvodce agenty: stejný model, čtyři úplně jiní asistenti",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50702171"
+   }
+  },
+  {
+   "title": "Looped Qwen3.8-27B: rekurzivní hloubka přidala 6,3 bodu za 0,23 % parametrů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y8t2wh"
+   }
+  },
+  {
+   "title": "DoorDash snížil náklady na LLM vyhledávání o 98 procent, přesnost zůstala",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50703563"
+   }
+  },
+  {
+   "title": "AlexNot: čistě symbolický řešič ARC-AGI vsadil na pravidla místo neuronových sítí",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50699057"
+   }
+  },
+  {
+   "title": "Spellcast3D: open-source pipeline vyrobí dávku 3D assetů na 8GB GPU",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y9610l"
+   }
+  },
+  {
+   "title": "Claude Mythos 5.2 míří do AWS GovCloud, američtí kyberobránci dostanou ITAR",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50701430"
+   }
+  },
+  {
+   "title": "Adversariální obrázek vypne u Qwenu tutor režim. Úspěšnost cheatování skočí z 1 na 80 procent",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y9l5he"
+   }
+  },
+  {
+   "title": "Napsat vědecký paper už není signál. AI agent zvládne celý článek za odpoledne",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50706635"
+   }
+  },
+  {
+   "title": "Zpomalily se otevřené váhy? Komunita se pře o „plateau“ po protidestilačních opatřeních",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y8z4uo"
+   }
+  },
+  {
+   "title": "Netflix GlowNet povyšuje nekvalitní záznam na HDR. Část diváků v tom vidí fabrikaci",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50704184"
+   }
+  },
+  {
+   "title": "Tisíce tokenů za sekundu? U lokálních modelů jde často o paralelní propustnost",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y901bw"
+   }
+  },
+  {
+   "title": "Stack Overflow za 1,8 miliardy, dnes odhadovaných 50 milionů. AI sežrala vlastní zdroj",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50701168"
+   }
+  },
+  {
+   "title": "Lokální AI není investice k amortizaci, ale deklarace nezávislosti",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y978q7"
+   }
+  },
+  {
+   "title": "Šifrovaný Llama 3.1 8B běží přes homomorfní šifrování rychlostí 1,7 tokenu za sekundu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50707490"
+   }
+  },
+  {
+   "title": "„Jsem jen tlačítko Approve s tělem.“ Vývojáři řeší, co s kariérou po nástupu agentů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y9d7qs"
+   }
+  },
+  {
+   "title": "Software, který si sám čte signály a opravuje se. Lidé jsou prý jen „masoví proxy“",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50701110"
+   }
+  },
+  {
+   "title": "Člověk jako API mezi dvěma Claudy: nová role middlewaru",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y945qx"
+   }
+  },
+  {
+   "title": "Opus 5.5 je podle Elo žebříčku nejpovýšenější model. A možná i proto vyhrává",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50707829"
+   }
+  },
+  {
+   "title": "Přál bych si Claude s režimem „tohle je špatný nápad, a tady je proč“",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y92nft"
+   }
+  },
+  {
+   "title": "AWS uvádí Quick Docs, Sheets a Slides. Kancelářské nástroje staví kolem agentů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50697450"
+   }
+  },
+  {
+   "title": "Symphony mění coding agenty na tickety. Každý běží v sandboxu na vlastním stroji",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50699367"
+   }
+  },
+  {
+   "title": "Cursor se podle stránky Grok Build mění na platformu pro armádu agentů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50703885"
+   }
+  }
+ ]
+}

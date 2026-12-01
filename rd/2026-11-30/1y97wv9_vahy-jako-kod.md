@@ -1,0 +1,16 @@
+# 1y97wv9
+**Váhy jako kód: Gemini 4 napsalo 97 % bajtů modelu z korpusových statistik**
+
+r/LocalLLaMA · u/Perfect_Power815 · 30. listopadu 2026, 14:18 · 292 bodů / 36 komentářů · [diskuse](https://www.reddit.com/r/LocalLLaMA/comments/1y97wv9/)
+
+Autor nechal model Gemini 4 Neon napsat program, který naplní 97 % uložených bajtů jazykového modelu statistikami korpusu. Gradientní sestup pak trénuje už jen 103M transformer navrch. Při stejné velikosti sítě a stejných 10 miliardách trénovacích tokenů tím tabulky srazily perplexitu na vynechaných datech FineWeb-Edu ze 17,88 na 16,43, tedy asi o 8 %, což podle běžných škálovacích zákonů odpovídá zhruba jedenapůlkrát větší síti, a průměrné skóre v zero-shot benchmarcích stouplo o 1,24 bodu.
+
+Po předtrénování přichází druhá část nápadu: malá externí editační vrstva, do níž se nové znalosti zapisují jako prostý záznam s podmětem, klíčem skrytého stavu a tokeny odpovědi. Autor do ní nasypal 10 tisíc faktů z WikiBigEdit a porovnal ji s dolaďováním a LoRA – ty se nové věci nejdřív naučí, ale pak zapomínají staré a rozbijí si perplexitu, zatímco vrstva na konci odpovídá na 99,9 % editů a perplexitu skoro nehne. Sám přiznává limity: jde o malý model, tabulky pomáhají spíš perplexitě než uvažování a vrstva zaúčinkuje jen při doslovné shodě podmětu, takže aliasy ji nespustí.
+
+Diskuse začíná směsí úžasu a zmatení. Nejvíc hlasů má lakonické „to je přinejmenším zajímavé" od u/Potential_Top_4669 a hned za ním otázka u/Silver-Champion-4846, co těch 97 % vah naplněných statistikami korpusu vlastně znamená. Uživatel u/CoUsT chválí právě možnost přidávat fakta bez trénování a prosí autora, ať v práci pokračuje a dál informuje, u/Federal_Signature708 pak v oddělení statických statistik a faktů od uvažujících vah vidí mimořádně zajímavý směr a u/bolche17 přemítá, jak se to bude škálovat.
+
+Druhá linka vlákna řeší, čemu se to vlastně podobá a kde to může selhat. Uživatel u/b183729 se ptá, jestli je to spíš editovatelná LoRA, nebo spíš vyhledávání, zda tím jde měnit znalost světa, nebo i chování modelu, a zda by si výsledek mohl zopakovat model úpravou vlastních vah. Uživatel u/idocne by šťoural do editační vrstvy: když se záznamy párují podle klíče skrytého stavu, chce vidět míru falešných shod po nahrání deseti tisíc faktů, protože právě tam obvykle dolaďování bolí. Uživatel u/Delicious_Character6 zase řeší, jak vyhledávání v tabulkách obstojí při dávkovém usuzování nebo kvantizaci – 103M páteř je v paměti drobná, ale pokud tabulky znamenají rozptýlená čtení z paměti nebo se špatně komprimují, stane se těch 97 % otiskem skutečným úzkým hrdlem.
+
+Nechybí ani odbočky do budoucna a jedna dávka skepse. Uživatel u/seybling se přiznává, že s Gemini Neon probíral ještě odvážnější nápad: rozbalit násobení matic existujícího modelu do obří 2–4TB vyhledávací tabulky na běžném SSD a na slabém stroji typu Raspberry Pi 5 vyměnit výpočty za levné úložiště a operace. Uživatel u/Vxtzq1 nadhazuje, zda by to mohlo fungovat jako lepší startovací paradigma pro velké modely před plným předtrénováním. Proti tomu stojí u/ComprehensiveJury509 s názorem, že je to kuriozita, která se nikam neškáluje a k ničemu užitečnému nevede.
+
+Když se statistiky přesunou z vah do tabulek, zbude na učení menší síť – a na přidávání faktů stačí záznam místo přetrénování.

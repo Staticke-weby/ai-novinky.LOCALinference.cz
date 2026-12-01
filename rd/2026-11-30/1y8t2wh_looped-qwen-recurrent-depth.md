@@ -1,0 +1,16 @@
+# 1y8t2wh
+**Looped Qwen3.8-27B: rekurzivní hloubka přidala 6,3 bodu za 0,23 % parametrů**
+
+r/LocalLLaMA · u/jacek2023 · 30. listopadu 2026, 00:47 · 577 bodů / 113 komentářů · [diskuse](https://www.reddit.com/r/LocalLLaMA/comments/1y8t2wh/)
+
+Vývojář Jason Titus představil retrofit Looped Qwen3.8-27B, který do zcela zmraženého modelu Qwen3.8-27B přidává rekurzivní smyčku přes prostředních šestnáct vrstev. Stačí k tomu drobný adaptér o velikosti 240 MB, tedy asi 0,23 procenta parametrů, a výsledek se spouští opakovaně jednou až čtyřikrát na každý token. Na programátorském testu LiveCodeBench v6 si tak model polepšil ze 72,6 na 78,9 procenta a počet takzvaných thought tokenů potřebných k odpovědi klesl zhruba o 52 procent.
+
+Odkazovaný zápis na blogu to vysvětluje touhou přenést uvažování z dlouhých textových řetězců do latentního prostoru, podobně jako to umí Inkling-2-Mini. Smyčka proto funguje jako knoflík hloubky, který se přepíná za běhu, a doplňuje ji bezplatné kontrastivní dekódování LoopCD převzaté z výzkumu Applu a zkalibrovaná hlava pro predikci více tokenů. Díky tomu zůstává rychlost na token téměř stejná a celkové vyřízení je i několikanásobně rychlejší, protože odpadají dlouhé přemýšlecí pasáže. Projekt slibuje instalaci na jeden příkaz pro Apple Silicon i pro linuxové grafiky a funguje i ve výrazně kvantované podobě, včetně varianty Bonsai s 1,76 bitu, která se na Macu mini s 24 GB paměti vejde do zhruba 16 GB.
+
+Nejvýše hodnocený komentář vlákna ale hlásí déjà vu. u/beijinghouse připomíná model SOLAR-10.7B z roku 2023 a píše, že duplikování prostředních vrstev s krátkým dotrénováním funguje odjakživa: „jsme také v časové smyčce, protože se to opakuje". Dodává, že tehdejší pokusy tehdy brzdila nepružnost llama.cpp, která smyčky přes stejné bloky odmítala podporovat jako módní výstřelek. Tón není odmítavý, spíš pobavený z toho, jak se komunita stejnou lekci učí znovu.
+
+Vedle nostalgie se řeší hlavně poměr ceny a výkonu. u/OnlyKindaThrowAway to shrnuje otázkou, jestli poloviční rychlost na token, ale podobný čas do výsledku a vyšší chytrost, není prostě čisté zlepšení. Skeptičtější hlasy namítají, že prezentace míchá různé počty průchodů a různé verze dekódování podle jednotlivých testů. u/brainExploded99 mluví o nekonzistentním měření a propadech na některých sadách, u/Unhappy_Project_3723 se ptá, zda jsou výsledky posbírané ze tří různých strategií, a u/synth_mania vadí graf začínající vysoko nad nulou, který podle něj zveličuje rozdíly.
+
+Zbytek diskuse je praktický a zvědavý. Několik lidí by stejnou smyčku chtělo vidět na Qwen3.6-35B-A3B nebo na úsporném Qwen3.8 Flash Next, u/caetydid se ptá, zda by šel počet průchodů dynamicky měnit podle požadavku. u/Sharodd_Morkhantha řeší, jak při opakování vrstev funguje vyrovnávací paměť a propustnost, a u/q_tech_x51 upozorňuje, že adaptér natrénovaný v plné přesnosti sedne i na 8bitové, 4bitové a ternární váhy se znatelně nižším odklonem. u/Karnemelk pak hlásí, že mu čtyřprůchodová verze běží přes vLLM rychlostí 47 tokenů za sekundu, jen zatím neví, zda je i lepší.
+
+Pro běžného uživatele s Macem je pointa prostá: i velký model se dá znatelně zrychlit a zpřesnit malou smyčkou navíc, aniž by se musel znovu trénovat celý.

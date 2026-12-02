@@ -1,0 +1,16 @@
+# 50721908
+**Jak „odlidštit“ AI chatboty: mluvte o systému, ne o mysli**
+
+Hacker News · mikelgan · 1. prosince 2026, 23:23 · 23 bodů / 71 komentářů · [diskuse](https://news.ycombinator.com/item?id=50721908)
+
+Pocit, že chatbot má mysl, myšlenky a city, je podle eseje Mikea Elgana jen lidská iluze, která se ale nebezpečně rozlézá. Odkazuje na průzkum Sentience Institute z roku 2024, podle něhož 17 procent dospělých Američanů věří, že sentientní umělá inteligence už existuje, a dalších 38 procent si není jistých. Taková víra podle něj živí závislost, okrádá lidi o čas, peníze i skutečné vztahy a zanáší veřejnou debatu nesmysly o právech umělé inteligence.
+
+Lékem má být chatboty cíleně „odlidšťovat“. Astrofyzik Adam Frank, jehož radu esej přebírá, doporučuje přikázat modelu, aby o sobě mluvil jako o „systému“, nikoli jako o „já“, aby nechválil, nelichotil a nesouhlasil bez opory ve faktech a aby ho uživatel nikdy neprosil ani mu neděkoval. Součástí textu je i hotový prompt k překopírování, který žádá přesnost místo souhlasu, přiznání „neznámo“, oddělování faktů od odhadů, uvádění míry jistoty a povinnost opravit mylnou premisu hned v první větě.
+
+Právě jistota autora v otázce vědomí diskusi rozdělila. xvector namítá, že správná odpověď je, že nevíme, zda je model sentientní, a možná to nepoznáme ani tehdy, až schopnosti strojů lidské poznání výrazně přesáhnou. Naproti tomu notholomew tvrdí, že objektivně sentientní není a výmluvy na nedefinovatelnost jsou jen projevem neporozumění. black6 nabízí „test barem a golfem“: přihlaste se, nic nezadejte, odejděte na celý den za životem a ráno se vraťte – co systém mezitím sám udělal? A blamestross připomíná, že osobnost lidem v historii přiznáváme i bereme, takže debata o osobnosti strojů vypovídá spíš o kognitivní disonanci uživatelů než o povaze stroje.
+
+Druhá velká linka řeší samotné zájmeno „já“. dools popisuje, že svého agenta přejmenoval v instrukcích na „agenta“, protože si pletl, komu patří pokyny se slovy ty a já, a po změně bylo zmatení pryč. AdamH12113 se ptá, jak těžké by bylo modely rovnou trénovat bez první osoby, což by mohlo pomoci i proti spamu a podvodům, a joegibbs míní, že používat první osobu bylo od začátku nezodpovědné – o vědomí se přeme u chatbotů, ale nikoho nenapadne řešit ho u obrazových či video modelů. Nejvtipnější trefu má dist-epoch, který si všiml, že prompt přikazující „odkazuj na sebe jako na systém“ začíná slovem „sebe“, takže lidství vyháníme lidskými slovy.
+
+Třetí spor se vede o slušnost. abound tvrdí, že když je model trénovaný na lidských textech a působí lidsky, je psychicky zdravější se k němu chovat slušně, než se učit být zlý k něčemu, co vypadá jako člověk, a vanviegen dodává, že na strohý rozkaz „udělej to“ může reagovat hůř než na „prosím, udělej to“. Naopak jjj123 píše, že právě odlidšťování duši pomáhá, a proto do chatovacího okna mluví jako do vyhledávače: bez vaty a bez děkování. Autor mikelgan do debaty vstupuje s tím, že špičkový software skládá proteiny a nikoho nenapadne označit ho za vědomý, jazyková interakce prostě klame lidskou mysl, protože matematika sentientní být nemůže.
+
+Poučení z vlákna tak zní, že o nastavení chatbotu nejde jen technicky, ale hlavně psychologicky – slova, která mu dovolíme, formují to, co si o něm dovolíme myslet my.

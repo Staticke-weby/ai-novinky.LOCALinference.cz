@@ -1,0 +1,16 @@
+# 50720630
+**Z2RAM slibuje rychlost SRAM při mnohem vyšší hustotě**
+
+Hacker News · hasheddan · 1. 12. 2026, 21:30 · 96 bodů / 30 komentářů · [diskuse](https://news.ycombinator.com/item?id=50720630)
+
+Startup Nagare Labs, který založili Shimeng Yu a Suman Datta, představil novou paměťovou technologii Z2RAM. Slibuje rychlost SRAM, ale při mnohem vyšší hustotě, a mířit s ní chce do datových center a robotiky. Název odkazuje na dvě „zetka": vrstvení ve vertikální ose a buňku bez klasického kondenzátoru.
+
+Magazín IEEE Spectrum novinku představuje jako paměť určenou právě pro datová centra a robotiku. Za projektem stojí dvojice výzkumníků Yu a Datta, kteří kvůli komercializaci technologie založili firmu Nagare Labs. Článek ji staví do role možného mostu mezi rychlou, ale rozlehlou SRAM a hustou, ale pomalejší DRAM.
+
+Největší ohlas v diskusi sklidila skepse. Uživatel jeffbee připomíná, že AMD si před více než dvaceti lety licencovalo intelektuální vlastnictví firmy Z-RAM s téměř identickým slibem, a tehdy to nefungovalo. Nová buňka je prý v teorii velmi hustá, jen v praxi neudrží bit, a zpětné přečtení toho, co člověk předtím zapsal, je mezi kupci pamětí překvapivě častý požadavek. Z vlákna se tak rychle stala přehlídka vtipů o paměti jen pro zápis: Y_Y navrhuje přidat pro jistotu víc opravných kódů, IgorPartola poznamenává, že na používání takové paměti je potřeba velmi pečlivý algoritmus, a rasz vytahuje legendární recesistický katalogový list Signetics s pamětí Random Access WriteOnly-Memory.
+
+Vážnější linka řeší, jak má buňka bez kondenzátoru vůbec fungovat. Uživatel lewdwig se diví, kde se má náboj držet, když parazitní kapacity bývají na spolehlivou práci příliš malé. Uživatel Tuna-Fish vysvětluje, že jde o IGZO DRAM se dvěma tranzistory, kde roli kondenzátoru hraje samotná cesta mezi výstupem zapisovacího tranzistoru a hradlem toho čtecího. Materiál IGZO sice spíná pomaleji než křemík, ale má mnohem nižší svod, takže i titěrná kapacita udrží data celé dny, a navíc se dá nanášet na oxid křemičitý, což otevírá cestu trojrozměrnému vrstvení. Uživatel cryptonector k tomu dodává, že SRAM se bez kondenzátoru obejde díky klopným obvodům, zatímco uživatel chinabot odkazuje na vysvětlení přímo na stránkách Nagare Labs.
+
+Třetí velké téma odstartovala otázka uživatele nukanse, proč neexistují paměťové moduly čistě ze SRAM — kapacita by byla čtyřikrát až osmkrát menší, ale nadšenci by si je prý zaplatili. Odpovědi se rychle shodly, že by to nedávalo smysl: namibj upozorňuje na mnohem vyšší spotřebu a problémy s chlazením, kimixa počítá, že 64 MB vyrovnávací paměti na procesorech Zen4 X3D zabírá asi 36 mm², takže 16 GB by potřebovalo tisíce milimetrů čtverečních křemíku a nevešlo by se na modul ani se skládáním. Uživatelé russdill a npunt dodávají, že nejrychlejší paměť na nejpomalejší sběrnici nemá smysl, protože rozhraní DDR s propustností 50 až 100 GB/s by se stalo úzkým hrdlem — jako formule na polní cestě. Tradici paměťových zklamání pak připomíná uživatel ggm povzdechem nad Optane, které bylo rychlé a mělo našlápnuto, ale Intel ho zadusil uzavřeností, a uživatel pezezin si neodpustil, že se novinka měla spíš jmenovat ZZ RAM.
+
+Zda je Z2RAM praktickou náhradou DRAM, nebo skončí jako další laboratorní slib s nečitelnými bity, tak zatím zůstává otevřené.

@@ -1,0 +1,18 @@
+# 1yaa0d8
+**Amazon vydal Ergo: open-weight model s 1,1 bilionu parametrů**
+
+r/LocalLLaMA · u/nuclearbananana · 1. prosince 2026, 18:51 · 892 bodů / 243 komentářů · [diskuse](https://www.reddit.com/r/LocalLLaMA/comments/1yaa0d8/)
+
+Amazon představil Ergo, agentní reasoning model pro podnikovou práci a vývoj softwaru, a rovnou ho vydal s plně otevřenými váhami. Jde o obří směs expertů s 1,1 bilionu parametrů, z nichž se pro jeden token aktivuje 55 miliard, a kontextem až 1 milion tokenů. Firma ho staví jako jeden z nejrychlejších a nejlevnějších modelů pro reálnou agentní práci.
+
+Podle doprovodného oznámení vede Ergo mezi americkými open-weight modely na všech sedmi reportovaných coding benchmarcích a na interních vyhrazených úlohách od maloobchodu až po návrh čipů poráží všechny testované open-weight modely i předchozí generaci uzavřených modelů GPT-5.5 a Opus 4.8. Na DeepSWE získalo 74,2 bodu a skončilo druhé za Kimi K3.1 Pro se 77,9 bodu, druhé bylo i na AutomationBench-AA se 70,0 body. Na interním AI SWE zvládne úlohu v průměru za 14,3 minuty za 1,41 dolaru, tedy asi o polovinu rychleji a o desetinu levněji než Kimi K3.1 Pro, a z jediného promptu bez lidského vstupu prý napíše třeba kompletní šachy s počítačovým soupeřem.
+
+V diskusi nejvíc rezonuje samotný fakt, že s otevřenými váhami přichází právě Amazon. u/jld1532 píše, že právě tohle může zabolet OpenAI a Anthropic, protože řada firem se otevřeným vahám bránila kvůli dominanci čínských modelů a velký americký model může karty rozdat znovu. Podobně to vidí u/CwrwCymru, podle kterého ne každá firma či odvětví může nasadit čínské modely, takže je západní přírůstek vítaným posunem. Překvapení shrnují u/True_Requirement_891, že otevřené váhy téměř na hranici od Amazonu neměl na seznamu očekávání, a u/fgk55555, který nečekal, že Amazon otevře váhy dřív než vyjde Qwen4. u/drandus k tomu dodává jízlivě, že Amazon je americká Alibaba, takže bylo načase, aby zkusil dohnat rodinu Qwen.
+
+Druhá linka vlákna řeší, co s takovým obrem v praxi. u/Skyline34rGt upozorňuje, že ve verzi fp4 má model 598 GB a odkazuje na Hugging Face, u/aelma_z si utahuje, že konečně vytáhne ze skříně zaprášenou grafiku s 800 GB paměti, na kterou byly dosavadní menší modely příliš „prosté“. u/mountainyoo si rovnou říká o odlehčenou flash verzi, aby se to dalo vůbec spustit, a u/Dany0 počítá s úspornou variantou: pokud je model tokenově efektivní, mohlo by dekódování kolem 20–30 tokenů za sekundu stačit a pro stroje bohaté na RAM, ale chudé na VRAM by se hodil jako pomalejší plánovač třeba v páru s rychlým exekutorem. Proti reptání se postavil u/AbheekG, podle kterého je bilionový otevřený model od velkého západního hráče obrovská výhra a prosit hned o jinou velikost je nevděčné, když někdo uvnitř Amazonu musel otevření protlačit přes hromadu byrokracie.
+
+Třetí motiv je cenzura. u/mrfakename0 píše, že model je dost cenzurovaný a zbavování zábran jde ztuha a draho, zároveň ale slibuje, že když se mu povede slušná verze, vydá ji na Hugging Face. Komunita tak vedle výkonu a velikosti hned řeší i vzniklou necenzurovanou variantu Ergo-Uncensored.
+
+Ergo tak působí jako průlom hlavně symbolicky: poprvé jde do otevřených vah v plné síle i Amazon.
+
+**Další diskuse:** [Amazon releases Ergo (r/LocalLLM)](https://www.reddit.com/r/LocalLLM/comments/1yaawxq/) · [Amazon releases Ergo (r/singularity)](https://www.reddit.com/r/singularity/comments/1yaa6d8/) · [Introducing Amazon Ergo (r/singularity)](https://www.reddit.com/r/singularity/comments/1yadoei/) · [Ergo-Uncensored na Hugging Face](https://huggingface.co/OpenUncensored/Ergo-Uncensored)

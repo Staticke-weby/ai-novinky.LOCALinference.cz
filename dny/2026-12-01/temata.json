@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-01",
+ "clanky": 31,
+ "temata": [
+  {
+   "title": "CellGemma: open model od Google DeepMind předpovídá reakce buněk na léky",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ya9by9",
+    "hn": "50717614"
+   }
+  },
+  {
+   "title": "Amazon vydal Ergo: open-weight model s 1,1 bilionu parametrů",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yaa0d8",
+    "hn": "50718402"
+   }
+  },
+  {
+   "title": "Transformer s 1,51 milionu parametrů běží v TempleOS v čistém HolyC",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yagojy"
+   }
+  },
+  {
+   "title": "Anthropic bez vysvětlení suspendoval firmu v nejrušnějším týdnu roku",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50716345"
+   }
+  },
+  {
+   "title": "BEN3: open-source model na odstranění pozadí s MIT licencí",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ya5r2v"
+   }
+  },
+  {
+   "title": "Claude má pětiminutovou cache, GPT třicetiminutovou. Na pauzách to stojí peníze",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50717029"
+   }
+  },
+  {
+   "title": "Opus 5.6 vytvořil animaci v Blenderu. Animátoři řeší, co to znamená",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ya0mlk"
+   }
+  },
+  {
+   "title": "Squashfs v linuxovém kernelu řeší „AI chyby“. Údržbu komplikuje i slepá důvěra v model",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50713966"
+   }
+  },
+  {
+   "title": "Synergex: Claude vytvořil parodii marketingového webu plnou klišé",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ya46wz"
+   }
+  },
+  {
+   "title": "Draftmux: editor, ve kterém agent sepíše a vyladí zprávu před odesláním",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50713581"
+   }
+  },
+  {
+   "title": "Claude mění Projects na Conversations. Projekty budou vícevláknové",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y9oh1g"
+   }
+  },
+  {
+   "title": "Z2RAM slibuje rychlost SRAM při mnohem vyšší hustotě",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50720630"
+   }
+  },
+  {
+   "title": "OpenAI a tenzorová teorie: první AI, která staví novou matematiku?",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y9s0sw"
+   }
+  },
+  {
+   "title": "Příkop se potápí. Kdo platí za to, že se učíme pracovat s agenty?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50721809"
+   }
+  },
+  {
+   "title": "Claude Code vyhrává Stripe spory. Firma neprohrála ani jeden",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ya4qt0"
+   }
+  },
+  {
+   "title": "GoModel: open-source AI gateway jako alternativa k LiteLLM",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50715415"
+   }
+  },
+  {
+   "title": "Počet nemocí vyléčených AI je stále nula, připomíná nový web",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yahwmg"
+   }
+  },
+  {
+   "title": "JetBrains v 26 letech: dobrovolné odchody, menší tým a sázka na agentní vývoj",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50719984"
+   }
+  },
+  {
+   "title": "AI vláda v anketě: 10 tisíc lidí odpovídalo na vágní sliby",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ya83mq"
+   }
+  },
+  {
+   "title": "Software sežral svět. Teď má hlad sám po sobě",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50713443"
+   }
+  },
+  {
+   "title": "Proč DeepSeek ztratil korunu čínského LLM? Komunita se přela",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y9t83g"
+   }
+  },
+  {
+   "title": "iOS 27.3 sráží denní limity Siri AI až o 94 procent",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50721971"
+   }
+  },
+  {
+   "title": "OpenAI shání 20 miliard dolarů. Podle FT i po snížení cíle",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y9vssn"
+   }
+  },
+  {
+   "title": "Jak „odlidštit“ AI chatboty: mluvte o systému, ne o mysli",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50721908"
+   }
+  },
+  {
+   "title": "Sanders připustil, že zákaz AI datacenter by způsobil recesi",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y9p1vg"
+   }
+  },
+  {
+   "title": "Šéf Microsoft AI označil snahu Anthropicu chránit city Claude za nebezpečnou",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50719346"
+   }
+  },
+  {
+   "title": "Výzkumník Google: vyléčení rakoviny není důvod zrychlovat AI",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ya3p0f"
+   }
+  },
+  {
+   "title": "Nvidia oznámila Nemotron 4 Super. Vychází začátkem 2027",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ya1qrk"
+   }
+  },
+  {
+   "title": "Kai-Fu Lee: nejchytřejší lidé by měli dělat guardrails, ne další modely",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1y9vv1v"
+   }
+  }
+ ]
+}

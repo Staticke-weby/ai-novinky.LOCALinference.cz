@@ -1,0 +1,16 @@
+# 1yb76rp
+**AWS umožní provozovat Claude on-prem. Data nemusí opustit firmu**
+
+r/LocalLLaMA · u/Shot-Height-7194 · 2. prosince 2026, 19:54 · 508 bodů / 163 komentářů · [diskuse](https://www.reddit.com/r/LocalLLaMA/comments/1yb76rp/)
+
+Amazon na konferenci re:Invent oznámil, že firmy budou moci provozovat modely Claude od Anthropicu ve vlastním datacentru přes takzvané AWS AI Factories, s napojením na platformu Bedrock a spravované agenty. Inference má běžet kompletně na infrastruktuře u zákazníka, takže vstupy ani výstupy nemají odcházet ven, a právě to má přesvědčit velké podniky řešící důvěrnost, compliance a datovou suverenitu.
+
+Odkazovaný článek vysvětluje, že AI Factories jsou v podstatě přenesený kus cloudu do podnikového datacentra, izolovaný technologií Nitro v7 se slibem nulového přístupu operátora a postavený na čipech Trainium a grafických procesorech Nvidie. Anthropic k tomu dodává, že Claude je servírován přes Bedrock uvnitř továrny, a AWS se ohání referencemi firem Akbank, Forlex a Petrobras. Vedle toho zaznívá, že důvěra a cena jsou dvě hlavní brzdy nasazení agentů, a Bedrock AgentCore proto dostává nové funkce pro práci se znalostmi, vyhledávání na webu a řízení přístupu.
+
+Komunita kolem r/LocalLLaMA si z toho on-prem v uvozovkách spíš utahuje. Nejvíc bodů má stručná reakce u/modernkennnern, který proti sobě postavil slova AWS a on-prem a přidal zamyšlený emotikon, a hned za ním u/Cyberbird85 glosuje, že je odvážné předpokládat, že věří Amazonu. V podobném duchu u/2funny2furious shrnuje celou novinku větou, že se zkrátka místo Anthropicu svěří data Amazonu, a u/redlightsaber dodává, že svěřit citlivé podklady zrovna Amazonu taky nezní jako výhra.
+
+Věcnou linku do debaty vnesl uživatel, který se představil jako neoficiální hlas AWS. u/RedKnightRG vysvětluje, že AI Factories znamenají příchod cloudu do datacentra v měřítku megawattů, nikoli kontejner na domácí stanici, a že menší varianta Outposts v měřítku racků zase Bedrock a AgentCore nenabízí. Pro běžného nadšence bez vlastního datacentra tak podle něj zbývá klasické volání Bedrock API s tím, že se tokeny generují v datacentrech Amazonu. Na to navazuje u/_kikeen_ s paralelou ke Googlu a jeho distribuovanému cloudu: drahý uzavřený stroj za miliony dolarů, platba za tokeny jako v cloudu a nutnost spojení domů kvůli licencím a správě, takže vzduchovou mezeru si člověk nemá představovat.
+
+Zbytek vlákna míchá nedůvěru, technické pochybnosti a vtipy na účet úniku vah. u/Foreign_Risk_2031 upozorňuje, že bez přístupu k vahám jde pořád jen o cizí inference, kterou může provozovatel sledovat, a u/feelspeaceman tvrdí, že slibům o netrénování na datech nevěří u žádné velké laboratoře. Autor příspěvku sám doufá, že právě on-prem nasazení jednou povede k úniku Claude, u/No_Lingonberry1201 je k tomu skeptický a tipuje zabezpečení tvrdší než spisy o Epsteinovi a u/LosingID_583 se ptá, jak se tahle otevřenost srovnává s varováním šéfa Anthropicu před otevřenými modely. Do toho u/d0pe-asaurus řeší, zda tahle cesta pohřbí smysl vlastního otevřeného modelu Ergo od Amazonu, pokud si největší zákazníci budou moci samoobslužně hostovat Claude.
+
+Pro čtenáře z toho plyne jednoduché ponaučení: on-prem Claude je spíš pronajatý kus Amazonu ve firemním sklepě než návrat k domácímu serveru pod stolem.

@@ -1,0 +1,352 @@
+{
+ "date": "2026-12-02",
+ "clanky": 40,
+ "temata": [
+  {
+   "title": "Claude jako tracker spánku: z historie chatů vyšel 25hodinový cyklus",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yarahn"
+   }
+  },
+  {
+   "title": "NSA varuje před přechodem na postkvantovou kryptografii",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yb6uyx",
+    "hn": "50730738"
+   }
+  },
+  {
+   "title": "Claude diagnostikoval vadné ložisko z dvouminutové nahrávky",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yax9xv"
+   }
+  },
+  {
+   "title": "Anthropic a OpenAI by měly zveřejnit své tajné interní modely",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50735572"
+   }
+  },
+  {
+   "title": "Claude prý vyřešil 90 let starý problém invariantního podprostoru",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yb9bwo"
+   }
+  },
+  {
+   "title": "WireGuard míří na postkvantovou kryptografii a chystá verzi 2",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50736464"
+   }
+  },
+  {
+   "title": "Kolik se dá vydělat s Claudem? Lidé sdílejí vedlejší příjmy",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yatz7v"
+   }
+  },
+  {
+   "title": "Eugen Rochko: proč odmítám „AI“ a co to dělá s kulturou",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50729515"
+   }
+  },
+  {
+   "title": "Jeep z roku 1994 s funkcemi Tesly: Claude radil, které dráty přerušit",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yax62h"
+   }
+  },
+  {
+   "title": "Konec freelance vývoje webu: zákazníkovi stačí pár tokenů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50732864"
+   }
+  },
+  {
+   "title": "OpenRSI-Physics: agenti hlásí 39 ověřených fyzikálních výsledků",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yas147"
+   }
+  },
+  {
+   "title": "Bitter lesson pohltil vaši AI továrnu. Workflow zastarávají s každým modelem",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50727922"
+   }
+  },
+  {
+   "title": "Gemini 4 Live a Live Translate: rychlejší hlas a překlad do 70 jazyků",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yb583g",
+    "hn": "50732125"
+   }
+  },
+  {
+   "title": "GameMaker přebírá AI pravidla Godotu. Lidský vývojář zůstává první i poslední",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50729675"
+   }
+  },
+  {
+   "title": "GLM 5.5: spekulace o tříbilionovém modelu a rychlosti nad GLM 5.3",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yb4d32"
+   }
+  },
+  {
+   "title": "Amber Eye: AI se naučila Slay the Spire a vyhrává 90 z 100 běhů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50733552"
+   }
+  },
+  {
+   "title": "AWS umožní provozovat Claude on-prem. Data nemusí opustit firmu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yb76rp"
+   }
+  },
+  {
+   "title": "Zavádění AI je problém organizačního designu, ne nástrojů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50733215"
+   }
+  },
+  {
+   "title": "Geiru Context Suite: aktualizace pro Stable Diffusion a nízkou VRAM",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yas75o"
+   }
+  },
+  {
+   "title": "Steve Yegge: softwarová továrna po roce funguje, ale brzdí ji lidská pozornost",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50736864"
+   }
+  },
+  {
+   "title": "Moderna nechce svěřit data cloudu, staví si vlastní AI servery",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ybd6vd"
+   }
+  },
+  {
+   "title": "Looped DeepSeek-V4.1: 35M adapter zlepšil 552B model",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yaqe44"
+   }
+  },
+  {
+   "title": "DeepMind hledá rychlejší kvantové algoritmy pomocí agentů a formální verifikace",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50731215"
+   }
+  },
+  {
+   "title": "Truss: programovací jazyk navržený pro software psaný agenty",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50733838"
+   }
+  },
+  {
+   "title": "Suleyman: běžný člověk bude za deset let žít jako západní milionář",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yb6qex"
+   }
+  },
+  {
+   "title": "Warpspec zrychlil TLA+ model checking na GPU až 4 600×",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50730725"
+   }
+  },
+  {
+   "title": "Character.AI prodává data 21 milionů účtů. Včetně chatů a polohy",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yb1mp6"
+   }
+  },
+  {
+   "title": "Apple Watch nahrávají okolí. Siri Recap budí obavy o soukromí",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50729390"
+   }
+  },
+  {
+   "title": "Goldman Sachs vidí první známky toho, že AI bere Američanům práci",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ybbbiz"
+   }
+  },
+  {
+   "title": "SubQSavant slibuje 4M kontextové okno, komunita je skeptická",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50731233"
+   }
+  },
+  {
+   "title": "552B DeepSeek doma: 25 až 30 tokenů za sekundu na běžném PC",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yb5jds"
+   }
+  },
+  {
+   "title": "Umělci odcházejí z Instagramu a Facebooku. Bojí se, že AI ukradne jejich tvorbu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50733442"
+   }
+  },
+  {
+   "title": "GPT-6.2 Astra vyřešil nejtěžší kybernetický eval AISI za 50 dolarů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yaj7qx"
+   }
+  },
+  {
+   "title": "Rights Monster: proč by AI neměla dostat osobnost",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50736019"
+   }
+  },
+  {
+   "title": "177B model na iPhonu: 10 tokenů za sekundu s milionovým kontextem",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ybd0lu"
+   }
+  },
+  {
+   "title": "ChatGPT Plus: nový výpočet kvót vyčerpá limit za minuty",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ybd259"
+   }
+  },
+  {
+   "title": "AI video už zvládne i delší záběry. Komunita řeší, kde jsou hranice",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yb914h"
+   }
+  },
+  {
+   "title": "Rok 2027 jako práh singularity? Komunita diskutuje křivku pokroku",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yb78p4"
+   }
+  }
+ ]
+}

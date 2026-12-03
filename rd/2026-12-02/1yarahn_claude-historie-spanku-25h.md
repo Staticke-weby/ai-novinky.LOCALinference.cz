@@ -1,0 +1,14 @@
+# 1yarahn
+**Claude jako tracker spánku: z historie chatů vyšel 25hodinový cyklus**
+
+r/ClaudeAI · u/TuneFickle1772 · 2. prosince 2026, 07:25 · 1525 bodů / 145 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1yarahn/)
+
+Uživatel požádal Claude, aby mu za poslední čtyři měsíce vizualizovalo, kdy posílá jednotlivé prompty. Červené body v grafu označují střed nejdelší denní pauzy, tedy zhruba dobu, kdy spal. Body se každý den posouvají o kousek dál a přibližně za měsíc oběhnou celý ciferník, takže z dat vychází den dlouhý kolem 25 hodin – a to bez jakékoli nositelné elektroniky.
+
+Největší ohlas měla prostá otázka u/toommn, jestli autor vůbec nemá žádné denní povinnosti. Na ni navázalo hned několik lidí s podobnou zkušeností a diagnózou: u/braaaaaaainworms v grafu poznal poruchu rytmu spánku a bdění označovanou jako non-24, u/daltontims žertoval, že díky vláknu má konečně diagnózu, a u/SpicyStrippa vítal autora v klubu N24 s tím, že je mezi vývojáři a technicky založenými lidmi docela rozšířená.
+
+Druhá linka diskuse řeší, jak se s takovým režimem dá fungovat. u/SilasTalbot se ptá, jestli to znamená, že autor někdy spí třeba od deseti ráno do pěti odpoledne a pak pracuje celou noc, u/xenai2 přiznává, že by se při neustálém posouvání usínání úplně sesypal, a u/Duckducklaugh to shrnul hláškou, že autor každý den letí o jedno časové pásmo na západ, aniž by vstal od židle. Do stejného tónu zapadají i rýpnutí u/The-Osprey a u/flav2rue, jestli by nebylo na čase vypadnout ven a chvíli si nepovídat s počítačem.
+
+Věcnější hlasy hledají vysvětlení. u/dusanodalovic připomněl jeskynní studie bez přístupu k dennímu světlu a hodinám, při nichž se lidem spánek posouval podobně do plusu, a zajímalo ho, co udělají s grafem týdny s pevným vstáváním, jestli se posun zastaví, nebo jen přeruší a pak pokračuje. u/sock_pup doporučil zájemcům o nápravu vyhledat si metodu VLiDACMel, která mu podle jeho slov pomohla víc než všichni spánkoví experti, a u/SpicyStrippa odkázal na vlastní výzkum a nástroje na webu Circadia včetně API klíčů pro záznam přes Claude. Mezitím další uživatelé přidávali vlastní grafy: u/Sourlan se smíchem přidal obrázek se slovy já taky, u/Venobomb zjistil, že jeho body vypadají úhledně jen do chvíle, než si přečetl, že mají být rovně, a u/Techiastronamo si myslel, že jede na 25hodinový den, ale z grafu mu vyšel jen hodně pozdní, zato stabilní režim.
+
+Závěrem se vlákno stočilo k tomu, co takový obrázek vlastně říká. u/LegOk7384 poznamenal, že když si někdo s Claude povídá pořád, graf logicky ukazuje, kdy byl vzhůru, a nic víc. u/Alex_in_Shell se naopak nadchl, že je to geniální trik, a chtěl vědět, jak historii z chatu dostat ven, aby si mohl udělat vlastní. I drobná konverzační statistika se tak na chvíli proměnila v debatu o zdraví, práci a o tom, kolik toho o nás prozradí časová razítka.

@@ -1,0 +1,18 @@
+# 50736464
+**WireGuard míří na postkvantovou kryptografii a chystá verzi 2**
+
+Hacker News · cpach · 2. prosince 2026, 22:26 · 586 bodů / 139 komentářů · [diskuse](https://news.ycombinator.com/item?id=50736464)
+
+Jason A. Donenfeld začátkem prosince napsal vývojářům, že projekt WireGuard aktivně hledá cestu k odolnosti vůči kvantovým i novým matematickým útokům a že už začal zkoumat podobu protokolu WireGuard v2. Reaguje tím na čerstvé zvěsti o pokrocích dosažených s pomocí umělé inteligence, které by mohly ohrozit současnou asymetrickou kryptografii.
+
+V e-mailu nejprve nabízí okamžitou obranu: kdo může, ať použije 256bitový předem sdílený klíč předaný bezpečnou offline cestou, protože pak bezpečnost stojí na 256bitovém klíči ChaCha20, nikoli na eliptických křivkách. Kdo klíč takto předat nemůže, může tunelem prohnat jednu či více postkvantových výměn a výsledek vložit právě do slotu pro předem sdílený klíč, což prý už někteří poskytovatelé VPN dělají. Samotná verze 2 je zatím jen ve fázi průzkumu, nemá se navrhovat ve vlákně a má stavět na tom, že WireGuard má verzovanou kryptografii, přiznává ale, že se současnými postkvantovými primitivy bude těžké zachovat eleganci, na kterou byli lidé u eliptických křivek zvyklí.
+
+Diskuse nejvíc ocenila způsob, jakým je zpráva napsaná. Stego-tech ji označil za vzor technického updatu, jednoduchého a uklidňujícího, hankbond a jakemauer dodávají, že je znát lidský a vyrovnaný tón a že projekt je dál v dobrých rukou. TZubiri přiznal, že podle titulku čekal další překotnou zprávu o tom, že něco je náhle postkvantově bezpečné, a právě rozvážnost ho mile překvapila.
+
+Z vtipu se rychle stalo polovážné téma návratu k fyzickému přenášení klíčů. Sigmar glosoval, že sneakernet je zpět a že žijeme v kyberpunkové budoucnosti, kde je kryptografie uvařená, djha-skin k tomu přihodil odkaz na projekt sneakernet od Drewa DeVaulta a Datagenerator navrhl přenos mezi dvěma zařízeními přes reproduktor a mikrofon. Uživatel _joel to parodoval radou, ať se všechno šifruje dvojitým rot13.
+
+Věcná linka se točí kolem toho, jak přežít s dnešním WireGuardem a co to znamená pro okolí. Jacobgold píše, že předem sdílený klíč používá na všech serverech a dává mu klid i s otevřeným portem do internetu, což vyvolalo debatu o tom, zda je otevřené SSH opravdu nebezpečné, přičemž icedchai připomněl, že veřejná SSH provozuje od roku 1996 ještě z dob telnetu. KMag popisuje nápad na samostatného démona s hybridním párem, který by klíč dálkově rotoval a přidal dopřednou bezpečnost bez zásahu do samotného WireGuardu, a dodává, že Groverův algoritmus u symetrické kryptografie klíče jen efektivně půlí, takže 256 bitů stačí. Nullc lituje, že podobný hybrid s předem sdílenou složkou nemá SSH, navrhuje rozmanité hybridy pro každou asymetrickou cestu a rozepsal i myšlenku řetězeného symetrického tajemství, kdy by útočník musel odposlechnout úplně každou komunikaci, jinak stopu ztratí. Adrian_b doplňuje, že budoucí OpenSSH má přinést hybrid podle RFC 10042, který je parametry silnější než současné řešení v TLS, teravor by zase uvítal omezenou agilitu, aby si obě strany uměly vybrat AES-256 kvůli hardwaru místo ChaCha20.
+
+Nechybí ani rýpnutí a polemika o tom, jak vážná situace je. Cromka si stěžuje, že mobilní klienti, hlavně na iOS, tři roky nedostaly aktualizaci a chybí jim správce, jiný hlas volá, že se musí přidat Tailscale, což cromka odbyl přirovnáním, že git se taky dá vylepšit bez GitHubu. Verysmart mluví o přehnaných reakcích, protože prý nic nenasvědčuje, že by bylo něco zlomené, na což ytxm odpovídá, že největší zaměstnavatel matematiků na světě právě vyzval k okamžitému přechodu na postkvantovou kryptografii.
+
+[Zpět na index](00-index.md)

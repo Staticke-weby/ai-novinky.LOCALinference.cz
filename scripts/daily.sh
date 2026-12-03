@@ -40,6 +40,9 @@ if [[ -z "${OPENCODE_BIN:-}" ]]; then
   fi
 fi
 OPENCODE_BIN="${OPENCODE_BIN:-opencode}"
+# Model řídícího agenta dne; shodný s modelem, který má projekt nastavený
+# v OpenChamber (deepseek). Subagenti (Souhrn-Writer, Cz-Translator) mají svůj
+# model pevně v .opencode/agents/*.md.
 MODEL="${OPENCODE_MODEL:-opencode-go/deepseek-v4.1-flash}"
 PUSH_REMOTE="${PUSH_REMOTE:-origin}"
 

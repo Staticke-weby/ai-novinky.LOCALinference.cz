@@ -1,7 +1,7 @@
 ---
 description: "Czech daily-digest article writer. Turns one Reddit bundle (post + linked article + comments) into a short readable Czech article: what happened, what the linked source says, and what the community thinks."
 mode: subagent
-model: opencode-go/muse-spark-1.3-contributor
+model: opencode-go/deepseek-v4.1-flash
 permissions:
   - action: shell
     resource: "*"

@@ -1,7 +1,7 @@
 ---
 description: Překládá anglické titulky Reddit postů do češtiny a vrací je jako JSON ve stejném pořadí.
 mode: subagent
-model: opencode-go/muse-spark-1.3-contributor
+model: opencode-go/deepseek-v4.1-flash
 permissions:
   - action: shell
     resource: "*"

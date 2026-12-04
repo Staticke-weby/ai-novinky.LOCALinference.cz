@@ -1,0 +1,16 @@
+# 1ybh30x
+**LLM běží z 528KB UEFI souboru přímo na RTX 3090, bez Linuxu a CUDA**
+
+r/LocalLLaMA · u/awfulalexey · 3. prosince 2026, 02:34 · 872 bodů / 166 komentářů · [diskuse](https://www.reddit.com/r/LocalLLaMA/comments/1ybh30x/)
+
+Uživatel u/awfulalexey napsal inferenční engine pro jazykové modely v čistém assembleru a spouští ho přímo na grafické kartě. Na RTX 3090 tak běží model, aniž by v počítači byl disk, Linux, ovladač nvidia.ko, CUDA, knihovna libc nebo překladač nvcc — do VRAM se posílá ručně sestavený strojový kód a karta ho vykonává sama. Jeden soubor BOOTX64.EFI o velikosti 528 KB se nabootuje přes UEFI, přečte VBIOS, nahraje podepsaný GSP firmware Nvidie řady R610 přes BAR0, namapuje stránkovací tabulky GMMU v2 a po BlockIO přenese 20,5 GB GGUF. Nakonec spustí chatovací TUI v rozlišení 1280×800 s živým HUDem ve stylu nvtop.
+
+Součástí téhož souboru je i síťový stack psaný v NASM pro kartu Intel e1000: DHCPv4, TCP/IPv4, HTTP/1.1 s OpenAI kompatibilním SSE a webový chat na portu 8080. Po LAN to hlásí 204 až 234 tokenů za sekundu. Proti llama.cpp s CUDA na stejné kartě uvádí autor průměr ze tří běhů: u Qwen3.6-35B-A3B Q4_K_M 222,14 vs. 154,43 tokenu/s při generování, tedy zhruba o 44 % víc, a 5 754 vs. 5 273 při pp512. Kód je pod MIT licencí na GitHubu, včetně nástroje na stavbu UEFI ISO a návodu na port na RTX 4090 a 5090, AMD RDNA3 či Intel Arc.
+
+Nejvýš v diskusi ale stojí vtip o tom, kdo to vlastně psal. u/annodomini reaguje na formulaci o ručně sestaveném strojovém kódu poznámkou, že nevěděl, že Claude má ruce, a u/Deep_Mood_7668 ho doplňuje pozdravem „Ahoj Claude, rád tě poznávám". u/Mysterious-Thanks488 se ptá, proč lidé vůbec začínají větami „napsal jsem", zatímco u/Tiforma je přímočarý: autor to podle něj nenapsal, projekt je super, ale o vibecodovaném díle by takhle mluvit neměl. u/firezenk to shrnul jako vyčerpané předplatné Claude.
+
+Věcnější námitka přišla od u/Separate-Forever-447: přidává těch 44 % Linux, nebo je llama.cpp prostě neefektivní ve srovnání s jinými optimalizovanými enginy? u/feelspeaceman míní, že zrychlení je z 99 % zásluhou vlastního enginu a smazání operačního systému na něm nic nemění. Nejdéle se rozepsal u/Choice_Celery9481: ptá se, kolik zlepšení plyne z odstranění Linuxu a kolik z jádra optimalizovaného na konkrétní hardware, připomíná, že kdokoli s Frontierem dnes napíše vlastní kernel a llama.cpp snadno předežene, a za nic zvláštního nepovažuje ani kvantizace složené z cizích nástrojů. Do stejné noty hraje u/HumanDrone8721, kterému chybí Rust — prý by přidal dalších 35,6 % rychlosti generování.
+
+Praktická linka je krátká a sebeironická. u/CertainLanguage161 slaví, když se mu CUDA závislosti nainstalují bez chyb, a u/DegTrader přiznává, že si repo dá hvězdičku a už ho nikdy neotevře. u/JumpyAbies se ptá, jaký souborový systém a síťový disk se používají, když v sestavě není Linux, a u/unquietwiki odhaduje, že reálné nasazení skončí v Proxmoxu s PCIe passthrough na kartu. u/professormunchies místo toho nabídl srovnání s HyperQwen.
+
+Zůstává tak zajímavý rozpor: demo je skutečné a technicky působivé, ale hlavní zisk podle kritiků neplyne z absence operačního systému, nýbrž z jádra šitého na jednu konkrétní kartu.

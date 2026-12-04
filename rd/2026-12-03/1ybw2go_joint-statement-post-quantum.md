@@ -1,0 +1,16 @@
+# 1ybw2go
+**Velké firmy vyzývají k přechodu na postkvantovou kryptografii**
+
+r/ClaudeAI · u/Site-Staff · 3. prosince 2026, 15:55 · 930 bodů / 387 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1ybw2go/)
+
+Společné prohlášení podepsaly Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI a Oracle. Všechny shodně podporují doporučení americké vlády, aby organizace přešly na algoritmy z postkvantových standardů NIST (PQC) a migraci co nejvíc zrychlily. Firmy dodávají, že pracují na tom, aby tuto změnu pomohly zavést napříč internetem.
+
+Text je ale krátký — dva odstavce bez jediného technického detailu. Právě to spustilo diskusi: příspěvek má 930 bodů a 387 komentářů, přičemž nejvyšší příčky obsadily obavy a zmatek. „Mílovými kroky jdeme vstříc globální katastrofě,“ napsal uživatel u/ComfortableHair9706 a jeho komentář je s 457 body nejvýš ze všech. Hned za ním stojí otázka u/5ollys „Čeká nás všechny špatný den v práci?“ a třetí nejhlasitější tón je podezření u/Mindless_Let1: „Jsem hloupý, nebo to jen říká, že bychom měli přejít na novější šifrování, aniž by uvedli jediný detail?“
+
+Nejvěcnější příspěvek přišel od u/Zomunieo, který odkázal na rozbor Filippa Valsordy, inženýra spravujícího kryptografické knihovny Go. Podle něj jsou 256bitové eliptické křivky (P-256, Curve25519/X25519/Ed25519) pravděpodobně prolomené nebo výrazně slabší, než se myslelo, zatímco mřížkové algoritmy, které se zkoumaly den předtím, drží mnohem lépe. NSA podle něj nadále podporuje RSA 3072+. I scénář, kdy je slabých jen jedno procento klíčů, by podle komentujícího stačil k podkopání celé infrastruktury veřejných klíčů. Jiní šli dál: u/lostcheshire spekuluje, že RSA-2048 už prolomena byla, jen to vláda kvůli národní bezpečnosti zakázala zveřejnit.
+
+Proti panice se ohradil u/giYRW18voCJ0dYPfz21V — krátkost prohlášení je právě pointa: „Když objevíte bezpečnostní chybu, nedáváte detaily, dokud není software opravený.“ Podobně věcně to vidí u/mr_rankity_rank: rada platí už nějakou dobu, protože útočník si může veřejný klíč stáhnout dnes a dešifrovat později, až budou kvantové počítače levné. Vtipnou linku přidal u/Sin_of_the_Dark, podle kterého totéž zvládl Pied Piper už před sedmi lety, a u/distinctvagueness si představuje, jak někde běží stamilionový argument LLM o tom, že RSA je rozbitá, ale nikdo neví, jestli je to pravda.
+
+Nejbližší realitě je ale zkušenost uživatele u/LittleRoof820, který pracuje ve firmě zaměřené na PQC. Naléhavost tu podle něj byla vždy, Shorův algoritmus umožňující prolomit RSA a ECC existuje od devadesátých let a hlavním důvodem je scénář „sklidit teď, dešifrovat později“ — s umělou inteligencí to nemá nic společného. Připomíná, že ML-KEM (původně CRYSTALS-Kyber z roku 2017) byl vyvinut přesně pro tenhle účel, a uzavírá: „Přestaňte panikařit a upgradujte na ML-KEM.“ Skeptik u/ShadowBannedAugustus k tomu dodává střízlivý součet — termíny 2030/2031 i právní povinnosti zůstávají stejné, změnilo se jen to, že „AI laboratoře na něco přišly“.
+
+Pro čtenáře z toho plyne jednoduché poučení: prohlášení samo o sobě nic neprozrazuje, ale devět největších firem světa se ve stejnou chvíli rozhodlo tlačit na migraci, kterou odborníci na kryptografii označují za dávno zanedbanou.

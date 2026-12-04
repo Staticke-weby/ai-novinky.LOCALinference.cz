@@ -1,0 +1,18 @@
+# 50752383
+**Policie v Redmondu tajně nasadila AI dohled nad městem**
+
+Hacker News · outcome · 3. prosinec 2026, 21:58 · 239 bodů / 226 komentářů · [diskuse](https://news.ycombinator.com/item?id=50752383)
+
+Policie města Redmond ve státě Washington provozuje přes 115 kamer napojených na platformu AXON FUSUS, která nonstop vyhodnocuje obraz pomocí umělé inteligence. Své „Real Time Information Center“ (RTIC) spustila nejpozději 17. října 2025, ale veřejnosti ani městské radě to nikdy pořádně neřekla. Podle interní politiky oddělení, sekce 341, přitom má „udržovat transparentnost v používání technologií a informovat veřejnost o jejich účelech, schopnostech a zárukách na ochranu práv jednotlivců“.
+
+Server Eastsidewatch ve svém vyšetřování popisuje, jak se z běžných dopravních kamer staly nástroje hromadného dohledu. Systém umí rozpoznávání poznávacích značek, AI vyhledávání i takzvané FUSUS Sentry — agenti, kteří 24/7 hledají shody a spouštějí alerty podle vizuálních filtrů, třeba na „člověka v modrém kabátě“. Vedení policie při veřejném slyšení RTIC vůbec nezmínilo a zpráva pro radu z března 2026 tvrdí, že modernizace kamer „nepřidává nové možnosti dohledu“. Data se drží 30 dní, což podle kritiků stačí na sestavení „vzorce života“ obyvatel. Městská rada přitom dřív kvůli obavám o soukromí zrušila kamery Flock — a policie je od té doby podle článku mnohem diskrétnější.
+
+Diskuse se rychle rozdělila na dva tábory. Uživatel qwerpy hájí systém prakticky: město podle něj trápí pouliční závody, vloupání do aut, krádeže balíčků i katalyzátorů a „policajti nemůžou být všude, tohle je skvělý způsob, jak s AI chytit víc zločinců“. Přidal se i withinrafael, který se z Redmondu právě odstěhoval: líčí otevřené užívání fentanylu, „zombie“ lidi, každodenní zásahy policie v sociálním bydlení a půlnoční závody, na které prý policie nemá kapacitu reagovat. Jeho závěr je ale smířlivější — „Redmondu fandím, bylo to tam lepší než v Bellevue“.
+
+Odpůrci ale namítají, že pohodlí není argument. thephyber obrací logiku naruby: „Pro mě je nedostatek policejních kapacit přednost. Zákonů je tolik, že kdyby je stát začal efektivně vymáhat, všichni budeme ve vězení.“ petsfed upozorňuje, že dokud přístup k takovým databázím nevyžaduje soudní příkaz, může být spouštěčem vyšetřování i obyčejný dopis do novin kritizující policii — a „rozsudek přežiješ, ale tu jízdu ne“. mrandolph to shrnul klasickým citátem o těch, kdo vymění svobodu za trochu bezpečí.
+
+Zbytek vlákna řeší pokrytectví a odpovědnost. CorpoZoomie si rýpl, že „HN se zase otočil a najednou je hromadný dohled dobrý — nemůžu se dočkat zítřejšího vlákna o tom, jak je zlá Čína“. chrononaut a iamnothere ale kontrují, že z 57 komentářů nelze dělat názor „webu jako osoby“ a že právě možnost hádat se je smyslem diskuse. Tepix píše o zradě: „Mezi radou a současným vedením policie nemůže být po tomhle žádná důvěra.“ gigel82, který Redmondem denně projíždí, nevěří ani radě — „pochybuju, že o tomhle orwellovském systému nevěděli, zmrdi napříč spektrem“. A locusofself dodává, že Redmond je vlastně „nudné, bohaté rodinné město s Microsoftem a Teslami“, které už teď působí velmi bezpečně.
+
+Nejvtipnější linka patří sleeplybrettovi, podle kterého redmondští policisté stejně jako ti seattlovští „jen klimbají v hlídkovém autě v pruhu pro busy“. u8080 shrnul celou logiku nasazování dohledu do parodie: „Naposledy, fakt naposled, bráško… teď už vyřešíme všechny zločiny, přísahám… stačí jedna svoboda, bráško…“
+
+Pro čtenáře mimo Redmond je to hlavně připomínka, že hromadný dohled se dnes nenasazuje zákony, ale smlouvami na úložiště a upgrady kamer — a veřejná debata přijde až po nich, pokud vůbec.

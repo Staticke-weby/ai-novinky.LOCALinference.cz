@@ -1,0 +1,20 @@
+# 50750293
+**FLUX 3.1 Image: obrázek za tři sekundy a přesné maskové úpravy**
+
+Hacker News · leumon · 3. prosinec 2026, 19:30 · 125 bodů / 41 komentářů · [diskuse](https://news.ycombinator.com/item?id=50750293)
+
+Black Forest Labs vydali FLUX 3.1 Image, model pro generování i úpravy obrázků, který má podle firmy zvládnout 1MP výstup za tři sekundy a 16MP pod patnáct sekund. Novinka staví na rychlosti, která má působit jako editace v reálném čase, a podle tvůrců kvalitou předčí Nano Banana 2.1. V Elo žebříčku si model polepšil o čtrnáct míst oproti FLUX 3 Image.
+
+Blogový příspěvek zdůrazňuje tři nové schopnosti: maskové úpravy, kdy se přetřením části obrázku mění jen označené pixely a zbytek zůstává nedotčený, určování barev hexadecimálním kódem a umisťování objektů pomocí rámečků. Model má udržet konzistenci postav i produktů přes více referenčních obrázků, umí měnit text na cedulích se zachováním písma a nabízí se ve dvou režimech — rychlý za 0,015 dolaru za 1MP snímek a kvalitnější za 0,030 dolaru. Pro velké firmy firma nabízí licencování vah a doladění na vlastních datech.
+
+Nejčastější otázka v diskusi míří na otevřenost. Uživatel smcleod se krátce ptá „Not open weight?" a vunderba odpovídá, že Black Forest Labs zatím žádný vlajkový model řady Flux 3 neuvolnili mimo verze Klein, které jsou v text-to-image oproti konkurenci jako Krea 2 nebo Moss slabé. trvz si všiml, že web firmy mluví o „Open Weights Licensing", a poznamenává, že tito lidé zřejmě nerozumí významu slov a jejich příbuzní by jim měli nadělit slovníky. amelius soudí, že model sice otevřený není, ale půjde snadno distillovat, takže brzy lze čekat podobnou otevřenou verzi.
+
+Druhá linka řeší, proč vůbec platit za API. waple argumentuje, že otevřené modely na spotřebitelském hardwaru zvládají běžný design, produktovou reklamu i úpravy fotek, jsou přizpůsobitelnější, data zůstávají lokálně a neplatí žádná omezení třetí strany. metalliqaz oponuje přirovnáním k Anthropicu a OpenAI: místní generování obrázků mu přijde výrazně otravnější než lokální LLM a chápe, proč lidé chtějí hostovanou službu. gigel82 by API potřeboval kvůli škálování, ale podotýká, že „fast" varianta je 1,5krát dražší než MAI 2.7 Image Flash a pro jeho případy i znatelně horší. notholomew pracuje v produkci, kvůli bezpečnosti zavřené váhy použít nemůže a stále jede na flux 2.
+
+Pozornost si vysloužil i režim fast, který je podle ponyouse jen o zhruba 15 procent rychlejší, což mu přijde zvláštní jako samostatná verze. hankbond to obhajuje: rychlost editace bývá limitovaná spíš odhady v nižším rozlišení a finální snímek se stejně musí vyrenderovat v plném počtu pixelů, takže v rámci jedné architektury není moc prostoru ubrat, aniž by výsledek vypadal mizerně.
+
+Kvalitu ukázek ale část vlákna rozporuje. NBJack píše, že ho výsledky neoslovily, vzorky mu přijdou fádní a kosmická loď vypadá jako z raných Stable Diffusion. djjsnen to shrnuje ostřeji: je to rychlé, ale také neuvěřitelně slabé — k čemu jsou rychle vygenerované odpadní obrázky? syntaxing doufá, že 3.1 napraví problémy verze Klein 3, která byla podle něj pro generování propadák s deformovanou anatomií, a ACCount39 se ptá, zda firma neudělala klasickou chybu, kdy se při odstraňování NSFW rozbíjí i chápání anatomie.
+
+Samostatnou debatu spustilo nasazení pro produkty. razorbeamz vadí, že používat AI na produktové fotky, hlavně jídlo, je falešná reklama. volkk namítá, že nevidí rozdíl oproti pečlivě upraveným fotkám třeba McDonald's. neya připomíná, že klamání v reklamě existuje dávno: na obalu nudlí je zářivá zelenina a vzadu drobný nápis „pouze ilustrační". snek_case to vidí u oblečení prodávaného online a usaphp, který provozuje malý e-shop, dodává, že současné nástroje jsou pro produktové scény překvapivě špatné.
+
+Pro čtenáře z toho plyne jednoduché rozcestí: FLUX 3.1 Image je zajímavý tam, kde jde o objem a rychlost úprav, ale kdo potřebuje otevřené váhy nebo se bojí cenzury — na kterou honeycrispy předplatitele varuje — zůstane u starších nebo konkurenčních modelů.

@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-03",
+ "clanky": 32,
+ "temata": [
+  {
+   "title": "Šéf Cloudflare: RSA i eliptické křivky jsou zasažené",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ybkgwp",
+    "hn": "50744609"
+   }
+  },
+  {
+   "title": "Vývojář GTA 6 portu měl zneužít Clauda, hrozí mu škoda 600 tisíc dolarů",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ybzd69",
+    "hn": "50746648"
+   }
+  },
+  {
+   "title": "Prelude 9B: první plně otevřený model evropského konsorcia OpenEuroLLM",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50749376"
+   }
+  },
+  {
+   "title": "Velké firmy vyzývají k přechodu na postkvantovou kryptografii",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ybw2go"
+   }
+  },
+  {
+   "title": "Rex je dostupný všem: terminál a multiplexer pro práci s agenty",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50749139"
+   }
+  },
+  {
+   "title": "LLM běží z 528KB UEFI souboru přímo na RTX 3090, bez Linuxu a CUDA",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ybh30x"
+   }
+  },
+  {
+   "title": "Jak daleko jsou open-weight modely? Raschka spočítal zpoždění za frontierem",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50748168"
+   }
+  },
+  {
+   "title": "Wikipedie má heslo o Philippu Weidmannovi, autorovi Hereticu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ybygn1"
+   }
+  },
+  {
+   "title": "Fiktivní útok AI: Airwars ukazuje, jak se z dat stane cíl",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50742477"
+   }
+  },
+  {
+   "title": "Uživatelé se vracejí k Antigravity, Gemini 4 mění srovnání IDE",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ybvadl"
+   }
+  },
+  {
+   "title": "MiniMax-M4: open-weight MoE s 2,74 bilionu parametrů a kontextem 1M",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50747624"
+   }
+  },
+  {
+   "title": "Qwen4 se dostal do llama.cpp i transformers — model ale ještě ne",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yc3q8w"
+   }
+  },
+  {
+   "title": "Myšlenky do Qwen: adaptér přepsal tiché věty z mozkových záznamů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50745210"
+   }
+  },
+  {
+   "title": "Spekulace: Gemini 5 Krypton poráží Fable 5.2 ve všech benchmarcích",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ybp3ji"
+   }
+  },
+  {
+   "title": "Policie v Redmondu tajně nasadila AI dohled nad městem",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50752383"
+   }
+  },
+  {
+   "title": "Amazon jedním modelem přeskočil xAI, komunita řeší obranné příkopy",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ybtvgu"
+   }
+  },
+  {
+   "title": "Mistral představil Crashtral: fyzikální model spočítá náraz auta v sekundách",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50745806"
+   }
+  },
+  {
+   "title": "Sanders k Číně: její vedení chápe, že ztráta kontroly nad AI je nebezpečná",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ybxpit"
+   }
+  },
+  {
+   "title": "FLUX 3.1 Image: obrázek za tři sekundy a přesné maskové úpravy",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50750293"
+   }
+  },
+  {
+   "title": "Claude pomohl najít matčina ztraceného otce",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ybfsqc"
+   }
+  },
+  {
+   "title": "Claude přes Comfy MCP řídil celou produkci videa lokálně",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ybwgid"
+   }
+  },
+  {
+   "title": "ArtexPot: honeypoty, které hacknou útočícího AI agenta",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50752625"
+   }
+  },
+  {
+   "title": "Google vydal MedGemma 2, open model pro zdravotnictví",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ybzmnu"
+   }
+  },
+  {
+   "title": "Methanová mračna u datacentra xAI: satelity zachytily únik plynu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50745480"
+   }
+  },
+  {
+   "title": "NSA chtěla po OpenAI a Anthropicu pauzu ve výzkumu kryptografie",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yc3us3"
+   }
+  },
+  {
+   "title": "Chollet naznačil konec bitcoinu, staré peněženky se probouzejí",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ybxati",
+    "hn": "50744304"
+   }
+  },
+  {
+   "title": "DeepMind: interní Gemini 4 dokázaly matematické výsledky na úrovni Fieldsovy medaile",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ybxcne"
+   }
+  },
+  {
+   "title": "Code review s agentem: 9 000 řádků diffu a člověk zůstává soudcem",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50752914"
+   }
+  },
+  {
+   "title": "MiniCPM5: 15B model se 2,5B aktivními parametry pro agenty na telefonu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ybtr6n"
+   }
+  }
+ ]
+}

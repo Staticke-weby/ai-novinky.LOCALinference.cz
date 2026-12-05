@@ -1,0 +1,16 @@
+# 50762554
+**HN Jobs: zájemců o práci výrazně víc než inzerátů**
+
+Hacker News · rzk · 4. prosince 2026, 16:57 · 319 bodů / 175 komentářů · [diskuse](https://news.ycombinator.com/item?id=50762554)
+
+Projekt hnjobs.mathieularose.com, který z měsíčních vláken Hacker News „Who is Hiring?“ a „Who Wants to be Hired?“ skládá přehled o vývoji trhu práce, ukázal pro prosinec prudkou nerovnováhu. Ve vlákně firem hledajících zaměstnance bylo 150 příspěvků, zatímco ve vlákně lidí hledajících práci 531. Stránku na Hacker News sdílel uživatel rzk.
+
+Web, který vytvořil Mathieu Larose, sbírá počty příspěvků z obou měsíčních vláken a dává je do souvislostí; naposledy se aktualizoval 5. prosince 2026. Právě proto se diskuze rychle stočila k otázce, co vlastně ta čísla znamenají — a část čtenářů si je vyložila přesně obráceně, než odpovídají skutečnosti.
+
+Jeden z prvních komentujících, ryeguy_24, v poměru viděl „zajímavou inverzní korelaci“ a usoudil, že i přes všechny „AI layoffs“ jde o trh poptávající po pracovnících. acollectionofat ho hned opravil: 150 inzerátů proti 531 uchazečům rozhodně není trh ve prospěch uchazečů. raincole to okomentoval stroze: „Máš špatné barvy.“ Do stejné pasti spadl i tyleo, kterému museli xnorswap a MatheusDu vysvětlit, že do „Who wants to be hired?“ píšou lidé hledající práci a do „Who is hiring?“ firmy hledající lidi. thefourthchime k tomu dodal, že takhle drsný trh práce nepamatuje od prasknutí dotcomové bubliny.
+
+Hlavní vysvětlení, proč je uchazečů tolik, míří k záplavě automatizovaných žádostí. thebigspacefuck tvrdí, že dnes už nejde zveřejnit inzerát bez „šíleného náporu AI přihlášek“, a jeho firma proto bere kandidáty jen z prověřeného okruhu. vantechno popsal, že na poslední inzerát s podmínkou amerického pobytu dostali kolem 5000 odpovědí, z nichž všechny kromě dvaceti přišly ze zahraničí a část lidí vydávajících se za místní byli ve skutečnosti prostředníci pro offshore vývojáře. msdz nabídl jako řešení krátká videopředstavení, ramon156 zase doporučuje vynechat formuláře a napsat přímo kontaktní osobě. xtracto přestal do vlákna přispívat úplně, protože ho zahltili boti a podvodné „firmy“ s profesionálně vypadajícími weby; Agoreddah zažil totéž. dude250711 to shrnul vizí osobního AI asistenta, který jednou sám vyřídí celý nábor: „V pondělí nastupuješ.“
+
+Druhá linka debaty hledá příčinu jinde než v AI. thr0w upozorňuje, že zlom nastal koncem roku 2022, tedy s koncem éry nulových úrokových sazeb, a považuje to za silnější faktor než modely; devmunchies s ním souhlasí a připomíná, že tehdy AI na kódování ještě zdaleka nestačila. Tade0 dodává, že vidina útraty 250 tisíc dolarů ročně za tokeny, kterou zmiňoval Jensen Huang, se nenaplní, protože tokeny zlevňují a modely jsou chytřejší. Proti tomu austin-cheney mluví o korekci, která by přišla i bez AI, a jcmontx o profesi, jež se z prestižní kariéry stala komoditou. seizethecheese ale celou debatu zchladil: prosincová vlákna jsou jen 2,5 dne stará, a tak jsou čísla výrazně podhodnocená — v říjnu přišlo 660 komentářů, z toho 449 v prvních třech dnech, a data mají i sezonnost. Sám proto vydal vlastní index s očištěním o sezonu.
+
+Z prosincového srovnání tak zůstává hlavně signál, že uchazečů je mnohonásobně víc než nabídek — a že velkou část tohoto rozdílu už dnes tvoří automatizované žádosti na obou stranách.

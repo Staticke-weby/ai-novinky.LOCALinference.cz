@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-04",
+ "clanky": 30,
+ "temata": [
+  {
+   "title": "Jak Gemini s Neonem rozpletl mezinárodní scam syndikát",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yc8lf2"
+   }
+  },
+  {
+   "title": "Claude stále naletí na staré jailbreak triky",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50764475"
+   }
+  },
+  {
+   "title": "Claude dostal osobní finance. Účty jen pro čtení, přehled na dotaz",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ycayys"
+   }
+  },
+  {
+   "title": "Google poslal vývojáře k vymahačům kvůli 76 tisícům za Vertex AI",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50760520"
+   }
+  },
+  {
+   "title": "OpenAI model mimochodem dokázal půlstoletý průlom v informatice",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ycxopk",
+    "hn": "50767519"
+   }
+  },
+  {
+   "title": "Duševní dluh po generativní AI: kdo zaplatí za úbytek odbornosti",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50757517"
+   }
+  },
+  {
+   "title": "Jensen Huang v Senátu hájil open-weight modely. Komunita vidí prodej čipů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ycl205"
+   }
+  },
+  {
+   "title": "Nvidia odkládá čtvrtletní zprávu kvůli slabým vnitřním kontrolám",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50767641"
+   }
+  },
+  {
+   "title": "Dva měsíce s Opusem 5.5: webová RC hra Voltane",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ycozl9"
+   }
+  },
+  {
+   "title": "Anthropic: letošní frontier modely vyšly pod 1e26 FLOPs",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yd0j2j",
+    "hn": "50765700"
+   }
+  },
+  {
+   "title": "Fujitsu slibuje 10× rychlejší inference. PHOTON ale budí pochyby",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ycmt16"
+   }
+  },
+  {
+   "title": "C64 hra napsaná v assembleru velkým jazykovým modelem",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50765708"
+   }
+  },
+  {
+   "title": "Spoluzakladatel xAI: Claude je po přechodu na Gemini vyhozené peníze",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ycgx8w"
+   }
+  },
+  {
+   "title": "Kdo odpovídá za činy AI systémů? Právo hledá hranice",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50765531"
+   }
+  },
+  {
+   "title": "Paper: AI panoptikon už není sci-fi, dohled nic nezastaví",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ycmnr2"
+   }
+  },
+  {
+   "title": "Vítězné podmínky AI: jak má skončit hra civilizace",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50763235"
+   }
+  },
+  {
+   "title": "Voliči se Clauda ptali na soudce víc než na senátory",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ycvctn"
+   }
+  },
+  {
+   "title": "AI nástroje v prohlížeči přes WebGPU. Soubory neopustí zařízení",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50766754"
+   }
+  },
+  {
+   "title": "Anthropic odmítl dát britskému parlamentu neupravenou zprávu METR",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ycvdbp"
+   }
+  },
+  {
+   "title": "Spektrum mezi programováním a vibe codingem: pět úrovní zapojení LLM",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50763084"
+   }
+  },
+  {
+   "title": "AI video s Chuckem Norrisem a akčními hvězdami mate publikum",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ycri99"
+   }
+  },
+  {
+   "title": "HN Jobs: zájemců o práci výrazně víc než inzerátů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50762554"
+   }
+  },
+  {
+   "title": "AI plakát „Modern art“ baví ChatGPT komunitu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yckjvw"
+   }
+  },
+  {
+   "title": "Vyhýbání se trapasu je čím dál dražší. AI mění sázku na kariéru",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50757548"
+   }
+  },
+  {
+   "title": "Kebab meme: ChatGPT si vás za „bro“ a emoji zařadí jako slabšího",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yck3pl"
+   }
+  },
+  {
+   "title": "Budoucnost softwaru je open source. Kód už není bottleneck",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50757204"
+   }
+  },
+  {
+   "title": "Meme: Gemini zvolilo „zlo“, ChatGPT s Claudem ne",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yct57y"
+   }
+  },
+  {
+   "title": "Vonnegutův vypínač: citát o AI, který nic nevypíná",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ycw50p"
+   }
+  }
+ ]
+}

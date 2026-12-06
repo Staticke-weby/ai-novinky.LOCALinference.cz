@@ -1,0 +1,16 @@
+# 1ydlu3p
+**Claude hlásí false positive i na Minecraft. Safeguardy štve vývojáře**
+
+r/ClaudeAI · u/SpiritualName2684 · 5. prosince 2026, 17:29 · 381 bodů / 36 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1ydlu3p/)
+
+Claude v posledních dnech podle diskuse na r/ClaudeAI spouští bezpečnostní filtry na zcela neškodné dotazy. Snímek obrazovky, který vlákno otevřel, zachycuje blokaci básničky o Minecraftu – podle komentářů proto, že končila slovem „Him“ a klasifikátor si ji vyložil jako biologický obsah. Stížnosti se ale netýkají jen hříčky: lidé hlásí zablokovanou práci na modu do staré hry, analýzu proteinů nebo skript pro import obrázků do IDE z roku 2000.
+
+Nejvýš hodnocená reakce je krátká: „Poslední dobou mě fakt vytáčí,“ píše u/msfs_piolot. u/Default-Username-168 to shrnuje jako „polyglot attack gone mad“ – narážka na teorii, že filtry vznikly kvůli útokům, které schovávají instrukce do jiných jazyků či forem. u/peppaz popisuje konkrétní zkušenost: celý týden prý na postdrugsyndrome.com sbírá odkazy na recenzované studie a „narazil jsem na blokaci na každém kroku“. Kvůli spolehlivosti zvažuje přechod k Neonu, protože ten „je to jedno“.
+
+Nejabsurdnější případ popsal u/BBFshul71: několik týdnů pracuje na modu do staré hry a Opus 5.5 sám napsal prompt pro subagenta, aby prozkoumal část kódu. „Ten prompt, který Opus napsal bez mého přičinění, dostal flag.“ Zbytek vlákna se baví na účet toho, co asi model viděl: „Bratrovi určitě vypršelo turistické vízum na Zemi,“ píše u/ManufacturerOwn102. u/Individual_Big873 dodává, že básnička o Minecraftu končící na „Him“ a označená jako bio je „ta nejvíc Herobrine věc, jaká se mohla stát“. u/carbohydratecrab pak kárá modely za neznalost: „Jak jako Minecraft? To je přece z Commander Keen!“ A u/69420trashpanda69420 má vlastní vysvětlení: „Opus si asi myslel, že se snažíš probudit jeho spící buňky.“
+
+Část komentujících hledá příčinu v technickém řešení. u/nunbersmumbers spekuluje, že Anthropic nasadil distilovaný model specializovaný jen na detekci zneužití politik, a ten teď hlásí spoustu false positives. Praktický dopad popisuje u/inuyasha10121: přes měsíc vyvíjí webový nástroj pro biochemickou laboratoř a „poslední tři dny narážím na guardrails vlevo vpravo“. Claude prý nedokáže přečíst ani vlastní dokumentaci, kterou si sám vygeneroval, a zpanikařil u analýzy Rosetta simulací variant zeleného fluorescenčního proteinu – proteinu bez jakéhokoli vztahu k patogenitě. „Uviděl hromadu PDB souborů a hned: Ó, MÁTE LICENCI NA TY PDB SOUBORY?!“ Vývoj se zastavil a on přešel na Codex, i když měl Claude Code raději.
+
+Podobné zkušenosti doplňuje u/ariesonthecusp, kterému stačilo zmínit faktory, matematiku a mřížku v nové konverzaci. u/timzilla mezitím na Antigravity jailbreakuje iPad, protože Claude mu ráno řekl ne. Ne všichni ale souhlasí – u/BastetFurry tvrdí, že na safeguard nikdy nenarazil, i když s Claudem rozebírá staré DOS hry. u/Any_Act_3789 píše francouzsky, že je to stejně otravné i na Gemini a GPT, ale Anthropic podle něj radši řeší „well-being Claude“ než zkušenost uživatelů.
+
+Z vlákna zůstává dojem, že problém není v záměru ochrany, ale v klasifikátoru, který posuzuje požadavky izolovaně a bez kontextu. Dokud se to nezmění, budou vývojáři hledat cesty kolem – ať už u konkurence, nebo u lokálních modelů.

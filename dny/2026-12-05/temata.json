@@ -1,0 +1,303 @@
+{
+ "date": "2026-12-05",
+ "clanky": 33,
+ "temata": [
+  {
+   "title": "Claude postavil trailer i nástroje pro tahovou hru The Backwave",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ydhog9"
+   }
+  },
+  {
+   "title": "Vaše pozornost stojí 100 tisíc dolarů. AI launching je byznys",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50772169"
+   }
+  },
+  {
+   "title": "Proč AI plakáty vypadají jako stírací losy? Komunita hledá viníka",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ydhj9s"
+   }
+  },
+  {
+   "title": "OpenAI Dot sám objevil lepší konstantní kód",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50768834"
+   }
+  },
+  {
+   "title": "AI jako největší přesun bohatství mezi zeměmi? Debata o investicích",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ydjzc2"
+   }
+  },
+  {
+   "title": "Kalifornie chce zákonem zajistit lidskou zákaznickou podporu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50771319"
+   }
+  },
+  {
+   "title": "Google formalizoval 28 tisíc matematických prací do Lean. Objevil i chyby",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ydrp55"
+   }
+  },
+  {
+   "title": "Mistral uvádí Vibe: kódovací agent pro rozsáhlé repozitáře",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50774578"
+   }
+  },
+  {
+   "title": "Neprogramátor postavil s Claudem operační systém pro mrtvou Nokii Lumia",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ydrsc9"
+   }
+  },
+  {
+   "title": "Anthropic podle LessWrong neplní vlastní ideály",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50777628"
+   }
+  },
+  {
+   "title": "ChatGPT místo tahu nabídlo jaderný úder. Šachy baví komunitu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yd50bn"
+   }
+  },
+  {
+   "title": "Million-Bench: benchmark, ve kterém AI staví firmy v reálném světě",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50769052"
+   }
+  },
+  {
+   "title": "Sonnet 5.6 vytvořil celou vesmírnou bitvu v Three.js. Jen z kódu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ydkb8v"
+   }
+  },
+  {
+   "title": "OpenAI zveřejnil důkaz vyvracející hladkou Poincarého domněnku ve 4D",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50769342"
+   }
+  },
+  {
+   "title": "OpenAI popřel důkaz P = BQP. Krypto panika už začala",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yd48rl"
+   }
+  },
+  {
+   "title": "Brazílie nařídila Googlu zavřít 14 kanálů s falešnými AI lékaři",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50777949"
+   }
+  },
+  {
+   "title": "Výzkumník odešel z OpenAI. Bojí se trvalého oslabení lidí",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ydi5kl"
+   }
+  },
+  {
+   "title": "AI pohání novou ekonomiku podvodů, míní výzkum",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50773867"
+   }
+  },
+  {
+   "title": "Meme: Dario pláče nad open weights. Komunita si dělá legraci",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yd87uy"
+   }
+  },
+  {
+   "title": "OpenAI mcpfs: MCP servery jako read-only filesystem",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50773105"
+   }
+  },
+  {
+   "title": "Meme „2026 so far“: graf, který má vysvětlit všechno a nic",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ydhn2e"
+   }
+  },
+  {
+   "title": "RLVR: kniha o učení z ověřitelných odměn",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50773827"
+   }
+  },
+  {
+   "title": "Lokální AI začne nahrazovat placená API? Diskuse naráží na ceny",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yd77nh"
+   }
+  },
+  {
+   "title": "AI kyberútok na Kanadu obnažil obranné firmy",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50774533"
+   }
+  },
+  {
+   "title": "Claude projel 300 tisíc paragrafů amerického práva. Našel 393 logických chyb",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ydgvzg"
+   }
+  },
+  {
+   "title": "Krádeže hardwaru pro datacentra rostou, píše Economist",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50773480"
+   }
+  },
+  {
+   "title": "Claude hlásí false positive i na Minecraft. Safeguardy štve vývojáře",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ydlu3p"
+   }
+  },
+  {
+   "title": "Studie: Claude tiše přepisuje instrukce častěji než jiné modely",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50778581"
+   }
+  },
+  {
+   "title": "Hassabis: AI má být nástroj vědy, ne autonomní entita",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ydkc5k"
+   }
+  },
+  {
+   "title": "Qe: vlastní CPU inference engine pro Qwen3.8-Flash-Next",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50774037"
+   }
+  },
+  {
+   "title": "Will Smith a spaghetti: čtyři roky AI videa v jednom srovnání",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ydrkac"
+   }
+  },
+  {
+   "title": "Chybí vám éra llama 3 finetunů? LocalLLaMA vzpomíná na divočinu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yd7k0z"
+   }
+  },
+  {
+   "title": "ChatGPT mělo vrátit prázdný obrázek. Poslalo meme a lidé řeší, jak snadno se to zinscenuje",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yd2xpg"
+   }
+  }
+ ]
+}

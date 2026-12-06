@@ -1,0 +1,16 @@
+# 50772169
+**Vaše pozornost stojí 100 tisíc dolarů. AI launching je byznys**
+
+Hacker News · tornikeo · 5. prosince 2026, 11:41 · 1103 bodů / 460 komentářů · [diskuse](https://news.ycombinator.com/item?id=50772169)
+
+Blog tornikeo.com rozebírá agenturu Doomers AI, která organizuje virální launchy AI produktů na X. Čtyři nedávné launche, které vypadají jako spontánní virál — TypeSafe AI (Jev), Tavus (Griffin), Tacit a Truffle — jsou na jejím webu vedené jako klientské zakázky. Cena podle textu začínala na 100 tisících dolarů, dnes je to 200 tisíc. Autor to shrnuje lapidárně: „Žádná magie. Magie jsou studené, tvrdé peníze.“
+
+Mechanika je popsaná do detailu. Dva týdny před launchem se produkt zúží na jediné ověřitelné tvrzení — benchmark nebo násobek rychlosti. Pak se vybere seznam tvůrců podle mediánu zhlédnutí, ne podle počtu sledujících, a každý dostane jiný úhel, aby příspěvky nevypadaly kopírované. TypeSafe AI měla v první hodině naočkovat příspěvek 80 až 100 účtům. Ekonomika stojí na technických tvůrcích, kteří si účtují 40 až 50 dolarů za tisíc zhlédnutí: 250 až 5000 dolarů za post při 10 až 50 tisících sledujících, 2000 až 10 000 dolarů nad 250 tisíc. Celý launch se pak zhustí do jedné hodiny, protože X rozhoduje o dosahu podle rychlosti zapojení v prvních 30 až 60 minutách.
+
+Nejživější část diskuse se ptá, co z toho bylo na Hacker News organické. Uživatel idiliv připomíná, že Jev tehdy vystoupal na titulní stránku HN, a nabízí tři vysvětlení: čistě organický úspěch, přeliv twitterové hype vlny, nebo tichá práce agentury i mimo X. Imustaskforhelp se kloní ke druhé variantě — sám prý Jev neznal, viděl ho nejdřív na Twitteru, pak na HN, a teprve potom ho začal upvotovat. Podotýká ale, že podobný nápad měl před Jevem jiný člověk, kterého HN setřela s tím, že ho neuměl prodat — dnes už víme proč, neměl 100 tisíc dolarů. CuriouslyC soudí, že HN je sice astroturfované, ale viralita na Twitteru tam front page vynese snadno i bez placené služby.
+
+Sám autor tornikeo se v diskusi vrací k firemnímu sloganu „We ENGINEER the X algorithm“ a píše, že se směje té drzosti, s jakou to mají na homepage. Přiznává, že doufá, že kvalita hraje v úspěchu na X aspoň dvacet procent. Uživatel option_greek je tvrdší: nejde o to být nahoře, ale zůstat tam nalepený díky placeným prázdným postům — „organic, ale houby“.
+
+Vedle toho se řeší, jestli článek není sám reklamou. agnosticmantis upozorňuje, že text nechtěně slouží jako marketing agentury, kterou popisuje, včetně ceníku a úspěchů, a přirovnává to ke kauze Cambridge Analytica. Ekonomický argument přidává alansaber: 100 tisíc za post je zaokrouhlovací chyba, pokud vám to pomůže vytáhnout další investiční kolo. Imustaskforhelp to dokládá čísly — Jev prý vybral 870 milionů dolarů při valuaci kolem 7,5 miliardy jen pár týdnů po launchi. robertjwebb to rámuje analogií s payolou, kdy label platil rozhlasovým DJům, a ptá se, kdo si kdy dělal iluze o byznysu jako takovém. mr_roboto dodává, že seznam bestsellerů NYT nemá s prodeji knih nic společného a je to reklamní fronta.
+
+Pozornost na síti se dá koupit a ti, kdo to dělají, to ani neskrývají — jen to nazvou jinak. Kdo na X uspěje bez rozpočtu, může to brát jako výkon, ne jako selhání.

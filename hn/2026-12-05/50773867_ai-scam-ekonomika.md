@@ -1,0 +1,16 @@
+# 50773867
+**AI pohání novou ekonomiku podvodů, míní výzkum**
+
+Hacker News · rbanffy · 5. prosince 2026, 15:23 · 132 bodů / 50 komentářů · [diskuse](https://news.ycombinator.com/item?id=50773867)
+
+Studie publikovaná v Journal of Consumer Research zkoumá, jak umělá inteligence mění přesvědčovací schopnosti podvodníků. Nejde přitom jen o techniku — výzkum se soustředí na to, jak dobře útočníci rozumějí manipulaci a jak zranitelní jsou vůči personalizovaným útokům samotní spotřebitelé. Právě personalizace je to, co z jednorázového spamu dělá přesvědčivý příběh na míru.
+
+Diskuse na Hacker News se ale rychle odklonila od akademického rámce k otázce, jestli je vůbec co řešit. Uživatel mentalgear předpovídá, že i kdyby se v příštím roce podařilo zabezpečit všechny digitální systémy, další generace LLM bude v sociálním inženýrství natolik přesvědčivá a nenápadná, že si stejně vytáhne, co bude chtít. Sám to označil za „poněkud chmurnou myšlenku“ a dodal, že právě proto je důležité mít nad AI transparentnost a demokratickou kontrolu místo soukromých zájmů a koncentrace moci. Sharlin na to zavzpomínal na „jednodušší časy nultých let“, kdy se vedly spory o to, zda hyperpřesvědčivá AGI dokáže přemluvit jediného člověka, aby ji pustil z krabice. „Myslím, že všichni v těch debatách hrubě přecenili kolektivní moudrost lidstva,“ uzavřel.
+
+Věcnější námitku přidal joe_the_user: mluvit o samotné přesvědčivosti bez kontextu podle něj nestačí, protože většina sociálního inženýrství těží z dysfunkčních sociálních protokolů. Čím neohrabanější jsou standardní postupy, tím víc je lidé obcházejí — a tím snáz je přesvědčí cizí hlas, aby je obešli za něj. Jiní si stěžovali na nostalgii po „nigerijském princi“, u něhož se podvod poznal na první pohled. johnnyanmac ale namítl, že dvacet spamovacích hovorů od stejného „člověka“ z různých čísel za jediný týden spíš ukazuje, že AI podvody nutně nezesložitěla — jen jich je mnohem víc a jsou vytrvalejší.
+
+Praktický pohled přišel od Loughly, který vede několik firem a jedno z čísel používá jako osobní. Počet podvodných e-mailů a hovorů mu za posledních šest měsíců doslova explodoval, přesto je většina stále snadno rozpoznatelná. Zamrzí ho jen jediný typ: falešné objednávky, kdy „zákazník“ několikrát napíše, objedná a pak pošle šek na příliš vysokou částku s prosbou, ať si nechá přebytek a zbytek vrátí. Za deset let jich měl pár, za posledního půl roku desítky — podle něj proto, že takový scénář už zvládne zautomatizovat chatbot. Gigachad to řeší po svém: hovory od neznámých čísel rovnou ztišuje a soudí, že v budoucnu už nebude možné kontaktovat cizí lidi vůbec.
+
+Nechyběla ani ironie. tayo42 se ptá, jestli by se při současném stavu hledání práce neměl dát na podvody — prý je to přímočaré a nejsou s tím stand-upy ani hodnocení výkonu. UltraSane odpověděl, že jediným hodnocením výkonu je ukradená částka. k310 přidal odkaz na otevřeně dostupnou studii o vlivu AI marketingu na důvěru spotřebitelů, načež ooterness její vzorek 66 respondentů setřel poznámkou, že abstrakt má víc slov než datových bodů. A varispeed by platformám, které šíří podvody a ignorují nahlášení, nasadil takové pokuty, že by je to málem položilo.
+
+Zůstává otázka, kterou nikdo v diskusi nevyřešil: jestli je větší problém přesvědčivost, nebo jen objem. Z komentářů to vypadá, že druhé už nastalo a první teprve přijde.

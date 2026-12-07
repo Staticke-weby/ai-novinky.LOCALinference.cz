@@ -1,0 +1,16 @@
+# 50785139
+**Mirage: vidění, OCR i segmentace ve 22 megabajtech na telefonu**
+
+Hacker News · modinfo · 6. prosinec 2026, 17:35 · 70 bodů / 14 komentářů · [diskuse](https://news.ycombinator.com/item?id=50785139)
+
+Cactus Compute vydalo Mirage, malý vision model pro telefony, wearables, roboty a další spotřební zařízení. Zvládne v jednom průchodu popsat scénu, detekovat objekty, číst text, vygenerovat segmentační masky, určit prostorové vztahy i udělat rozhodnutí. Na NPU Samsungu Galaxy S26 to trvá 74 ms end-to-end, na jeho CPU 107 ms. Model má 51,3 milionu parametrů a s 2bitovými Cactus Quants se vejde do zhruba 22 MB — soubor váží 21,6 MB. Běží ve stejných binárkách jako Needle a Whistle a vyzkoušet se dá přímo v prohlížeči, lokálně, bez odesílání fotek na server.
+
+Výstupem je strukturovaný JSON: popis scény, objekty s rámečky a atributy jako barva či materiál, masky, přečtený text s boxem a skóre, vztahy a události a nakonec krátká rozhodovací úloha. Názvy objektů nevycházejí z pevného seznamu tříd detektoru, ale generuje je jazykový model, takže model umí pojmenovat i věci mimo COCO. Popisy zvládá anglicky, německy, francouzsky, španělsky, italsky, nizozemsky a polsky. OCR čte jen latinku — 306 znaků od ASCII přes Latin Extended-A po vybrané symboly. V ukázce na obrázku ze COCO našel stopku a sloupek, včetně chybného akcentu v „ARRÉT“. Kdo už má textový LLM, může mu JSON předhodit jako obyčejný text; s Qwen3-0.6B to na 256 otázkách VQAv2 dalo 31,3 bodu ze 100.
+
+První reakce ale míří na slabiny. Uživatel fzysingularity píše, že generalizace modelu je „docela slabá“, a vidí potenciál v tom, kdyby šel rychle distillovat na nové domény z větších modelů. exe34 odpovídá vtipem: „Nevím, na co si stěžujete, namířil jsem to na kočku a řeklo to ‚baby‘.“ v9v připomíná své zkušenosti s jinými modely Cactus Compute — že trénovat malé modely je fajn, ale výstupy mu přišly nespolehlivé, pokud neměl velmi úzký případ použití. c0wb0yc0d3r to zkusil na x86 v prohlížeči a v custom POC: obojí vrací podobné, podle něj „špatné“ výsledky zhruba za sekundu, a velikost obrázku moc nehraje roli, protože model ho zmenšuje — což je právě důvod, proč jsou výsledky pro jeho účel slabé.
+
+Nejostřejší kritiku schytalo OCR. sky2224 píše, že „schopnosti OCR jsou upřímně otřesné“ a že RapidOCR a další specializované modely zvládnou víc i pod 20 MB. written-beyond se ptá, jestli by někdo nepostavil model na detekci rozmazání — kvalitnější snímek by podle něj pomohl všem OCR implementacím. stymaar namítá, že to jde triviálně i bez neuronových sítí, a sky2224 mu dává za pravdu: na rozostření není model potřeba, stačí algoritmus, který porovnává, jak prudce se barvy mění mezi sousedními pixely.
+
+Našly se i konkrétní nápady a praktické stížnosti. oever vidí využití v detekci notových osnov ve skladbách. exe34 se ptá, jestli to někdo rozjel na x86 a jak dlouho trvá obrázek kolem 800×600 — odpověď c0wb0yc0d3r už padla. aqua_coder řeší, proč se váhy modelu stahují znovu při každém nahrání dalšího obrázku, což mu připadá neefektivní.
+
+Mirage je tedy spíš důkaz, že se celý percepční stack vejde do dvou desítek megabajtů a na baterku, než hotový nástroj pro obecné použití — a diskuse to potvrzuje: nadšení z velikosti, pochybnosti o kvalitě.

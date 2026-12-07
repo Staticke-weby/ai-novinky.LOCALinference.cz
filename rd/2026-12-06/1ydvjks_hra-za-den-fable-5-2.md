@@ -1,0 +1,16 @@
+# 1ydvjks
+**Hru s buginou postavil za den. Bez zkušeností s Unity, jen s Fable 5.2**
+
+r/ClaudeAI · u/Delicious-Shower8401 · 6. prosinec 2026, 00:43 · 447 bodů / 93 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1ydvjks/)
+
+Trojrozměrný modelář, který v Unity pracoval úplně poprvé, postavil za zhruba 15 hodin hratelné demo s buginou. Veškerou práci v enginu přitom řídil z příkazové řádky přes agenta Hermes, který běžel na modelech Claude Fable 5.2 a Claude Opus 5.5. Začal s modelem vany z vlastního low-poly příspěvku, jehož kola byla svařená s rámem, vrátil se ke konceptu a buginu složil z jednotlivých dílů. Výsledkem je ale auto, se kterým se dá jezdit — ne hra.
+
+Zbytek pipeline stojí na generátorech: Nano Banana Pro dodal původní koncept i obrázky dílů, Meshy T2.5 vyrobil low-poly čtyřúhelníkové sítě včetně UV a textur, Blender 5.2 posloužil k sestavení a rigování a three.js k testovacím scénám v prohlížeči. Autor odhaduje, že zhruba 90 % projektu udělal prostými textovými prompty. Model vozu stáhl na přibližně 70 tisíc polygonů, kolo přestavěné z profilů z 48 tisíc na 4,8 tisíce trojúhelníků. Gumu testoval na stejném povrchu: tuhá guma naměřila 1,47 g, finální nastavení 1,33 g. Projekt ho stál kolem 300 kreditů na obrázky a zhruba 5–7 dolarů v Meshy, z týdenního limitu Claude Max spotřeboval asi polovinu — na Opus přešel ve chvíli, kdy narazil na strop Fable.
+
+Diskuse ale titulek rychle vrátila na zem. Nejvýše hodnocený komentář od u/lantzlayton s 267 body to říká bez obalu: „Tohle není hra, je to technický proof of concept jednoho interaktivního komponentu. No tak." u/AlwaysHopelesslyLost přitakává, že těžká část vývoje je ta kreativní a herní smyčka, se kterou nástroj nepomůže, a u/PedroArthurPA to shrnul do věty „90 % hry je game design". Nechybí ani přirovnání od u/Insane_Papos, že jde o někoho, kdo se naučil tisknout „hello world" a už si říká programátor.
+
+Druhá linka kritiky míří na to, co autor zamlčel. u/EnumeratedArray tvrdí, že s hotovými assety by tohle podle tutoriálu postavil někdo za 30 minut a zkušený autor za pár hodin — a dodává, že jemu Claude před pár dny udělal něco téměř identického. u/Aureon s 52 body to obrací jako poklonu: autor podle něj podceňuje vlastní znalosti, protože dostat auto na tuhle úroveň není nic, co by nástroje uměly samy od sebe, i když „zábavná hračka ještě není hra". Automatický souhrn po padesáti komentářích to potvrzuje: shoda je, že titulek přestřelil, bugina vypadá skvěle a fyzika baví.
+
+Věcný protinávrh přišel od u/khaled_soliman: podstatné není nářadí, ale dělba práce. Rozhodnutí o vkusu zůstala člověku — výběr designů, popisky ve screenshotu, přestavba z dílů — a agent dostal práci nudnou, ale kontrolovatelnou. Podle něj je to vzorec přenositelný i na lidi bez 3D zázemí, protože denní bariérou je teď úsudek, ne znalost softwaru. Praxe ale ukazuje, že úsudek je ta pomalejší část: u/Comet7777 upozorňuje, že modelování evidentně těží z autorových zkušeností, a u/vinis_artstreaks přidává vlastní zkušenost — bez AI by prý hru dělal roky.
+
+Kdo čekal hru, dostal velmi pěkné autíčko. Kdo čekal důkaz, že se vývoj her zlevnil, ten ho dostal taky — jen s tím rozdílem, že cenu teď platí vkus a vytrvalost, ne hodiny v editoru.

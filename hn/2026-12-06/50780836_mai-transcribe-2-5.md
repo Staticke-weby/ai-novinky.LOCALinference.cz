@@ -1,0 +1,20 @@
+# 50780836
+**MAI Transcribe 2.5: přepis řeči s diarizací za deset centů na hodinu**
+
+Hacker News · gmays · 6. prosince 2026, 05:03 · 412 bodů / 127 komentářů · [diskuse](https://news.ycombinator.com/item?id=50780836)
+
+Microsoft AI vydal MAI Transcribe 2.5, nástupce modelu MAI Transcribe 2, který sám patřil k nejsilnějším dostupným systémům pro rozpoznávání řeči. Nová verze je podle oznámení rychlejší a přesnější v přepisu i v diarizaci, tedy v rozlišování jednotlivých mluvčích, zvládne až 10 000 klíčových slov a pokrývá 65 jazyků. Hodinu audia zpracuje za méně než šest sekund a cena zůstává na deseti centech za hodinu nahrávky.
+
+Model je podle firmy stavěný na práci, kde záleží na každém slově — od oborového žargonu přes hlučné telefonáty až po přeplněné meetingy. Že jde o posun proti předchozí generaci, bere část diskuse jako fakt, protože dvojka už byla považována za velmi silnou. Otázkou zůstává, nakolik se to projeví v běžném provozu a jak si model stojí proti konkurenci, kterou Microsoft do srovnání nezahrnul.
+
+Právě na praktické nasazení míří nejsilnější část vlákna. killingtime74 používá předchozí verzi na diktování v Androidu přes OpenRouter a chválí ji jako „extrémně přesnou a velmi levnou“ pro jeho případ, jenže naráží na limity dotazů. copperx testuje 2.5 od včerejška a mluví o „totálním vítězi“, přičemž frustraci z rate limitů řeší vlastním klientem pro macOS, který posílá paralelní dotazy různým poskytovatelům. forsalebypwner je rád, že cena zůstala stejná jako u dvojky, a plánuje využít vyšší limit klíčových slov pro přepis policek a místních úřadů na radiových systémech P25 — konečně prý může přidat NATO fonetickou abecedu i všechny desítkové kódy typu „10-4“.
+
+Rychlost ale není pro všechny hlavní argument. gregsadetsky popisuje, že bojoval s přihlášením do Azure a chtěl to vzdát, dokud ho Claude nenavedl na playground.microsoft.ai, kde Transcribe 2.5 bez potíží přepsal čtyřiadvacetiminutové mp3 zhruba za dvacet sekund. satvikpendem to krotí: „Rychlost dnes není nic extra, většina modelů zvládne totéž, jde hlavně o míru chybovosti.“ dotancohen naopak oceňuje krátké přepisy pod čtyři sekundy a dodává zajímavý detail: jsou to právě ony, u kterých Whisper — jinak oblíbený — nepřidá na konec „thank you“.
+
+Neobvyklou kritiku přinesl sunaookami: v německé verzi stránky Microsoft zapomněl nahradit zástupný text a místo překladu tam zůstalo, že „toto bude prodejní argument modelu“ v němčině. Trapas to je hlavně proto, že jde o marketingovou stránku produktu, který má přesnost komunikace přímo v popisu.
+
+Zbytek diskuse se stočil k otevřeným modelům. Twirrim se ptal, čím nahradit Whisper pro lokální přepis, a dostal hned několik tipů: Parakeet od Nvidie, podle paulirish je Canary lepší a Nemotron 3.5 skvělý pro streaming v reálném čase, Zetaphor doporučuje Qwen 3 0.6B ASR a smcleod Parakeet TDT v univerzální variantě 0.6b jako „extrémně lehký, rychlý a přesný“. larnon namítá, že nic lepšího nenašel, protože Whisper umí dostat kontext v textové podobě, a vyzývá firmy, ať s open source pohnou — modely pro přepis a TTS prý nepotřebují mnoho parametrů.
+
+Věcně do toho vstoupil nshm: úspěch ASR podle něj nestojí jen na akustickém modelu, ale na součinnosti jazykového modelu s ním, takže fine-tuning pomůže jen částečně a nepřenáší se mezi jazyky. Malý model trénovaný na deseti tisících hodin jazykově specifických dat prý porazí velký model, který viděl deset hodin. a-r-t se ptal, proč většina modelů nativně neumí dvoukanálový přepis, tedy formát nejčastější u telefonních hovorů; nostrebored odpovídá, že takových dat je v tréninku málo a je potřeba vyřešit tři věci najednou — najít nahrávky více mluvčích, umět je rozdělit a umět je využít. Reubend to shrnul po svém: nabídka je fantasticky levná a rychlá, ale u modelu s uzavřenými váhami se mu těžko hledá nadšení.
+
+Pro čtenáře z toho plyne jednoduchý závěr: cena a rychlost už přestávají být tím, co přepis řeči rozhoduje — u firemního nasazení vyhraje ten, kdo zvládne žargon, diarizaci a telefonní hovory.

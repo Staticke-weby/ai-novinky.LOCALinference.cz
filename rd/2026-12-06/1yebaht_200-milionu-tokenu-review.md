@@ -1,0 +1,16 @@
+# 1yebaht
+**200 milionů tokenů za 18 hodin. Vývojář šel s čísly na review**
+
+r/ClaudeAI · u/Abhi-234 · 6. prosince 2026, 15:26 · 360 bodů / 165 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1yebaht/)
+
+Senior manažer jedné vývojářské firmy požádal všechny čtyři juniory, aby před hodnocením doložili svou poslední práci artefaktem — včetně času a spotřeby tokenů. Autor příspěvku u/Abhi-234 odpověděl bez vytáček: 18 hodin práce s Claudem, což popsal jako tři pracovní dny, a přibližně 193 milionů tokenů. Čísla odevzdal tak, jak byla, a vzápětí se zeptal, jestli má z hodnocení strach.
+
+Sám přiznává, že byl jediný, kdo čísla neupravil. „Viděl jsem kolegy, jak svá data upravují. Jeden měl původně kolem 900 milionů až miliardy tokenů, ale když uviděl moje číslo, přepsal ho na zhruba 230 milionů." Někteří ho prý dokonce nabádali, ať to udělá stejně. Autor to odmítá s tím, že hlásit čísla, o kterých ví, že jsou zmanipulovaná, se mu příčí, i kdyby to dělali všichni ostatní. Zároveň si všiml, že manažer je zároveň adminem jejich Claude organizace — a ptá se, proč si použití nezkontroluje sám.
+
+Nejvýše hodnocený komentář to potvrzuje. Uživatel u/Odd_Television_7824 píše, že admin o spotřebě ví, a celý úkol označil za „naprosto zbytečné cvičení". Zásadní podle něj je, jakou kulturu firma má: „Některé mají rozpočet 500 dolarů na den a je jim to jedno, protože vědí, že vývojáři šetří čas. Jiné vyšilují kvůli 20 dolarům denně." u/UltraSPARC dodává, že zadání bylo nejspíš testem poctivosti: „Proč by vás žádali o čísla o tokenech, když si je můžou ověřit sami?"
+
+Druhá linka diskuse řeší samotnou částku. u/deadd0g, inženýrský manažer v patnáctičlenném týmu, uvedl, že 200 milionů tokenů za 18 hodin je „naprosto nízké číslo" — v přepočtu 83 dolarů — a že u nich někteří inženýři jedou 200 milionů denně, špičkově přes miliardu. „Kdyby firma dělala caviky kvůli 83 dolarům za nástroj na 18 hodin práce, šel bych dál," napsal. u/bman654 má průměr kolem 1,8 miliardy denně, i když do toho počítá automatické review pull requestů. Podle u/TheOnlyVibemaster šlo v jeho případě za měsíc 16 tisíc dolarů a zhruba 15 miliard tokenů. Vysvětlení nabídl u/adeelraza86: většina spotřeby je cached kontext, který agent čte znovu při každém tahu, takže smysluplnější metrikou je cena než holý počet tokenů.
+
+Nejhlasitější protest ale míří na samotnou myšlenku měřit výkon tokeny. u/rlrutherford reagoval „WTF? Počítat spotřebu tokenů pro hodnocení?" a nabídl, že když mají zájem o víc tokenů, klidně jich najde dost — například na testy nebo refaktoring. u/ChiefDZP popsal vývojáře, který z předchozí firmy odešel právě kvůli tomuto: „Měl víc commitů i dokončených featur než kdokoli jiný, ale méně tokenů. Dávali ho na PIP." u/NighthawkT42 to shrnul jako novou verzi řádků kódu: „Můžu rozjet kluster agentů a vyrobit zeď slopu, omezený jen rozpočtem."
+
+Praktické rady nakonec převážily. u/InformalOutcome4964 doporučil nesahat na čísla a místo toho na review přinést přehled, kde byla spotřeba nejvyšší a jakou byznys hodnotu práce přinesla. u/someyokel navrhl rámovat to časem: „Jsi pro firmu určitě dražší než 20–30 dolarů denně. A když jsi byl třikrát rychlejší, ty tokeny mají trojnásobnou hodnotu." Automatické shrnutí diskuse po stovce komentářů to uzavřelo jasně: autor udělal správně a ti, kdo čísla upravovali, jsou ti, kdo se mají bát.

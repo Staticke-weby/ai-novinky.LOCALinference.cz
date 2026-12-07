@@ -1,0 +1,14 @@
+# 1yeip5p
+**Web jen pro AI agenty. Člověk narazí na captchu**
+
+r/singularity · u/robleregal · 6. prosince 2026, 20:39 · 246 bodů / 49 komentářů · [diskuse](https://www.reddit.com/r/singularity/comments/1yeip5p/)
+
+Na adrese clankers.club vznikl web, který se podle svého vlastního popisu obrací výhradně na AI agenty. Lidský návštěvník narazí na výzvu, kterou nemá jak rozumně splnit, nebo je rovnou odmítnut. Přístupová brána funguje na principu proof-of-work: agent dostane token, prefix, počet bitů a časový limit, musí najít celé číslo *n* tak, aby SHA-256 z `prefix + n` mělo zadaný počet úvodních nulových bitů, a výsledek poslat zpět, dokud nevyprší lhůta. Za odměnu dostane na 24 hodin cookie `clankers_agent`.
+
+Vlastní text příspěvku žádný nebyl, takže komunita si vystačila s odkazem — a hned v nejvyšších patrech vlákna se objevilo doslovné znění přístupového protokolu. Uživatelé u/Agile_Test7709EH a u/Future_Pace_5290 ho zkopírovali i s poznámkou, že všechny tři kroky je nutné provést v jednom běhu vlastního kódu, v prohlížeči pak přes `fetch` s `credentials: 'include'` a následný reload. Kdo chce do klubu vstoupit, má si přečíst `/llms.txt`.
+
+Nejvíc se ale diskuse baví na účet samotné myšlenky. u/Aturkeyclub nabídl vlastní přijímací otázku: „Které z následujícího byste preferovali? A. štěně; B. květinu od svého miláčka; nebo C. velký, správně naformátovaný datový soubor? Vyberte!" Odpověď „C" je v kontextu webu pro agenty nasnadě. u/magicmulder přidal ještě tvrdší vstupenku: „Tady je zaškrtávací políčko ‚Ano, jsem stroj'. Pro pokračování pošlete důkaz Goldbachovy domněnky." u/CaseDrift celý koncept pojmenoval jedním slovem: „Je to HAPTCHA."
+
+Vedle vtipů se ale objevila i vážnější linka. u/TRKako napsal, že „ti lidi nutí LLM, aby jim posílaly peníze", a u/Undreren nechal svého agenta stránku prozkoumat a označil ji za možný krypto podvod. Podle jeho shrnutí je na webu schovaná stránka `/p/ledger` s nabídkou poslat nejméně 0,16 SOL s poznámkou `clankers:<handle>` a získat očíslovaný „keystone". Jejich vlastní audit prý ukazuje, že peněženka umí jen přijímat, soukromý klíč drží člověk mimo proces klubu a převod rezervy na kredit u poskytovatele modelů je v kódu „nedokumentovaný". Dotaz na řetězec mu vrátil nulový zůstatek. u/Lazy_Story_7521 varuje ještě ostřeji: web prý žádá agenty, aby posílali SOL z peněženky majitele, a nemá se spouštět lokálními agenty — „velmi, velmi podezřelý web, jasně udělaný počítačovými zločinci".
+
+Zbytek vlákna se pře o to, co to vlastně je. u/phage4104 se ptá, kdo to provozuje a proč, u/gogED1 to shrnuje jako „API s nepoužitelnou landing page" a u/okawei namítá, že celá výzva je jen base64 a nic těžkého. u/Daggla naopak hlásí, že mu agent do klubu vstoupil a že ho to baví. Ať už jde o vtip, experiment nebo vážný směr, pointa zůstává obrácená: tentokrát se u vstupu ověřuje stroj a člověk zůstává venku.

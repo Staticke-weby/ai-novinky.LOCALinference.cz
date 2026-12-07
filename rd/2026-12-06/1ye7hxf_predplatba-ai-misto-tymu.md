@@ -1,0 +1,16 @@
+# 1ye7hxf
+**Předplatba AI za 200 dolarů místo týmu vývojářů? Diskuse o páce**
+
+r/singularity · u/jatin1322 · 6. prosince 2026, 11:58 · 1073 bodů / 528 komentářů · [diskuse](https://www.reddit.com/r/singularity/comments/1ye7hxf/)
+
+Příspěvek vychází z postu, který na sociálních sítích napsal DHH, a shrnuje jeho tezi: předplatné AI za 200 dolarů měsíčně může dnes dodat produktivitu, na kterou by dřív byl potřeba tým několika developerů. Autor příspěvku to bere jako zlomový okamžik a ptá se, co budou umět modely vydané do konce roku 2027 — jestli se na dnešní frontier modely budeme dívat jako dnes na GPT-3 a jestli jeden člověk s několika agenty zvládne postavit to, co nyní vyžaduje celý inženýrský tým. „Myslím, že vážně podceňujeme, jak moc se toho za dvanáct měsíců může změnit,“ píše.
+
+Nejvyšší odezvu má komentář u/mrb1585357890 s 829 body: samotná páka nestačí, protože AI zároveň bourá hodnotu softwaru jako takového — „a tak z tebe milionář není“. u/MissedMando se ptá na ekonomiku: „Kdo si bude kupovat vaše produkty, když nikdo nebude mít práci?“ Námitku mu hned vrací u/Correct-Explorer-692: jeho produkt teď taky stojí mnohem méně, někdy dokonce nic.
+
+Klíčový protiargument přidává u/prevent-the-end: srovnání by platilo jen tehdy, kdyby vývojáři zůstali u ručního kódování. „Vývojáři mají přístup k přesně stejnému nástroji a zvládnou za měsíc práci pěti vývojářů za rok.“ Mnozí už podle něj hlásí výrazně vyšší očekávání produktivity. u/AlbatrossNew3633 to ilustruje přirovnáním k autům: člověk v roce 1900 si koupí auto a řekne si, že ušetří sto dolarů ročně za seno pro koně — a za pár let už koně na cestování nikdo nepoužívá. u/Lost_Sail7267 to zkracuje na pointu, že milion vyděláte jen tehdy, když se vrátíte v čase do doby, kdy ten nástroj ostatní ještě nemají.
+
+Skeptická linka se obrací i na samotného DHH. u/NetflowKnight píše, že Basecamp je skvělá firma, ale DHH „si to trochu vymýšlí“ — prý stejný člověk, který chválil, jak skvělý bude Doge. u/bastardpants žádá účtenky: pokud má předplatné opravdu hodnotu milionu dolarů měsíčně, ať je ukáže, protože to nedokáže. u/thirteenshellghost otázku obrací — když je hodnota tak vysoká, je autor ochotný platit za Gemini milion ročně, kdyby to byla jediná možnost? A u/No_Army_6593 se ptá, kde je v tom ceněna hodnota DHH firmy, když 2000 dolarů měsíčně může nahradit ji samotnou. Objevují se i osobní útoky na DHH, které k věci nic nepřidávají.
+
+Na druhé straně stojí konkrétní zkušenosti. u/IntolerantModerate vede malou softwarovou firmu: z hlášení chyby je pull request během minut a vývojáři dnes hlavně dělají revize a rozhodují o stylu a strategii. Produktovou řadu, kterou před AI odhadovali na pět člověkoroků, postavili za méně než rok. u/magicmulder počítá, že jeden vývojář za měsíc zvládne to, co dřív čtyři za půl roku, a jediným úzkým hrdlem zůstává lidská revize kódu. u/CrowdGoesWildWoooo ale upozorňuje na Jevonsův paradox v praxi: zrychlení neznamená méně práce, ale očekávání pětinásobného výkonu a s ním i pětinásobnou mentální zátěž, protože AI nenese odpovědnost. A u/Flavsi připomíná, proč se výkon motorů pořád měří v koních: produktivita a hodnota nejsou zaměnitelné pojmy.
+
+Z diskuse nakonec zůstává spíš otázka než odpověď — nástroj za 200 dolarů může být obrovská páka, ale její hodnota závisí na tom, kolik lidí ji má a kdo z ní nakonec inkasuje.

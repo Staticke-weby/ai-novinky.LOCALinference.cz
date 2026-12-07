@@ -1,0 +1,16 @@
+# 1ydx6zv
+**Deník, který odpovídá: aplikace s Claudem na studium**
+
+r/ClaudeAI · u/ZhichGaming · 6. prosinec 2026, 02:02 · 621 bodů / 121 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1ydx6zv/)
+
+Student si postavil iPadovou aplikaci, ve které Claude píše a kreslí přímo do jeho poznámek. Inspiroval se deníkem Toma Riddla z Harryho Pottera a chtěl zápisník, který mu při studiu odpovídá. Stisknutím Apple Pencil se obsah plátna odešle modelu, ten látku buď vysvětlí, nebo příklad rovnou dopočítá na tabuli. Aplikace umí importovat i PDF se zadáními od učitele — autor tvrdí, že díky tomu zvládl úlohy za poloviční čas, protože nemusel přepisovat čísla do kalkulačky. Zatím běží jen na iPadu, během bety je zdarma a autor hledá 50 testerů.
+
+Uvnitř pracuje Haiku 5.5 s medium thinking a nástroji pro čtení a zápis. Obrázky dostává s popisky a souřadnicemi, aby věděl, kam má psát, a výstup se vykresluje rukopisem ve správné velikosti — první tah ale reálně trvá kolem deseti sekund, ve videu je proto zrychlený čtyřikrát až osmkrát. Základ aplikace napsal s přáteli jako projekt do předmětu OOP a zbytek nechal dodělat Claude Code v jedné orchestrátorské session, včetně malého testovacího prostředí, které agentovi ověřovalo, že opravy opravdu fungují.
+
+Diskuse se ale rychle stočila jinam. Nejvýše hodnocený komentář u/quibble42 je jen krátká věta: „Neprocházíš si svými příklady." u/Infini-Bus to rozvedl — smyslem psaní poznámek je si látku zapamatovat právě tím aktem, a poznámky, které se doplní samy, ten účel popírají. Přirovnal to ke koupi encyklopedie s tím, že z ní má člověk poznámky. u/butts-carlton to shrnul ještě stručněji: „Takže aplikace na opisování domácích úkolů?"
+
+Autor se brání, že pokud chce někdo podvádět, může už dnes použít Claude nebo GPT, a jestli mu nástroj pomůže, záleží na tom, jak ho používá. Kritikům to nestačí: demo podle nich ukazuje přesně to, co zpochybňují — zakroužkování příkladu a jeho vyřešení od nuly. u/BrothaaRollins napsal, že cílem měl být nástroj na učení, ale vznikl nástroj z pohodlnosti, aniž by se autor zajímal o to, co skutečně podporuje zapamatování a porozumění. u/Proxy-Pie varuje, že „atrofie mozku je další společenská krize". Proti tomu stojí u/pandavr: každá technologie má chytré a líné použití a s kalkulačkou nebo počítačem společnost taky nespadla.
+
+Zazněly i praktické výhrady. u/LoneFox4444 podobný nápad zkoušel na tabletu reMarkable a zajímal se hlavně o model a čekání — dlouhé odezvy u chytrých modelů jsou podle něj hlavní kámen úrazu. u/CardiologistSame2512 to odbyl slovy, že aplikace nemá žádnou obranu proti kopírování, a u/ClemensLode se ptal, jaký je rozdíl oproti tomu prostě napsat Claude Code „vyřeš rovnici v tom PDF". u/-khorum- doporučil nasadit to jako artifact, což ušetří náklady i hosting, a u/LordKlavier chtěl integraci s lokálními modely. u/aabajian přišel s nápadem udělat z toho systémovou funkci: jeho žena studuje veterinární medicínu a ocenila by, kdyby mohla zakroužkovat cokoli na obrazovce a poslat to Claudovi.
+
+Nejzajímavější je, že se v diskusi nehádají o tom, jestli to funguje, ale o tom, k čemu to je. Aplikace, která umí vysvětlit postup, může být skvělý tutor — jen to zatím nikdo ve vlákně neviděl v akci.

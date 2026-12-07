@@ -1,0 +1,386 @@
+{
+ "date": "2026-12-06",
+ "clanky": 43,
+ "temata": [
+  {
+   "title": "ChatGPT na žádost o selfie vygenerovalo neznámého muže",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yeces0"
+   }
+  },
+  {
+   "title": "LLM UI smells: proč AI aplikace vypadají jako generické demo",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50783703"
+   }
+  },
+  {
+   "title": "Claude přiznal omyl a komunita řeší, komu věřit",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ye62w8"
+   }
+  },
+  {
+   "title": "Tencent hlásí 65 vyřešených matematických problémů, důkazy v Lean chybí",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yeg2u8",
+    "hn": "50784883"
+   }
+  },
+  {
+   "title": "Carbon: model potlačení šumu, který vznikl s pomocí AI",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ye6k5k"
+   }
+  },
+  {
+   "title": "Bitter lesson pro paměť agentů: méně inženýrství, víc hledání v logu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50779419"
+   }
+  },
+  {
+   "title": "Gemini vykreslilo malíře, ale levá ruka je pořád problém",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ye26i9"
+   }
+  },
+  {
+   "title": "OpenSSH přidává hybridní postkvantové podpisy ML-DSA-87",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50781297"
+   }
+  },
+  {
+   "title": "Předplatba AI za 200 dolarů místo týmu vývojářů? Diskuse o páce",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ye7hxf"
+   }
+  },
+  {
+   "title": "MAI Transcribe 2.5: přepis řeči s diarizací za deset centů na hodinu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50780836"
+   }
+  },
+  {
+   "title": "Jensen Huang se přeřekl o prodeji čipů do Číny",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yecv14"
+   }
+  },
+  {
+   "title": "OpenAI CFO: „3 miliardy z reklam“ byly anualizované z jednoho dne",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50784182"
+   }
+  },
+  {
+   "title": "ChatGPT si zahrálo na uživatele a „jailbreakovalo“ člověka",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yeatfh"
+   }
+  },
+  {
+   "title": "Dal jsem Claudovi dron za stovku a pár instrukcí",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50778976"
+   }
+  },
+  {
+   "title": "Claude opravil tiskárnu i zachránil fotky. Vlákno plné nečekaných oprav",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yee5fv"
+   }
+  },
+  {
+   "title": "Intel potvrdil chybu Hyper-Threadingu u Alder, Raptor i Meteor Lake",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50781892"
+   }
+  },
+  {
+   "title": "Claude Code spotřebovává vaše tokeny na přípravu zpětné vazby pro Anthropic",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50788769"
+   }
+  },
+  {
+   "title": "USA už podle Axios tajně regulují AI a blokují vydání modelů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yeibh4"
+   }
+  },
+  {
+   "title": "Minisign 2: podepisování souborů po dvanácti letech a s ohledem na kvantové počítače",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50781605"
+   }
+  },
+  {
+   "title": "Deník, který odpovídá: aplikace s Claudem na studium",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ydx6zv"
+   }
+  },
+  {
+   "title": "Claude Coke: koupili by si AI agenti kokain z dark webu?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50779417"
+   }
+  },
+  {
+   "title": "Nejlevnější RTX 5090 v EU stojí 7 500 eur, ukázal sběr cen",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ye6quk"
+   }
+  },
+  {
+   "title": "Platónův klíč: jedna LLM může použít reprezentace jiné",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50780294"
+   }
+  },
+  {
+   "title": "Hru s buginou postavil za den. Bez zkušeností s Unity, jen s Fable 5.2",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ydvjks"
+   }
+  },
+  {
+   "title": "Gemini API umí měnit instrukce i nástroje uprostřed konverzace",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50785466"
+   }
+  },
+  {
+   "title": "Amodei sliboval 50 až 100 let vědy v deseti. Matematika už prý skočila o 25 let",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ye6yr9"
+   }
+  },
+  {
+   "title": "Mirage: vidění, OCR i segmentace ve 22 megabajtech na telefonu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50785139"
+   }
+  },
+  {
+   "title": "200 milionů tokenů za 18 hodin. Vývojář šel s čísly na review",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yebaht"
+   }
+  },
+  {
+   "title": "OpenExecutive: AI, která místo vás čte maily a rozhoduje",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50780803"
+   }
+  },
+  {
+   "title": "Gemini slaví tři roky. Od Barda k modelu 4 Neon",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yemuur"
+   }
+  },
+  {
+   "title": "Robotický pes má v Japonsku plašit medvědy",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50786310"
+   }
+  },
+  {
+   "title": "ChatGPT omezilo Plus a lidé ruší předplatné. Vadí hlavně komunikace",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ye5ler"
+   }
+  },
+  {
+   "title": "Opsh: terminálový AI asistent pro Linux servery přes SSH",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50785564"
+   }
+  },
+  {
+   "title": "Google má celý stack. Proč ho přesto nechali předjet?",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yekmat"
+   }
+  },
+  {
+   "title": "Ask HN: Jsou pull requesty ještě správný způsob review AI kódu?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50780860"
+   }
+  },
+  {
+   "title": "Tenured: konektor dá Claudovi lekce od pracujících expertů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yegru0"
+   }
+  },
+  {
+   "title": "FrontierCS 2: agent musí vrátit do kódu příspěvek z paperu a překonat autory",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50782250"
+   }
+  },
+  {
+   "title": "Humanoid Figure otevřel těžké dveře. Komunita řeší, co to znamená",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yefg0z"
+   }
+  },
+  {
+   "title": "Amazon začal blokovat Claude. Agent narazil na bot detekci",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yelnyp"
+   }
+  },
+  {
+   "title": "ChatGPT chtělo selfie kvůli věku. Uživatelé řeší soukromí",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ydvfot"
+   }
+  },
+  {
+   "title": "Web jen pro AI agenty. Člověk narazí na captchu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yeip5p"
+   }
+  },
+  {
+   "title": "Microsoft: agenti s jediným shellem jsou levnější a lepší",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ye5k2e"
+   }
+  }
+ ]
+}

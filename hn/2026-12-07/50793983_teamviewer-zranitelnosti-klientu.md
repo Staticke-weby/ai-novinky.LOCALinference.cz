@@ -1,5 +1,5 @@
 # 50793983
-**TeamViewer opravil řetěz kritických zranitelností ve klientech**
+**TeamViewer opravil řetěz kritických zranitelností v klientech**
 
 Hacker News · gaybees · 7. prosince 2026, 12:35 · 537 bodů / 146 komentářů · [diskuse](https://news.ycombinator.com/item?id=50793983)
 

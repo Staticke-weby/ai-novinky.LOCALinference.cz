@@ -13,7 +13,7 @@ Zařazena jsou témata AI/ML, agentů, hardwaru, vývojářských nástrojů, so
 | # | Titulek | Skóre | Komentáře |
 |---|---|---:|---:|
 | 1 | [DoorDash a únik 274 milionů účtů. Uživatelé se ptají, jestli je vůbec informoval](50795410_doordash-unik-274-milionu.md) | 538 | 157 |
-| 2 | [TeamViewer opravil řetěz kritických zranitelností ve klientech](50793983_teamviewer-zranitelnosti-klientu.md) | 537 | 146 |
+| 2 | [TeamViewer opravil řetěz kritických zranitelností v klientech](50793983_teamviewer-zranitelnosti-klientu.md) | 537 | 146 |
 | 3 | [Adobe zdarma? AI klony Creative Suite už zvládnou základy, píše autor](50792816_ai-klony-adobe-zdarma.md) | 529 | 431 |
 | 4 | [Neprivilegovaní uživatelé mohou od jádra 4.11 převzít TCP porty na Linuxu](50800677_linux-hijack-tcp-portu.md) | 496 | 116 |
 | 5 | [Vibecoding na útesech. Terénní vědci si s Claudem staví nástroje bez programátorů](50797510_vibecoding-terenni-vedci.md) | 492 | 281 |

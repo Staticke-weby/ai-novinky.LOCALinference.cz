@@ -1,0 +1,287 @@
+{
+ "date": "2026-12-07",
+ "clanky": 32,
+ "temata": [
+  {
+   "title": "MiniMax přesunul KV cache z GPU paměti na SSD. Slibuje 176× nižší cenu za gigabajt",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yeykir"
+   }
+  },
+  {
+   "title": "DoorDash a únik 274 milionů účtů. Uživatelé se ptají, jestli je vůbec informoval",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50795410"
+   }
+  },
+  {
+   "title": "Gemini Neon baví komunitu. Model se chová jako šéf, který rozdává příkazy",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yf6o6c"
+   }
+  },
+  {
+   "title": "TeamViewer opravil řetěz kritických zranitelností ve klientech",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50793983"
+   }
+  },
+  {
+   "title": "Vibe coding končí u jednotlivce. Aplikace pro masy z takových projektů nevzniknou",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yf1968",
+    "hn": "50797510"
+   }
+  },
+  {
+   "title": "Adobe zdarma? AI klony Creative Suite už zvládnou základy, píše autor",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50792816"
+   }
+  },
+  {
+   "title": "DeepSeek přelstili přes leetspeak. Model uznal Tchaj-wan jako zemi",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yf4cpk"
+   }
+  },
+  {
+   "title": "Neprivilegovaní uživatelé mohou od jádra 4.11 převzít TCP porty na Linuxu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50800677"
+   }
+  },
+  {
+   "title": "Fyzici dali AI 50 nevydaných problémů. Ve sporech měla pravdu AI, ne experti",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yffe4g"
+   }
+  },
+  {
+   "title": "Qwen4-35B-A3B dostal necenzurovanou verzi Unbound. Opravila i únik čínských znaků",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yf9a5w"
+   }
+  },
+  {
+   "title": "P-256 po 29 letech končí. Křivka, na které stojí TLS i passkeys, ztrácí bezpečnostní rezervu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50794739"
+   }
+  },
+  {
+   "title": "Průměrný uživatel a AI nadšenec žijí v jiných světech. Rozdíl dělá přístup",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yfb0ln"
+   }
+  },
+  {
+   "title": "Cohere vydal Transcribe 2. Open-weight přepis řeči vede žebříček ASR",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50799662"
+   }
+  },
+  {
+   "title": "Musk místo univerzálního příjmu slibuje „epic income“. Komunita to považuje za výsměch",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yetcte"
+   }
+  },
+  {
+   "title": "„AI dovednost“ je mýtus, tvrdí Ask HN. Rozhoduje znalost oboru a síla modelu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50796504"
+   }
+  },
+  {
+   "title": "Nejvyšší čínský humanoid měří 2,05 metru. Kůže ucítí sílu 0,005 newtonu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yf2zfn"
+   }
+  },
+  {
+   "title": "Dvacet let stará chyba IPv6 obchází firewall. Opravit je nutné hned",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50800830"
+   }
+  },
+  {
+   "title": "Učitel chemie po 22 letech neuměl programovat. S Claudem vydal ChemFig Studio",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yey3az"
+   }
+  },
+  {
+   "title": "GitHub potřebuje nástroje pro kolektivní moderaci, píše maintainer",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50797440"
+   }
+  },
+  {
+   "title": "Genisom NEO1 vyběhl čtyřicetistupňový svah. Humanoidi se předhánějí v pohybu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yf6u1w"
+   }
+  },
+  {
+   "title": "Kdo stojí za rezidenčními proxy. Studie mapuje backhaul sítě uživatelských zařízení",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50797112"
+   }
+  },
+  {
+   "title": "MifBlender dal Claudovi 700 příkazů pro Blender. Konec tichých chyb v 3D",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yeue0r"
+   }
+  },
+  {
+   "title": "Bento rozebírá cizí aplikace. S vaším AI modelem vás naučí, jak jsou postavené",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50796407"
+   }
+  },
+  {
+   "title": "Agent Hub propojí Claude Code, Codex i Cursor v jedné místnosti. Běží jen lokálně",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yez16v"
+   }
+  },
+  {
+   "title": "Kultura se zplošťuje i v éře AI. New Yorker si všímá univerzálního vkusu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50795092"
+   }
+  },
+  {
+   "title": "NSA zastavila výzkum kryptografie u Googlu, OpenAI i Anthropicu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yf73lg"
+   }
+  },
+  {
+   "title": "New York vypnul AI ve Vyhledávání Google. Distrikt se pře s Googlem o podobu výuky",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50798847"
+   }
+  },
+  {
+   "title": "Claude Project Coordinator: místo chaotických chatů jeden malý tým",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yf74ac"
+   }
+  },
+  {
+   "title": "Maxwell zrychlil DeepSeek-v4.1-Flash na B200. Výkonem prý překonal srovnatelné GB300",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50792703"
+   }
+  },
+  {
+   "title": "AI routery unikají klíče i tajemství. Zero Data Retention v praxi nic neznamená",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yf9q51"
+   }
+  },
+  {
+   "title": "Kongres: Čína chce americké firmy navyknout na své open-weight modely",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yffkkd"
+   }
+  }
+ ]
+}

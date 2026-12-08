@@ -1,0 +1,18 @@
+# 1yey3az
+**Učitel chemie po 22 letech neuměl programovat. S Claudem vydal ChemFig Studio**
+
+r/ClaudeAI · u/irrfin · 7. prosince 2026, 09:30 · 331 bodů / 50 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1yey3az/)
+
+Dvaadvacet let učí chemii a nikdy neprogramoval. Claude Code si poprvé otevřel v září a po třech měsících vydal ChemFig Studio — aplikaci, která kreslí chemické obrázky v kvalitě použitelné do testu: titrační křivky, PES spektra, částicové diagramy nebo galvanické články. Doteď prý měl na výběr mezi rozmazaným snímkem z učebnice, hodinou válčení s tvary v PowerPointu a LaTeXem. Aplikace je zdarma pro učitele, školy i studenty, běží offline a nemá v sobě žádnou umělou inteligenci.
+
+Právě na tom si autor zakládá. Obrázky nevznikají odhadem, ale z reálné chemie: pH titrace počítá z úplné rovnice nábojové bilance, Lewisovy struktury vybírá podle formálního náboje a u galvanických článků určuje anodu z hodnot E°. Data nevypadají jako černá skříňka — každý obrázek doprovází panel „Computed values" s každým číslem, které se při výpočtu použilo, takže učitel si výsledek může přepočítat. Před vydáním si autor s Claudem postavil i automatické kontroly samotné chemie, protože špatná křivka v testu je podle něj skutečný problém. Všech 34 typů obrázků nejdřív namapovali na jednotky AP kurzu a stavěli je v šesti verzích, ne najednou.
+
+Nejvíc ho hřeje funkce, která vznikla z učitelské praxe: jedním klikem vygeneruje varianty testu A až H s odlišnými, ale ekvivalentními hodnotami, a každá dostane vlastní klíč. u/Individual_Big873 to shrnul po svém — kdo opisuje od souseda, má teď šanci jedna ku osmi, že vůbec dostane stejná čísla. u/HiroHyun dodává, že překreslovat každou titrační křivku ručně jen kvůli tomu, aby se nedalo opisovat, musí být utrpení.
+
+Diskuse se ale vedla hlavně o tom, proč v aplikaci žádné AI za běhu není. u/Ever_Penolope píše, že ho právě to přesvědčilo: čísla spočítaná z nábojové bilance jsou lepší než model, který hádá, jak chemie vypadá. u/vikkiliang pojmenoval stejnou zkušenost z vlastních nástrojů — výstup vypadá správně, dokud nepropadne oborová kontrola, a rozdíl mezi demem a něčím, co učitel položí na stůl, dělají automatické testy chemie, ne uživatelského rozhraní. u/Embarrassed_Cost2533 se proto ptá, jak autor ověřoval okrajové případy titračních křivek, a u/SawToothKernel zkouší hranice jinak: co se podle aplikace děje vpravo nahoře od kritického bodu fázového diagramu vody.
+
+Nejvýše hodnocený komentář ale není o chemii. u/ikrasnopolsky radí zapnout GitHub Pages: jeden přepínač v nastavení repozitáře a HTML soubor se změní na přímý odkaz v prohlížeči, čímž se obejdou instalátory, které školní IT blokuje, a učitelé bez programování neutečou hned na stránce s releases. Mínusy naopak dostal u/Budget-Kelsier s radou, že za dvacet dva let mohl ušetřit čas, kdyby se dávno naučil Python. Automatické shrnutí vlákna to komentuje po svém: smysl je podle něj v tom, dát expertům možnost tvořit, aniž by se z nich nejdřív museli stát programátoři.
+
+Zbytek vlákna je sbírka podobných příběhů. u/CptSpringare učí matematiku a informatiku a po dvou týdnech s Claudem má učební aplikaci, která studentům skládá denní moduly z rozvrhu a ročního plánu, k tomu aplikaci pro učitele s oknem na projektor. u/circleback řešil částicové diagramy interaktivními animacemi, třeba co se děje s částicemi v čaji, když se ohřívá. A u/Titans_Eventually si všiml souboru `beer.png` s křivkou pro CuSO4 a nabídl dvě vysvětlení: čištění pivovarského vybavení, nebo že je to recept na Bud Light.
+
+Pro učitele, který si nikdy nevěřil na kód, je to hlavně důkaz, že doménová znalost pořád rozhoduje — Claude dodal inženýrství, chemii a soud o tom, co patří do testu, musel dodat autor.

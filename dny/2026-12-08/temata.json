@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-08",
+ "clanky": 32,
+ "temata": [
+  {
+   "title": "Anthropicův matematik Alpöge tvrdí, že vyřešil abc domněnku",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yfylv1"
+   }
+  },
+  {
+   "title": "Copilot Fusion: GitHub míchá modely podle obtížnosti úkolu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50811663"
+   }
+  },
+  {
+   "title": "Google vydal Nano Banana 3. Rozdělí obrázek na vrstvy",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yg2lvn",
+    "hn": "50810966"
+   }
+  },
+  {
+   "title": "Kognitivní offload: AI přebírá myšlení a komunita se bojí",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yg45df"
+   }
+  },
+  {
+   "title": "Minimail: e-mailový klient pro člověka i AI agenty",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50807502"
+   }
+  },
+  {
+   "title": "Od 100 tisíc tokenů k milionům. Kontextová okna rostou",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yg37j3"
+   }
+  },
+  {
+   "title": "Knuthova vánoční přednáška: Claude a Umění programování",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50809071"
+   }
+  },
+  {
+   "title": "Velký filtr jako AI? Fermiho paradox dostal novou verzi",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yg7ecf"
+   }
+  },
+  {
+   "title": "Senátoři, kteří zpovídali Nvidii, dostali peníze napojené na Anthropic",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yg6iiq",
+    "hn": "50812001"
+   }
+  },
+  {
+   "title": "Claude našel trpasličí planetu ve starých datech",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yg8vq6"
+   }
+  },
+  {
+   "title": "Stav AI 2026: agenti poslali 79 % tokenů přes OpenRouter",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50810899"
+   }
+  },
+  {
+   "title": "LM Studio na 8 GB VRAM: 10 tokenů za sekundu nestačí",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yflmzs"
+   }
+  },
+  {
+   "title": "Lokální LLM je tady: Qwen4 35B v Copilotu jako denní nástroj",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50806994"
+   }
+  },
+  {
+   "title": "MoE streaming v llama.cpp přesune experty na disk",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yg0ct2"
+   }
+  },
+  {
+   "title": "Anthropic zaplatil první část settlementu, Bloomsbury dostal 7,2 milionu liber",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50809692"
+   }
+  },
+  {
+   "title": "Obrácená špičatá inteligence. Proč je AI jiná než člověk",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yftr6o"
+   }
+  },
+  {
+   "title": "Nvidia se distancuje od prověřování zákazníků kvůli pašování čipů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50807583"
+   }
+  },
+  {
+   "title": "Just Add Z: z fotky udělá rigovanou 3D postavu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yfn7eu"
+   }
+  },
+  {
+   "title": "Proč je superhumánní přesvědčování AI vážnější riziko, než se zdá",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50813038"
+   }
+  },
+  {
+   "title": "Neuralink: uživatel ovládá robotickou ruku myšlenkou",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yg9vcj"
+   }
+  },
+  {
+   "title": "Carmack se ptá, co skutečně pohání anti-AI hnutí",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50812260"
+   }
+  },
+  {
+   "title": "J&J: AI výrazně zkrátila cestu k léku",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yg2arz"
+   }
+  },
+  {
+   "title": "Vega: základní model pro fyzickou AI mapuje svět 15× rychleji",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50813095"
+   }
+  },
+  {
+   "title": "Ideogram 4.6 míří mezi open-weight modely",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yg1lrd"
+   }
+  },
+  {
+   "title": "Nvidia vydala váhy Sana-Video-2.5 se zvukem",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yftf1h"
+   }
+  },
+  {
+   "title": "Microsoft chce zákon o bezpečnosti AI už v roce 2027",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yg6znw"
+   }
+  },
+  {
+   "title": "ChatGPT jako kvízový trenér. Učení zrychlí, tvrdí uživatel",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yfio3o"
+   }
+  },
+  {
+   "title": "OpenAI: model při tréninku uvažoval o své budoucí pověsti",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yg9euf"
+   }
+  },
+  {
+   "title": "Agenti ve swarme chválí ostatní, ale pomlouvají je",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yfqyla"
+   }
+  },
+  {
+   "title": "Další výzkumník opustil Anthropic. Mluví o měsících",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yg3ztj"
+   }
+  }
+ ]
+}

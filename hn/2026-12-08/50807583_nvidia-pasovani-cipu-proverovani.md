@@ -1,0 +1,18 @@
+# 50807583
+**Nvidia se distancuje od prověřování zákazníků kvůli pašování čipů**
+
+Hacker News · gwu78 · 8. prosince 2026, 13:56 · 93 bodů / 100 komentářů · [diskuse](https://news.ycombinator.com/item?id=50807583)
+
+Právní šéf Nvidie na slyšení Senátního bankovního výboru odmítl, že by firma měla nést odpovědnost za to, zda její zákazníci prodávají čipy dál do zakázaných destinací. Téma přišlo ve stejné době jako otázky kolem exportu čipů do Číny a politických darů napojených na Anthropic — a pro část diskuse je to důkaz, že se Nvidia snaží z problému vyvléct, místo aby ho řešila.
+
+Firma přitom už nějaké nástroje nasadila. Uživatel ceejayoz cituje oznámení Nvidie, podle kterého pro non-US poskytovatele „neocloudu“ vyžaduje Fleet Intelligence: nástroj, který umožňuje ověřit identitu a umístění produktů pro audity úřadu BIS. Nvidia uvádí, že nástroj zavedený v roce 2025 dnes pokrývá přes 100 000 datacentrových GPU a že se chce na potírání pašování podílet s Kongresem a administrativou. Diskuse ale pochybuje, že to stačí, když je podle ní přístup vedení firmy vstřícnější k porušování sankcí než k jejich dodržování.
+
+Hned první vlákno se točí kolem toho, kdo vlastně bude prověřovat. Podle dralleyho je lepší přijít o práci než o kariéru a svobodu a žádná auditorská firma si prý nechce zahrávat s Arthurem Andersenem na objednávku Nvidie — audit bude prý „mučivý“. etempleton odhaduje, že čtvrtina firmy odložila všechno ostatní a dělá due diligence; Nvidia podle něj sice nejspíš není Enron, ale i desetiprocentní nafouknutí tržeb by bylo pro PwC extrémně nebezpečné.
+
+Věcná linka míří na rozsah problému. LogicFailsMe se ptá, proč má jedna korporace sledovat prodeje až za dodávku OEM výrobcům, když proti ní stojí přes 300 společností napojených na státy, a proč místo toho nepomáhá americká rozvědka, která jen přihlíží a pak dělá skandál. Betelbuddy přidává odkaz na zprávu, že Putin údajně nakoupil čipy Nvidia za 104 milionů dolarů, a za nejvýmluvnější moment slyšení označuje Huangovu reakci na dotaz — chybějící připravenou odpověď a následné zapírání mu připomíná rozhovory Sama Bankmana-Frieda v posledních týdnech FTX. mschuster91 naopak tvrdí, že americká vláda o obchodech nemohla nevědět, a odpovědnost vedení Nvidie tím končí.
+
+Druhá velká debata je o technickém řešení. sandworm101 navrhuje, že by čipy mohly „volat domů“ a žádat povolení, než v novém systému, racku nebo datacentru vůbec nastartují. gwbas1c je skeptický: DRM podle něj selže u malých zákazníků v USA a u spojenců, zatímco skuteční pachatelé s vládními penězi si cestu okolo najdou. enatiello dodává, že žádat korporaci, aby hlídala vlastní produkty, je nesmysl — to má dělat policie, jinak firmy dostanou moc nad spory, do kterých nikdy nezasáhne soud.
+
+Nejzajímavější detail ze slyšení přinesl berkeleyjunk: vládní agendu (government affairs) prý přesunuli z právního oddělení tak, aby reportovala přímo Jensenovi Huangovi. johndhi to nepovažuje za skandál — vládní agenda je o prosazování změn zákonů, kdežto právníci dohlížejí na dodržování těch stávajících. Pro jiné je to právě důkaz, že firma vnímá regulaci jako vztahový problém. astro1234 soudí, že Huang exportní pravidla dlouho obcházel s tichým vědomím vlády a je teď nedotknutelný; ToucanLoucan oponuje, že administrativa mohla o všem nemít tušení, protože část úřadů byla záměrně oslepena a část zbyla bez kompetentních lidí. Zigurd to shrnuje jako řeckou tragédii, v níž šílený král zasáhne ve prospěch hluboce chybujícího hrdiny a nakonec zemřou všichni.
+
+Z vlákna tak zůstává hlavně otázka, jestli má hlídat dodržování sankcí stát, nebo firma, která čipy vyrábí — a jestli se Nvidia jen nechystá na dobu po volbách v roce 2028, protože jak poznamenává Aboutplants, tohle už je bipartisánní téma.

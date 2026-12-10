@@ -1,0 +1,16 @@
+# 50829443
+**Anthropic spustil Explore, obchod s artefakty pro Claude**
+
+Hacker News · bartekrutkowski · 9. prosince 2026, 22:50 · 99 bodů / 66 komentářů · [diskuse](https://news.ycombinator.com/item?id=50829443)
+
+Anthropic otevřel stránku Explore, kde se dají najít artefakty vytvořené v Claude a rovnou si z nich udělat vlastní kopii tlačítkem „Make your own". Artefakt je cokoli, co člověk popíše Claudovi — dashboard, kalkulačka, tracker úkolů. Firmy na plánech Team a Enterprise dostanou vlastní firemní Explore stránku, veřejnou si může prohlédnout kdokoli i bez přihlášení. Zatím je to betaverze na webu a v desktopové aplikaci.
+
+Na Enterprise je Explore ve výchozím stavu vypnutý, dokud ho majitel nezapne v nastavení organizace, a veřejná stránka ani veřejné profily nejsou dostupné v EU a Velké Británii. Artefakty umí pracovat s živými daty, dají se v nich Claudovi klást otázky a lze je nainstalovat jako aplikace na Mac nebo Windows — tým Anthropicu, který artefakty vyvíjí, prý v jednom z nich vede i týdenní poradu. Klaviyo letos vytvořilo přes 7 000 artefaktů, od dashboardů pro Black Friday a Cyber Monday po interní kalkulačky a playbooky pro eskalační týmy.
+
+Diskuse se ale brzy stočila od produktu k penězům a moci. LoganDark si postěžoval, že Anthropic začal počítat 200dolarový plán jako vyšší tarif nad stovkovým a nové funkce odřezává od nižšího: „Chybí mi doba, kdy oba byly prostě Max 5–20x." Brazukadev doplnil, že za 200 dolarů je teď jen „max 10", nikoli 20x. Firecall to shrnul ironicky: všechno začalo jednoduchým chatovacím rozhraním s LLM a teď se všichni předhánějí, kdo bude nový Microsoft s nabídkou „LLM Pro Max 365 for Enterprise Teams Server Millenium Workspace Builder Ultimate Edition".
+
+Nejostřejší linka se týkala vlastnictví. „Teď si můžete postavit aplikace, které nevlastníte a nevidíte jejich kód, ale za tokeny na jejich vytvoření platíte? Skvělé," napsal zobzu. Unitedfirmware chce po Anthropicu jen inferenci a harness: „Všechny relace, dokumenty a artefakty mají být moje." Steve_adams_86 nejdřív artefakty označil za „epitom vibe-slopu", které použije tak na hračku v rámci vlákna — a pak narazil na větu o instalaci jako aplikace: „Cože? Tak nic. Nevěděl jsem, že to jde, nebo že to vůbec někdo chce. Žijeme v podivné době."
+
+Silná byla i debata o formátu souborů. Npilk si přeje, aby Anthropic použil formát `.claude`, aby artefakty byly normální editovatelné soubory, a odkázal na vlastní projekt appfile a text „file over app". Panphora představil htmlclay, ukládatelný interaktivní HTML soubor, který si stav nese v sobě, a hiroprot hlásí podobný koncept s „multiplayerem". Ostrou reakci přidal neya: odmítá svět, kde se otevřený formát jako HTML přemění na proprietární příponu jedné placené služby — „prostě si zabalte HTML a JS do zipu jako normální člověk". Mentalgear to rámuje jako známý vzorec: nejdřív SDK a „demokratizace", pak centralizovaný obchod s 30procentním podílem. Eru místo toho připomíná tabulky, které od 80. let otevřely cosi jako programování širšímu publiku, aniž by Microsoft někoho nutil do obchodu s aplikacemi.
+
+Že je „obchod s artefakty" do jisté míry novinářská zkratka, upozornil breckenedge: článek se jmenuje „Find and build on artifacts your coworkers share", ne App Store — podle demibabse si titulek upravil sám autor příspěvku na Hacker News.

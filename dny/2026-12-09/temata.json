@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-09",
+ "clanky": 31,
+ "temata": [
+  {
+   "title": "Claude našel v pracovním inzerátu skrytou past na AI",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ygkvgt"
+   }
+  },
+  {
+   "title": "Amodei podle žaloby schválil torrentování milionů knih z LibGen",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50826766"
+   }
+  },
+  {
+   "title": "Smyčka moderního vzdělávání: žák, učitel a AI v kruhu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ygjrf2"
+   }
+  },
+  {
+   "title": "Skutečné nebezpečí? AI vlastněná bohatými a mocnými",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ygl4i1",
+    "hn": "50822944"
+   }
+  },
+  {
+   "title": "Obama: varování před vyhynutím nejsou trik na akcie",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ygvyek"
+   }
+  },
+  {
+   "title": "Theta: základní model trénovaný přímo na vahách neuronových sítí",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50823377"
+   }
+  },
+  {
+   "title": "Opus 5.5 Max: z celého bytu zpátky u jedné lampy",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ygvqy3"
+   }
+  },
+  {
+   "title": "Kimi K3.1 Pro dohání Claude Mythos 5 v ofenzivním kybertestu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50826435"
+   }
+  },
+  {
+   "title": "Open source je prý moc nebezpečný. Hlavně pro monopol",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ygiqqn"
+   }
+  },
+  {
+   "title": "OpenAI zveřejnil, kolik vody a elektřiny spotřebuje jeden dotaz",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50828791"
+   }
+  },
+  {
+   "title": "Sweeney obviňuje Anthropic, že tlačí regulaci proti konkurenci",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ygzeha"
+   }
+  },
+  {
+   "title": "Intelligence explosion v roce 2027? Autoři posunuli odhad",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50822139"
+   }
+  },
+  {
+   "title": "Euforie ze života v éře AI: sci-fi se děje právě teď",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ygt2ui"
+   }
+  },
+  {
+   "title": "Američané ochladli k Huangovi i k AI, ukázal průzkum Reuters/Ipsos",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50823054"
+   }
+  },
+  {
+   "title": "OpenAI prý hledá náhradu za Altmana. Favoritem je Brockman",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yh1xsi"
+   }
+  },
+  {
+   "title": "Anthropic spustil Explore, obchod s artefakty pro Claude",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50829443"
+   }
+  },
+  {
+   "title": "LocalLLaMA zvažuje zákaz t/s v titulcích bez kvantizace",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ygl75v"
+   }
+  },
+  {
+   "title": "Soud zveřejnil ChatGPT transkripty střelce z Tumbler Ridge",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ygcekc",
+    "hn": "50828710"
+   }
+  },
+  {
+   "title": "Regulace zvětší propast mezi veřejnou a interní AI",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yh228u"
+   }
+  },
+  {
+   "title": "Nvidia zveřejnila odloženou 10-Q. Čína, exportní spory a Hugging Face",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50829695"
+   }
+  },
+  {
+   "title": "AI není jen na ověřitelné úkoly, tvrdí analýza",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ygpdfp"
+   }
+  },
+  {
+   "title": "Google AI Ultra nově funguje i v cizích kódovacích agentech",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50830140"
+   }
+  },
+  {
+   "title": "Google uvádí Gemini agenta a Minis pro Workspace",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ygtsdm"
+   }
+  },
+  {
+   "title": "Poslední nudný slide: efektní AI prezentace, které toho moc neřeknou",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50829626"
+   }
+  },
+  {
+   "title": "Gemini už prokoukne obranný prompt proti podvádění u zkoušky",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ygd9la"
+   }
+  },
+  {
+   "title": "Geiru uzly propojí Motion Context s vlastní ComfyUI sadou",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ygi0q2"
+   }
+  },
+  {
+   "title": "OpenAI Astra navrhla Mazdě lehčí auto a zvládla crash testy",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ygvtwg"
+   }
+  },
+  {
+   "title": "Tři roky pokroku na SimpleBench v jednom grafu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ygqaza"
+   }
+  },
+  {
+   "title": "CIA sdílí tajné zpravodajství s americkými AI firmami",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yh3coq"
+   }
+  }
+ ]
+}

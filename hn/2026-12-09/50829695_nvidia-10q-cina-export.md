@@ -1,0 +1,18 @@
+# 50829695
+**Nvidia zveřejnila odloženou 10-Q. Čína, exportní spory a Hugging Face**
+
+Hacker News · irthomasthomas · 9. prosince 2026, 23:07 · 81 bodů / 50 komentářů · [diskuse](https://news.ycombinator.com/item?id=50829695)
+
+Nvidia po odkladu podala čtvrtletní zprávu 10-Q a přiznala v ní materiální slabinu v interních kontrolách i několik žalob z oblasti cenných papírů, které podle ní souvisejí s kontroverzí kolem nákupu firmy MegaSpeed. Akcie po zveřejnění v after-hours obchodování vzrostly o tři procenta — trh to tedy podle diskutujících nebere jako katastrofu.
+
+Zpráva přináší několik konkrétních čísel. Tržby z datacenterových produktů Hopper do Číny dosáhly ve čtvrtletí 2,4 miliardy dolarů. Americká vláda udělila licence, které firmě umožnily dodat malé množství produktů H200 konkrétním čínským zákazníkům, ale část prodejů zablokovala čínská vláda, takže Nvidia neprodala všechno, na co měla povolení. Dokument zároveň varuje před možnými vysokými pokutami, pokud by firma byla shledána vinnou z porušení exportních omezení — vyšetřování ale podle textu stále nejsou uzavřená. Ve zprávě je i zářijová dohoda o akvizici Hugging Face, která čeká na regulatorní schválení, a odměny vedení: Jensen Huang si snížil roční základní plat na jeden dolar a dva roky nedostane bonus, zatímco čtyři vrcholní manažeři obdrželi 15 milionů dolarů v RSU.
+
+Právě rozpor mezi slovem „malé“ a částkou 2,4 miliardy zaujal uživatele gopalv, který větu cituje celou a dodává: „Představte si podání, které má ‚malé‘ a 2,4 miliardy ve stejném odstavci o prodejích.“ Čtení mezi řádky ho vede k domněnce, že kvůli omezením prodeje do Ruska a na Blízký východ může být na americkém trhu přebytek A100.
+
+Souběh dvou problémů pojmenoval rooftopzen: vyšetřování exportních omezení jsou pořád nedokončená, zatímco „kruhové příjmy“ plynoucí do kvalitativně velmi slabých AI startupů podle něj ukazují, že se nevrátí — a ztráta příjmů z exportu se s tím bude prolínat. Uživatel kd913 se ptá na marže: nová omezení podle něj výrazně sníží dodávky čipů do jihovýchodní Asie a Brazílie, což bylo v roce 2025 možná 25 procent tržeb, a uvolněná nabídka se přesune jinam — jenže Google a AMD přicházejí se svou nabídkou a neocloudy jsou pod tlakem. „Jak to materiálně nemůže být riziko pro kompresi marží?“
+
+K Hugging Face se v diskusi strhla samostatná linka. bobmarleybiceps cituje pasáž o tom, že jiné strany aktivně lobují u americké vlády za omezení open-source modelů, a bryan_w to komentuje jednoznačně: „To v podstatě potvrzuje, že Anthropic chce HuggingFace zabít a půjde kvůli tomu do krajností.“ foolswisdom se u toho vrací k „materiální slabině“: formulace je podle něj standardní právnická, ale v praxi znamená, že vztahy generálního ředitele mohou firmu materiálně ovlivnit — jak už se stalo — a akcionáři nebyli drženi v obraze.
+
+Nejvíc sarkasmu sklidila část o odměnách. Jeden z komentujících píše, že plat jeden dolar a žádné bonusy dva roky jsou „známkou sebekultivace a dostatečné lítosti“, na což _doctor_love reaguje: „Nenechte se napálit. Žádná lítost tu není, jen dočasné rozpaky. Jeden dolar a žádný bonus? Žádný problém, dejte mu hromadu akcií.“ archagon to uzavírá střízlivě: Huangovo jmění přesahuje 100 miliard dolarů, takže jde o krok, který doslova nic neznamená. Zbývá ještě stížnost na ceny pamětí — SwellJoe by chtěl vědět, kdy „tyhle lidi“ přestanou vykupovat veškerou RAM, aby si zase mohl postavit počítač; odpověď Creamsicle47 je krátká: „Kvůli lokálním AI modelům? To se nestane.“
+
+Zpráva je tedy hlavně o tom, že Nvidia přiznává rizika, ale čísla i reakce trhu zatím mluví ve prospěch toho, že jde o administrativní a právní zátěž, ne o zlom v byznysu.

@@ -1,0 +1,16 @@
+# 50823054
+**Američané ochladli k Huangovi i k AI, ukázal průzkum Reuters/Ipsos**
+
+Hacker News · gwu78 · 9. prosince 2026, 15:33 · 117 bodů / 169 komentářů · [diskuse](https://news.ycombinator.com/item?id=50823054)
+
+Průzkum agentury Reuters/Ipsos zveřejněný 9. prosince ukázal, že Američané hodnotí Nvidii a jejího šéfa Jensena Huanga hůř než dřív — a zároveň jsou skeptičtější k přínosům umělé inteligence obecně. Šetření podle diskuse zahrnulo 4136 Američanů. Nvidia ani Huang přitom donedávna platili za jedny z nejviditelnějších tváří současné AI vlny, takže ochlazení veřejného mínění se týká právě těch, kdo ji ztělesňují.
+
+Nejvýše v diskusi stál příspěvek uživatele afavour, podle kterého se na tohle období budeme ohlížet jako na sled vlastních gólů AI firem. „Od výroků šéfů přes spory o datová centra až po napojení na historicky nepopulární administrativu — bylo jasné, že to bude těžký kopec, když lidé cítí ohrožení svých míst, ale zvládli to tak špatně.“ Příčinu vidí v bublině Silicon Valley: „Lidé v těchto firmách prostě nežijí v reálném světě ani s ním nepřicházejí do styku. Jsou zasypaní penězi a tráví čas v online i offline ozvěnových komorách řečmi o singularitě. Mezitím lidé mimo bublinu řeší zaměstnání a znečištění na svém dvorku.“
+
+Podle embedding-shape je problém v tom, jak firmy vystupují: „Každý CEO dělá dojem, že by nejradši nahradil každého zaměstnance kromě sebe a manažerů, takže lidé se přirozeně bouří.“ goalieca doplnil druhý důvod, proč většina vidí málo hodnoty — „slop“ a zhoršující se kvalita věcí, jako je zákaznická podpora: „Chápu, proč do toho programátoři a matematici jdou, ale většina lidí tam ten přínos nevidí.“ coldpie to shrnul jednou větou o posunu marketingu: z „Hele, tahle technologie umí pár užitečných věcí“ na „Naser si, používej to. Naser si, používej to.“
+
+Že tech scéna žije v odlišném světě, potvrdil hebleb zážitkem z rodinné návštěvy: „Bavil jsem se o Dni díkůvzdání s příbuznými, kteří jsou učitelé. Podle nich by člověk vůbec nepoznal, že tady existuje spousta lidí odhadujících pravděpodobnost konce lidstva. Většina lidí AI prostě nezajímá a nechtějí ji používat. Lidé budou chtít lidské učitele, ne roboty. Svět se bude točit dál.“ iknowSFR přidal anekdotu z konference před midterms: zaměstnanci několika velkých technologických firem včetně Nvidie chválili Huangovu schopnost vidět budoucnost dřív než ostatní — s příklady až do roku 2014 — a zároveň se shodli na nelichotivých názorech na vlastní zakladatele. „Byla to ta zakladatelská aura.“
+
+Nemalá část vlákna ale zpochybňovala samotný průzkum. byte_0 upozornil, že 4136 respondentů „není ani jedno procento populace“, což je na takový titulek málo. bko nenašel přesné znění otázky a poukázal na čísla u výroku „umělá inteligence je pro lidstvo špatná“: v květnu 2023 to bylo 52 procent, v srpnu 2025 sedmačtyřicet a v prosinci 2026 znovu 52 — „žádná velká změna, jen šum“. recroad dodal, že američtí politici průzkumy mezi volbami stejně ignorují, a strange_quark odhadl, že dno zklamání ještě nepřišlo: chybí masivní ztráta míst, krach na trzích i dost velké bezpečnostní incidenty, zatím jsme viděli jen „divné hrozby od CEO a insiderů“.
+
+Zůstává otázka, kterou položil wiremine: jsme na dně „údolí zklamání“, nebo ještě daleko před ním? Diskuse se neshodla, ale shodla se na tom, že zatím jde spíš o varování než o výsledek.

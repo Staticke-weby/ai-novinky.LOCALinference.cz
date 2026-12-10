@@ -1,0 +1,16 @@
+# 1ygvtwg
+**OpenAI Astra navrhla Mazdě lehčí auto a zvládla crash testy**
+
+r/singularity · u/141_1337 · 9. prosince 2026, 18:35 · 354 bodů / 24 komentářů · [diskuse](https://www.reddit.com/r/singularity/comments/1ygvtwg/)
+
+OpenAI zveřejnilo případovou studii ze spolupráce s Mazdou. Její Forward Deployed Engineers pracovali bok po boku s týmy pro aerodynamiku a pasivní bezpečnost a učili model Astra fungovat v nástrojích, které firma už používá. U crash canu, dílu za nárazníkem, který se při srážce mačká a pohlcuje energii, Astra vyšla z prostého obdélníkového bloku a po desítkách iterací dospěla k tvaru, který v simulaci pohltil téměř dvakrát víc energie než výchozí díl, přitom vážil méně a přenášel stejnou špičkovou sílu do zbytku vozu. Postupy Mazdy přitom dostala jako Codex skills, takže sama kreslila tvary v Siemens NX, síťovala je v HyperMeshu a spouštěla nárazové simulace.
+
+Podobný postup zkusila u aerodynamiky na panelu face upper mezi maskou a kapotou, kde se proudění odtrhává a vzniká turbulence. Během zhruba 24 hodin Astra vyzkoušela desítky tvarů a našla variantu s o 12,8 procenta nižším lokálním tlakovým deficitem než sériový díl. Pak ale Mazda pustila přesnější simulaci celého vozu v STAR-CCM+ a přišlo překvapení: celkový odpor vzrostl. Vzduch od přídě si totiž nesl víc energie, obtékal boky a na zádi rozbíjel úplav, což zisk vpředu přebilo. Právě to OpenAI přivedlo k nápadu nechat pracovat týmy agentů.
+
+Pro CX-5 z roku 2017 postavila čtyři týmy po čtyřech agentech, každý s vedoucím a třemi agenty na různé části karoserie. Komunikovaly přes společnou nástěnku: jeden tým prodloužil zadní spoiler a upravil rohy, druhý jeho změny převzal a spojil je s vlastní úpravou přídě a kol, pak porovnal alternativní tvar spoileru a vybral nadějnější variantu pro delší běh OpenFOAM. Výsledek byl o 9,3 procenta nižší odpor než u výchozího CX-5.
+
+Když se úzkým hrdlem stalo samotné simulování, zkusila Astra z minulých dat postavit vlastní prediktivní model. Na otevřeném datasetu DrivAerML jí průměrná chyba odhadu odporu klesla z 5,7 procenta v režimu zero-shot na 1,14 procenta při tréninku na 67 autech a na 0,95 procenta při 400 autech — čímž překonala specializovaný surrogate model NVIDIA DoMINO trénovaný na stejných datech. S takovým modelem pak za čtyři hodiny aktivního hledání prošla přes 1200 návrhů a našla řešení s předpokládaným osmiprocentním snížením odporu celého vozu.
+
+Diskuse se ale neveze na vlně nadšení z čísel. Nejvýš je komentář u/johnxreturn, který si klade otázku, kolik inovativních věcí lidé s modely dělají, aniž by o tom psali blog. Hned za ním stojí u/Nerdy_Musician, nositel PhD v mechanice tekutin: auta jsou podle něj silně neoptimalizovaná, protože designéři optimalizace vždy odmítají — „ukažte mi tenhle zisk na letadle a budu ohromený“. To je i pointa případovky: Mazda sama přiznává, že ji zajímá, kde designérům zůstává prostor, ne jen zkrácení vývojového cyklu.
+
+Zbytek vlákna je stručnější. u/socoolandawesome to označuje za „velmi singularity“ a čeká, že se tyhle dílčí úspory začnou sčítat do lepších fyzických produktů, robotů nevyjímaje, a u/poigre to shrnuje slovy, že optimalizace v každém oboru jsou neomezené. Jediná věcná námitka tak zůstává ta od fluidního mechanika: tady se hrál relativně snadný sport.

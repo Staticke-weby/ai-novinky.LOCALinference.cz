@@ -1,0 +1,16 @@
+# 1ygjrf2
+**Smyčka moderního vzdělávání: žák, učitel a AI v kruhu**
+
+r/ChatGPT · u/Rudy__24 · 9. prosince 2026, 07:52 · 3555 bodů / 216 komentářů · [diskuse](https://www.reddit.com/r/ChatGPT/comments/1ygjrf2/)
+
+Video označené flairem „Educational Purpose Only" odehrává krátkou scénku o tom, jak dnes vypadá cesta domácího úkolu: student nechá práci napsat ChatGPT, odevzdá ji a učitel ji místo sebe pošle na ohodnocení zase umělé inteligenci. ChatGPT v skeči vystupuje jako skutečná postava, která usedá do lavice i za katedru, a student na konci zvedne pěst na oslavu dobré známky. Za jediný den nasbíralo video 3555 bodů a 216 komentářů.
+
+Nejvýše hodnocená reakce v celém vlákně míří na nejmenší detail. Podle u/Ardalok je totiž „nejnerealističtější částí to, že student i učitel výsledek ještě dvakrát kontrolují" — tedy že v té smyčce zůstal aspoň někdo, kdo se na výsledek podívá. u/mabenan doplnil, že ve videu chybí ještě jeden krok: student, který se GPT ptá, jestli je ta známka vůbec dobrá. u/enakcm by scénku posunul dál a nechal žáka ověřovat, zda je jednička s hvězdičkou spravedlivá.
+
+Druhá nejvyšší odpověď přišla od vývojáře u/rydan, který tvrdí, že nic z toho není metafora. „Tohle je doslova moje práce teď," píše a popisuje vlastní postup: Claude napíše kód, ten jde do pull requestu, ohodnotí ho AI, pak se ozve kolegovi, který si recenzi nechá vygenerovat taky, a opravy podle nalezených chyb zadá znovu Claudovi. Po dvou třech kolech Claude kód schválí, autor ho sloučí — a odpoledne si role vymění a recenzuje cizí kód stejnou cestou. u/Clemario k tomu dodal, že přesně tak vypadá vývoj softwaru posledních několik měsíců, a u/Fit-Dentist6093 připomněl, že velké technologické firmy fungují stejně, takže škola děti vlastně připravuje správně.
+
+Část diskuse se ale přela o to, co video vlastně říká. u/evandena napsal, že z něj ten obrázek už nedostane z hlavy, zatímco u/the_nin_collector to označil za hloupoučkou scénku a repost — a podotkl, že na titulek „once you see it, you can't unsee it" měl autor radši použít AI. Podle u/MonkeyMcBandwagon chybí pointa: až ten žák odmaturová, AI dostane jeho místo. u/One_Doubt_75 to shrnul do dvou slov „jsme jen masoví zprostředkovatelé" a u/TheMoonKnight_ přidal historku, jak mu virtuální asistent kamaráda třikrát zavolal s pozvánkou na Dune 3, načež začal zvažovat, zda to přátelství má smysl.
+
+Kde je ale skutečná chyba, na tom se vlákno neshodne. u/Pixel_Knight tvrdí, že dobří učitelé a dobří žáci tohle nedělají, takže jde o línou vzdělávací smyčku, ne o moderní. Proti tomu stojí obhajoba učitelů: u/F35-Dildozer nemá problém s tím, že si práci usnadňují AI, protože jsou podfinancovaní a přetížení, a u/jarblz dodal, že učitelé berou mizerné peníze, takže kritika patří spíš studentům. u/someonesshadow doufá, že to povede k interaktivnější výuce přímo ve třídě, protože děti domácí úkoly nepotřebují — a zároveň si všímá, že nošení práce domů bez zaplacení je čím dál normálnější. u/james8807 vidí jediné řešení v testech na čas pod dohledem a u/1492Torquemada v úplné reformě celého vzdělávacího paradigmatu.
+
+Zůstává otázka, kterou nikdo v diskusi nezodpověděl: když se AI dá zadat i ověřování, kdo v té smyčce ještě skutečně rozumí výsledku — a jestli na tom vůbec záleží, dokud známka projde.

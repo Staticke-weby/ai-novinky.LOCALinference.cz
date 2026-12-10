@@ -1,0 +1,18 @@
+# 1ygt2ui
+**Euforie ze života v éře AI: sci-fi se děje právě teď**
+
+r/singularity · u/One_Confidence_1491 · 9. prosinec 2026, 16:44 · 792 bodů / 403 komentářů · [diskuse](https://www.reddit.com/r/singularity/comments/1ygt2ui/)
+
+Autor vyzval komunitu, aby na chvíli odložila nekonečné debaty o časových osách, hype cykly a handrkování o benchmarky, a podívala se na to, co skutečně prožíváme. Ať už AI skončí u AGI příští rok, nebo to potrvá další desetiletí, tahle éra je podle něj neskutečná — sci-fi se mění v realitu v přímém přenosu. Každý týden přinese nový nástroj, šílený průlom nebo něco, co před třemi lety působilo naprosto nemožně a dnes je to norma. Autor se přiznává, že ho to prostě baví, a ptá se: co nejvíc chcete v našem životě vidět?
+
+Nejvýš hodnocená reakce přišla od u/agsarria a je to stesk, ne jásot: „souhlas, ale přál bych si být o dvacet let mladší.“ Podobně ladí u/GeneralReach6339, který si dělá legraci, že možná jsme posthumánní děti z daleké budoucnosti, které si epochu znovu prožívají jako interaktivní historickou simulaci, aby to zažily na vlastní kůži. A u/ref_8 dodává, že pokud si opravdu vybíráme éru, do které se reinkarnujeme, udělal správnou volbu.
+
+Ne všechno je ale nadšení. Nejsyrovější příspěvek patří u/avcpl, který právě prochází detoxem od opioidů a obrací se přímo na AI: „tak pojď, vymysli neadiktivní, silně euforickou lék proti bolesti, který nevytváří toleranci. Zaplatím, co budeš chtít.“ u/LifeDynamo jde ještě dál a euforii rovnou odmítá — svět se podle něj mění v dystopickou noční můru: ekologická katastrofa, ubývání osobních svobod, vysychající ekonomické příležitosti a moc i peníze soustředěné v rukou miliardářských oligarchů, kteří jsou „mimochodem zlí a zkorumpovaní“.
+
+Věcná linka diskuse se točí kolem toho, co by z toho mělo koukat pro běžného člověka. u/jmnugent cituje autorovu větu o novém nástroji každý týden a oponuje: většina lidí chce hlavně levnější jídlo, dostupné bydlení a lepší, levnější a rychlejší zdravotní péči. „Nechápejte mě špatně, miluju všechno to sci-fi na 1000 %, ale těžko se nadchnout, když se většinu dní bojíte, že skončíte na ulici.“ u/lotus_felch je ještě stručnější: je příliš vyčerpaný z práce, začne se zajímat, až se jeho život měřitelně zlepší.
+
+Mezi tím se ale objevují i docela konkrétní sny. Uživatel v IT na konci kariéry (u/FrozenVikings) píše, že s Claude a Antigravity konečně staví nástroje, které si léta představoval a na které nikdy neměl čas — cítí se znovu jako v roce 1982, kdy poprvé sáhl na CBASIC. u/03captain23 sází na robotiku a návrat k malým firmám a solopreneurům: když má každý všechny zdroje, které si dokáže představit, může si navrhovat a prodávat vlastní auta, oblečení a cokoli dalšího, protože AI mu dělá účetního i právníka. u/captainshar se těší na jemné ladění vlastních psychických stavů — snadné flow, smíření s nudou, zbavení se dětských traumat — a na AI, která najde přátele a partnery s kompatibilními cíli.
+
+Do toho prosakuje i strach. u/Candid_Constant9783 přiznává, že mu je spíš úzko: dronové roje, státem sponzorovaný dohled poháněný AI, zrychlující se klimatická krize, rozevírající se příjmové nůžky a kognitivní offloading vedoucí k masové neuróze. u/snappop69 to shrnuje do jedné věty — vstupujeme do neznáma, je to vzrušující a děsivé zároveň. A u/MikeyJ9 připomíná hořkou analogii: domorodí Američané měli taky místo v první řadě, když připlouvaly evropské lodě — a nedopadlo to pro ně dobře.
+
+Euforie tedy v diskusi zvítězila na hlasech, ale ne bez výhrad: nadšení z technologií naráží na otázku, komu vlastně zůstane zisk a jestli se zázraky stihnou promítnout do života dřív, než ho zničí něco jiného.

@@ -1,0 +1,18 @@
+# 50840177
+**Bere YC ještě startupy, které nejsou o AI?**
+
+Hacker News · ilyaster · 10. prosince 2026, 17:14 · 135 bodů / 134 komentářů · [diskuse](https://news.ycombinator.com/item?id=50840177)
+
+Zakladatel, který chce znovu žádat o Y Combinator, váhá, jestli to má smysl. Jeho projekt prý není AI startup, ale řeší „čistě fyzický problém pohostinnosti na pracovišti“. Když sleduje novinky YC a jeho profil na X, slyší hlavně o AI — a i seznam RFS (Requests for Startups) je podle něj převážně o AI a ještě složitějších nápadech.
+
+První reakce je jednoznačná: ucházej se a dej vědět, jak to dopadlo. Uživatel jjice pak upozorňuje, že non-AI projekty jsou v YC menšina, ale existují — v letním batchi 2026 vypíchl Hop Aero, TryNearby, Vestris a Ultrasonium, tedy firmy, jejichž popis produktu AI nezmiňuje. Sám ale dodává, že „non-AI“ je vágní pojem, protože použití AI je spektrum: někdo ji má ve vývoji, někdo trochu v produktu. Pointu mu hned bere q17, který cituje popis Ultrasonia: „pevný kovový materiál jde dovnitř a hotový díl bezpečně vyjde ven, řízeno fyzickou AI vrstvou“. Seznam se tím trochu hroutí.
+
+Diskuse se pak stočí na to, co vlastně „non-AI“ znamená. Uživatel majestik radí, ať se tak zakladatel vůbec nenazývá: „Je to jako říkat, že jste non-spellcheck startup.“ Jeho argument je, že AI se dnes nevyhne nikdo — když ne v produktu, tak ve výzkumu, vývoji nebo marketingu. lowkey_, který píše andělské šeky, s ním souhlasí: dřív byla jasná distinkce, protože AI startupy byly tenké obaly nad ChatGPT, ale dnes by si u stavební firmy dovedl představit sto způsobů použití AI, a proto by o sobě nikdy neřekl, že „není AI firma“ — ledaže by mířil na publikum, které AI nenávidí. Proti tomu stojí HWR_14: pojem je podle něj užitečný a jasný, říká jen, že produkt není postavený na AI, ne že firma AI nepoužívá vůbec. A crote to obrací v přednost: když část lidí AI nesnáší, je non-AI prodejní argument jako non-GMO potraviny nebo pláštěnky bez PFAS.
+
+Největší spor ale vyvolala analogie s elektřinou. larodi napsal, že je to jako startupy, které pár let po vynálezu elektřiny nespoléhaly na elektřinu. cduzz odpověděl dlouhým exkurzem do historie: Volta pracoval kolem 1780–1790, Maxwell napsal rovnice v roce 1865, přenos elektřiny se podařil až v 80. a 90. letech 19. století a továrny se kolem rozvodu elektřiny přeuspořádaly až ve 20. letech 20. století. „V investování je načasování pravděpodobně důležitější než znát odpověď,“ píše a dodává, že pokud jsme u AI ve stadiu Volty, bude hodně vynálezů šarlatánství. bigstrat2003 je stručnější: až budou LLM tak užitečné jako elektřina, bude mít argument váhu — zatím nejsou a možná nikdy nebudou.
+
+Ozvali se i lidé z druhé strany. remywang zoufale shání financování pro výzkum, který s AI nesouvisí, a ptá se, jestli existuje někdo s penězi i kritickým myšlením, kdo ví, že klasická informatika je silně podfinancovaná. yodon mu připomněl Microsoft Research, podle něj historicky i dnes největšího soukromého financovatele akademické informatiky na světě, který na rozdíl od Googlu nebo Applu nechává práva na výsledky autorům. ChanchalPathak odhaduje, že v podzimním batchi YC 2026 je kolem 239 startupů a většina z nich je o AI. A Rastonbury shrnul investorskou logiku: když si VC vybírá mezi dvěma podobnými firmami, financovat tu non-AI je kontrariánská sázka — a profesionální investor se za ni musí umět obhájit.
+
+Zůstává tedy rozpor, který nikdo nerozsekl: YC možná AI startupy nevyžaduje, ale jeho komunikace i seznam RFS vysílají jiný signál. Pro zakladatele fyzického byznysu je to otázka, jestli se přizpůsobit rétorice, nebo si stát za tím, že jeho produkt AI nepotřebuje.
+
+[Zpět na denní index](00-index.md)

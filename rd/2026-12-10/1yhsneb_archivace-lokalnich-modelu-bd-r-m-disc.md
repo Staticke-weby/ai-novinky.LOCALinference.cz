@@ -1,0 +1,18 @@
+# 1yhsneb
+**Lokální modely na Blu-Ray: archivace pro případ, že open weights zmizí**
+
+r/LocalLLaMA · u/Porespellar · 10. prosince 2026, 21:24 · 5595 bodů / 341 komentářů · [diskuse](https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/)
+
+Kdo chce mít jistotu, že mu oblíbené open-weight modely nesmaže magnet, statická elektřina ani regulace, měl by se podle u/Porespellar poohlédnout po optickém médiu. Za nejlepší spotřebitelsky dostupnou archivní variantu označuje BD-R XL M-DISC, tedy Blu-Ray disky s kapacitou 100 nebo 128 GB, u kterých výrobce slibuje životnost v řádu desítek let. SSD, staré SATA disky i levné USB flešky považuje za volatilní úložiště — snadno se vymažou a nejsou odolné ani proti EMP. Autor zároveň přiznává, že motivací není jen fyzika: obává se, že by se open weights mohly v budoucnu zkomplikovat kvůli „AI politice“.
+
+Vedle média je potřeba i mechanika. Externí Blu-Ray vypalovačku se podle postu dá pořídit za 100–250 dolarů, levnější pomalé modely od Buffalo nebo LG začínají kolem 80 dolarů; jako dobře dostupnou volbu s podporou vysokokapacitních M-DISC uvádí ASUS 16D1X-U. Prázdné disky od Verbatim a Ritek stojí v průměru 12–14 dolarů za 128GB kus, u 100GB verze 7–10 dolarů. Autor varuje, že zásoby jsou nízké, protože donedávna po prázdných discích nebyla poptávka — velkokapacitní HDD a paměti byly prostě levné.
+
+Diskusi ale nejvíc zaměstnala úplně jiná otázka: je autorův meme vůbec lidský? Post má obrázek, který zjevně vygeneroval model, a u/semangeIof si neodpustil rýpnutí, že „uživatelé LLM nepoznají GPT slop“, s odkazem na nástroj OpenAI pro ověřování obsahu. Jiný komentující doplnil, že skutečný Verbatim BDXL M-Disc má čtyři rovné linky na popis a dokonale kruhový střed, „na rozdíl od tvého“, kde je pod šestinásobnou rychlostí rozmazané a vymyšlené logo. Autor se v editaci přiznal: „Ano, neumím nakreslit kočku, takže jsem na meme použil obrázkový model. Ale modely na Blu-Ray fakt zálohuju.“
+
+Nejvýš hodnocený vtip míří na kvantizace: u/Particular_Hat9940 navrhuje udělat archiv i pro bf16, „abychom na to za pár let mohli použít novou techniku kvantování“. Druhá nejvyšší odpověď je hláška o nahlášení na FBI, CIA, NSA a Mossad za „držení zbraní hromadného ničení“. A pak je tu nejjednodušší pointa celého vlákna — u/jackjohnson0611 se prostě nedokáže vzpamatovat z „100GB CD“. u/cagycee na to navázal inzerátem: „150 dolarů za Qwen 4 abliterated, sleva, když si vezmete i RAM.“
+
+Proti nadšení stojí jeden velmi věcný hlas. Uživatel ttkciar popisuje zkušenost z archive.org: offline zálohy na páskách a optických discích jsou náchylné k tichému bitrotu, ať je skladujete v sebekontrolovanějším prostředí. Archiv proto drželi online na redundantních HDD, hlídali SMART atributy — chybovost, vysoké hodiny běhu, nárůst přemapovaných sektorů — a jednou za měsíc přepočítávali checksumy. Shoda starého a nového hashe odhalila rozpad dat, neshoda spustila obnovu z redundandní kopie; samotné přečtení celého disku navíc fungovalo jako zátěžový test predikující blízkou smrt zařízení.
+
+Zbytek vlákna se rozpadá na osvědčené archivářské rituály. Někdo navrhuje vytesat Kimi K3.1 Pro do kamenných desek, jiný se ptá, proč vlastně nestačí BitTorrent, když je distribučně prakticky nezastavitelný. Další připomíná, že EMP ochrana musí zahrnovat i počítač, jinak vám přístup k vlastnímu médiu odepřou u vstupních dveří. A u/Peppy_Tomato přidává praktický tip: nearchivovat to, co běží dnes, ale to, co půjde spustit v roce 2030 — tedy modely kolem 120B a 600B+, protože 256 GB paměti bude tehdy standard.
+
+Po přečtení zůstává hlavně jedna otázka: je to vtip, nebo předpověď? Odpověď je nejspíš obojí — a Blu-Ray mechanika za stovku je v tom případě levnější než výčitky.

@@ -1,0 +1,18 @@
+# 50837516
+**Qwen-SVG kreslí obrázky, text i zvuk jedním SVG kódem**
+
+Hacker News · theanonymousone · 10. prosince 2026, 13:50 · 690 bodů / 97 komentářů · [diskuse](https://news.ycombinator.com/item?id=50837516)
+
+Tým QwenLM představil Qwen-SVG, model, který generuje obraz, jazyk i zvuk v jedné společné reprezentaci – čistém kódu. Místo převodu modality do skrytého latentního prostoru vzniká čitelný SVG soubor: tvary kreslí elementy `<path>`, světlo a materiál gradienty, pohyb zajišťují `<animateTransform>` a CSS keyframes. Text se vysází elementy `<text>`, nebo se vykreslí tahy štětce přes `<path>`, takže kaligrafie zůstává editovatelná po jednotlivých tazích.
+
+Zvuk řeší model nečekaně: do elementů `<cosine>` ukládá kvantované kosinové koeficienty po oknech a do `<band>` energetickou obálku šumu. Dekodér v JavaScriptu z těchto parametrů rekonstruuje vlnovou formu a překrývající se okna sčítá. V ukázce stačilo 107 řádků kódu na 73 168 audio vzorků; autoři používají transformaci C-DCT odvozenou z MDCT, u mandarínské ukázky se vzorkováním 16 kHz, oknem 64 ms a krokem 32 ms. Záměr je zřejmý – nahradit „černou skříňku" explicitní reprezentací, kterou lze číst, upravovat, skládat a spouštět. Sami ale přiznávají, že výrazové možnosti SVG na složitost reálného světa zatím nestačí a jde o první průzkum.
+
+Diskuse se okamžitě stočila k pelikánovi. Uživatel droidjj napsal „Rychle, někdo zavolejte simonw" a rozjela se série narážek na Simonův neformální benchmark, v němž modely kreslí pelikána na kole. robinvdvleuten by rád věděl, „jak by tohle nakreslilo pelikána na bicyklu", radial_symmetry to shrnul jedním slovem „Pelican-maxxing" a vintermann připustil, že z posedlosti pelikány možná nakonec vzešlo něco užitečného – kreslení obrázků kódem předtím nebylo běžné. OtherShrezzing zavzpomínal, že před pár měsíci tvrdil, že model schopný akvarelového pelikána jen tak nepřijde, a amluto ho zpražil: prý podceňuje současné modely, vždyť GPT-6.2 i Gemini už na takový prompt solidní výsledky dávají, i když hodně záleží na harnessu.
+
+Nejostřejší linka přišla od lidí, kteří si přečetli papír. Uživatel ggcr čekal srovnání s Quiver AI, ale nenašel „ani jednu evaluační tabulku". rvz namítl, že Quiver je na SVG stavěný přímo, kdežto frontier modely na to nejsou navržené – a hodnotit je za slabé SVG je kategoriální chyba. Následně se strhla hádka o otevřenost: octoberfranklin upozornil, že žádné váhy ke stažení nejsou, takže model je uzavřený, a dragonwriter dodal, že zatím vyšel jen popis výstupního formátu a ukázky, co umí zakódovat, ne model samotný. Do toho gpugreg poznamenal, že zvuk je kvalitativně slabý, ale komprese je úžasná – MP3 ukázka z README je větší než textová reprezentace včetně JavaScriptového dekodéru.
+
+Vedle toho se řešilo, co to znamená prakticky. jansan ocenil přístup, ale varoval, že budoucí SVG obrázky budou těžké, a tak by Mozilla s Firefoxem a Apple s WebKitem měly dotáhnout své SVG implementace na úroveň Chromu. maouida vidí využití ve vektorizaci pro CAD a chtěl by něco podobného zabudovat do svého FluidCADu, martin_drapeau sní o „animovaném filmu vygenerovaném z kódu" a vegnus po všech těch novinkách touží jen po „MCP serveru pro Macromedia Flash 8". grumbel mírní nadšení tím, že podobné věci jdou už měsíce – Opus5.5 prý za ráno složil sekvenci ve stylu staré hry Stunt Island – a Anonyneko si neodpustil poznámku, že banner v README s Doraemonem a Shin-chanem je ukázka copyrightového pirátství, i když ho oba hrdinové potěšili.
+
+Zůstává otázka, jestli je to nový směr, nebo jen velmi pěkná demonstrace formátu: pelikán na kole se z kódu kreslí čím dál lépe, jen ten model k tomu zatím nikdo nedostal do ruky.
+
+[Zpět na denní index](00-index.md)

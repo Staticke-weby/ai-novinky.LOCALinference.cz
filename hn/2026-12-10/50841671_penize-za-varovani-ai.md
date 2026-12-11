@@ -1,0 +1,20 @@
+# 50841671
+**Nabídli peníze za varování, že AI vyhubí lidstvo**
+
+Hacker News · Betelbuddy · 10. prosince 2026, 19:03 · 118 bodů / 86 komentářů · [diskuse](https://news.ycombinator.com/item?id=50841671)
+
+Autorka vystupující pod jménem „El“ tvrdí ve videu na YouTube, že ji oslovila advokační skupina zabývající se umělou inteligencí a nabídla jí peníze za obsah na téma, že AI lidstvo vyhubí. V čase 1:35 to řekne nahlas a o dvě sekundy později dodá, že nabídky odmítla. Server Hacker News video zařadil mezi nejdiskutovanější příspěvky dne a vlákno se brzy stočilo od AI rizik k otázce, kdo vlastně mluví a proč.
+
+K samotnému videu se vztahuje i část výhrad. Uživatel armchairhacker poznamenává, že podle popisu a kapitol se video věnuje hlavně autorčiným vlastním názorům na AI, a ptá se, kde přesně zazní, že by Sabine Hossenfelder byla zaplacená, a jaké k tomu má autorka důkazy. Připomíná přitom, že Hossenfelder je odbornice na kvantovou fyziku, která si ale nárokuje expertízu i v dalších oborech a často sází na clickbait. Jiní diskutující ji hájí: podle JMKH42 sama Hossenfelder v zářijovém videu popsala, jak lidé na obou stranách debaty o AI platí influencerům za určité talking points, a RansomStark i fsh potvrzují, že nabídku odmítla.
+
+Nejostřejší linka se týká identity autorky. runjake píše, že jde o anonyma s pseudonymem „El“, který tvrdí, že má doktorát z počítačových věd na nejmenované univerzitě, a že nevidí žádný důkaz, že by šlo vůbec o skutečného člověka. Odkazuje na stránku houseofel.net a v dodatku uzavírá, že je to „AI generovaná persona“, pravděpodobně podle redditového pátrání řízená čínskými subjekty, a celé to označuje za psyop. slopinthebag k tomu cituje autorčin popis — „Jsem El, PhD v počítačových vědách, v praxi polymatka a geopolitická analytička“ — a dodává, že kliknout na dvě tlačítka a zjistit si to sám by snad nemělo být takový problém. lysace si ji pamatuje z úplně jiné role, jako spoluautorku písně „It's the end of the world as we know it (coronavirus edition)“ z března 2020.
+
+Věcná část vlákna se ptá, kdo platí kterou stranu. mrandish si dal tu práci a dohledal, že zprávy o AI apokalypse financují hlavně nadace a jednotlivci blízcí effective altruism, například Jaan Tallinn a Dustin Moskovitz, přes organizace jako ControlAI a Future of Life Institute. Zároveň upozorňuje, že velké laboratoře z tohoto klimatu těží, protože chtějí regulované škálování, které jim funguje jako bariéra vstupu a brzdí open-source vývojáře a začínající firmy. Navzdory clickbaitovému titulku podle něj video poměrně vyváženě konfrontuje tvrzení o p(doom) s nedávno publikovaným výzkumem. CamperBob2 přidává jméno Tarbell Center, které se v souvislosti s placeným doomismem objevuje, a dist-epoch připomíná opačný pól: Peter H. Diamandis prý v každém dílu podcastu nabízí miliony dolarů na film o „pozitivní a optimistické vizi AI“. slibhb to shrnuje jako veřejné tajemství — u témat, kde jde o hodně, jsou oblíbené účty na sítích podplácené, ať už jde o politiku, nebo o prognózy AI.
+
+Do toho se vrací spor o užitečnost regulace. georgemcbay přiznává sympatie k postoji „ukažte mi výzkum“, ale upozorňuje na časový rozdíl: než studie o schopnostech modelů vyjde, modely jsou dávno jinde, takže čekat na důkazy před akcí znamená přijít pozdě. Navrhuje proto politiku, která s rizikem pracuje předem. quantummagic a bigyabai namítají, že žádná vláda nemá páku na celý svět a že plošná regulace by hlavně zdražila a zpomalila vývoj; bigyabai se ptá, jak by se pravidla vůbec vymáhala na federální výzkum, na neveřejné laboratoře nebo na Čínu, a preferuje reakci až po případném vzniku RSI.
+
+Zbytek vlákna je spíš meta. Fr0styMatt88 popisuje únavu z pozornostní ekonomiky YouTube, kde se z názoru stane značka a z debaty v komentářích sbírka přitakávání. whimsicalism žádá, ať se HN nestává agregátorem videí, a sensanaty si stýská, že „tenhle web je teď plný anthropicích botů“.
+
+Otázka, kdo zaplatil komu, tak zůstává otevřená — jisté je jen to, že nabídku prý autorka nepřijala.
+
+[Zpět na denní index](00-index.md)

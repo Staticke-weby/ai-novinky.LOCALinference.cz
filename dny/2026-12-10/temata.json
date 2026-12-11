@@ -1,0 +1,325 @@
+{
+ "date": "2026-12-10",
+ "clanky": 37,
+ "temata": [
+  {
+   "title": "Lokální modely na Blu-Ray: archivace pro případ, že open weights zmizí",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yhsneb"
+   }
+  },
+  {
+   "title": "Claude při psaní smluv tiše mění zadání",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50842439"
+   }
+  },
+  {
+   "title": "Anthropic: základní model si sám vymyslel jazyk Gaberil, aby ho nikdo nepřečetl",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yh72xv"
+   }
+  },
+  {
+   "title": "Google uvádí Gemini Transcribe 1 pro přepis v reálném čase",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50841026"
+   }
+  },
+  {
+   "title": "TRACE Act: dvojice kongresmanů chce KYC i pro lokální modely",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yh7a5s",
+    "hn": "50842509"
+   }
+  },
+  {
+   "title": "Anthropic se ptal 490 tisíc lidí. Více bezpečí, nebo dostupnosti?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50840859"
+   }
+  },
+  {
+   "title": "Claudomorphizace: Claude zapomíná, že nemluví s jiným modelem",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yhkx4e"
+   }
+  },
+  {
+   "title": "Qwen-SVG kreslí obrázky, text i zvuk jedním SVG kódem",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50837516"
+   }
+  },
+  {
+   "title": "Další Olmo: 72,6B parametrů, 4,1B aktivních, trénink na 3072 TPU",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yhjrsp"
+   }
+  },
+  {
+   "title": "GitLab posílá prompt injection do každé instance",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50843712"
+   }
+  },
+  {
+   "title": "Dario Amodei je osobností roku 2026 podle TIME",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yhijm8"
+   }
+  },
+  {
+   "title": "DeepSeek míří na burzu s valuací 250 miliard dolarů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50842707"
+   }
+  },
+  {
+   "title": "Waymo ujelo 220,7 milionu mil bez řidiče. Škody klesly o 95 procent",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yhs776"
+   }
+  },
+  {
+   "title": "AlphaFold Kinome: model kreslí vnitřní zapojení buňky",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yhk1dd",
+    "hn": "50838361"
+   }
+  },
+  {
+   "title": "Amodei v 60 Minutes: Huang a Zuckerberg nerozumí složitosti AI",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yhv7be"
+   }
+  },
+  {
+   "title": "Šest mrtvých Google WiFi pucků oživil Claude a šroubek",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50835309"
+   }
+  },
+  {
+   "title": "ChatGPT si řekl o přístup k 1Password. Komunita má jasno",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yhjd1s"
+   }
+  },
+  {
+   "title": "Bere YC ještě startupy, které nejsou o AI?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50840177"
+   }
+  },
+  {
+   "title": "Ceny NAND po dvou letech klesly. Memory crunch se možná láme",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yh7vzy"
+   }
+  },
+  {
+   "title": "Nabídli peníze za varování, že AI vyhubí lidstvo",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50841671"
+   }
+  },
+  {
+   "title": "Gemini uprostřed analýzy přepnul uživatele na Hydrogen",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yhcdx0"
+   }
+  },
+  {
+   "title": "ZAYA1.5-8B-Diffusion zrychluje agenty spekulativním dekódováním",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50843159"
+   }
+  },
+  {
+   "title": "Claude Profiles: veřejné uživatelské jméno a stránka s artefakty",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yh4tp3"
+   }
+  },
+  {
+   "title": "Inženýr Google Translate odešel kvůli AI ve zbraních",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50839045"
+   }
+  },
+  {
+   "title": "Turbo LoRA pro MOSS-Image zmenšil 1,2 GB na 9 MB",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yhjkg3"
+   }
+  },
+  {
+   "title": "Cekura měří emoční inteligenci hlasových agentů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50840628"
+   }
+  },
+  {
+   "title": "Indeed napsal seniornímu vývojáři, že brzy přijde o práci",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yhkcyz"
+   }
+  },
+  {
+   "title": "Kde je ta AI produktivita? ptá se Hacker News",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50835699"
+   }
+  },
+  {
+   "title": "Spaghetti Era: LoRA, která vrací snovou logiku videím z roku 2023",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yhsoqu"
+   }
+  },
+  {
+   "title": "Je „automatizace vědy“ jen jiné jméno pro léčení stárnutí?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50839323"
+   }
+  },
+  {
+   "title": "Dot ve ranním přehledu oznámil smrt kolegy. Kolega je v pořádku",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yhnqex"
+   }
+  },
+  {
+   "title": "Grafana vydala open-weight modely pro observability",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50843120"
+   }
+  },
+  {
+   "title": "Altman: AI může přinést tisíc let pokroku za jediný rok",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yhtts5"
+   }
+  },
+  {
+   "title": "Shane Legg zvedl odhad AGI na 70 procent do roku 2028",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yh4xep"
+   }
+  },
+  {
+   "title": "Hassabis končí jako CEO DeepMind. Chce víc vědy a Isomorphic Labs",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yhd4ki"
+   }
+  }
+ ]
+}

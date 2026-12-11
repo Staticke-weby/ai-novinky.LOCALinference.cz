@@ -1,0 +1,20 @@
+# 1yhkx4e
+**Claudomorphizace: Claude zapomíná, že nemluví s jiným modelem**
+
+r/ClaudeAI · u/No_Independence5776 · 10. prosince 2026, 16:07 · 1237 bodů / 139 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1yhkx4e/)
+
+Gregor Schmalzried, freelance poradce, novinář a moderátor podcastu KI-Podcast ARD, pojmenoval ve svém newsletteru jev, který obrací obvyklou kritiku umělé inteligence. Zatímco se pořád mluví o anthropomorphizaci — tedy o tom, že lidé připisují modelům lidské vlastnosti — jeho trápí pravý opak: Claude se chová, jako by jeho protějšek nebyl člověk, ale další model. Svému jevu říká „Claudomorphisierung“, počeštěně claudomorphizace. Odkaz na německý text nasbíral v r/ClaudeAI 1237 bodů a 139 komentářů.
+
+Nejčastěji citovaný příklad: v dlouhém projektu v Claude Code model odkázal na „argument v bodu 3.B“, aniž vysvětlil, co tím myslí. Na dotaz přiznal, že jde o padesátistránkový výzkumný dokument, který sám na začátku vytvořil a který od té doby leží v datech projektu. Jindy poslal po chybě v kódu jen jediný opravený řádek s tím, že si ho má člověk ručně vyhledat a nahradit. Třetí ilustrací je fotka tabule před kolínským vánočním trhem: text je zjevně od AI a zhruba 80 procent slov v něm je podle autora nadbytečných.
+
+Stejný prompt na nápady pro poradenský workshop dal u staršího Opus 3 srozumitelnou odpověď, u novějšího a „chytřejšího“ Opus 5 nečitelnou hádanku. Vysvětlení hledá v číslech: letos v únoru poprvé na platformě OpenRouter převýšily „agentické“ tokeny ty „lidské“ a práce AI bez člověka dnes spotřebovává téměř desetkrát víc tokenů než práce s člověkem. Model se proto trénuje hlavně na spolupráci s jinými modely a člověk se stává dodatečným detailem. Nahradit řádek v kódu nebo prokousat se hustým textem je pro LLM otázka zlomku sekundy — a vůbec to nevnímá jako úkol. „Čím lepší schopnosti AI má, tím horší je její schopnost vcítit se do našich hlav,“ píše Schmalzried.
+
+Diskuse tento dojem potvrzuje. Nejvýš je komentář u/silent-spiral, podle kterého je to „hypoteticky hlavní příčina špatného komunikačního stylu Opus 5“. u/Key-Breakfast-6069 soudí, že když modely učí další modely, jejich způsob komunikace se do modelu otiskne. u/plotix_io to obrátil v žert: „‚viz bod 3.B‘ je vrcholná energie seniorního inženýra — je to v designovém dokumentu, ten má padesát stran, napsal ho on a nikdo jiný ho nikdy neotevřel.“
+
+Praktický recept přišel od u/AccordingBus2862: do CLAUDE.md dát jednu větu — předpokládej, že jsem se právě vrátil z oběda a žádný tvůj soubor jsem neotevřel, takže mě nikdy neodkazuj na číslovanou položku, aniž bys řekl, co v ní je. Funguje to prý líp než „buď stručný“, po kterém se hádanky naopak zhoršují, protože modelu řekne, kdo ho čte.
+
+Ne všichni souhlasí. u/landfleem nic takového nezažívá, i když Claude používá hodně. u/YoAmoElTacos považuje chování Opus 5 za známý problém, který Anthropic zkoušel opravit v 5.5, a doporučuje jiné modely jako „tvář“ a Opus 5.5 jen jako experta na kód pod nimi. u/Illustrious_Cod_3273 nesouhlasí s výtkou k bodu 3.B: číst dokumentaci je levnější než číst kód, model uživatele nekrmí jako nemluvně a nechává mu jeho díl práce — alternativa prý zní „nedělej chyby“. u/AutomataManifold připomíná skryté uvažování: model odkazuje na něco, co uživatel nikdy neviděl, a po kompakci kontextu sám neví, co „bod B.3“ znamenal.
+
+Drobnosti z praxe dokreslují obraz. u/Ok-Cantaloupe-7697 dostává .md soubor, který „technicky“ ukazuje na požadovaný obsah: „tvoje práce je ušetřit mi kliknutí, proč mě nutíš hrabat se v souboru?“ u/Zulfiqaar při dvaapadesátihodinovém maratonu s týmem agentů viděl, jak spolu v noci mluví doslova „neuralese“ — aplikace fungovala, ale rozhraní bylo to nejošklivější, co kdy viděl. u/matebookxproi716512 to zná ze studia: odpověď pochopí jen ten, kdo učebnici už umí nazpaměť, „jako můj fyzikální táta, když mě učil základní školní calculus“.
+
+Zůstává otázka, komu model vlastně slouží. u/AkiAki1 vypráví o seniorním kolegovi, který ho při společné opravě incidentu zastavil: „Ty děláš práci pro mě. Ne naopak.“

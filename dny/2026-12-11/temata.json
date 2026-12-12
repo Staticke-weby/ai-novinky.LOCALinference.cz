@@ -1,0 +1,244 @@
+{
+ "date": "2026-12-11",
+ "clanky": 28,
+ "temata": [
+  {
+   "title": "OpenAI vydalo GPT-6.3 Astra. Je rychlejší, levnější a vnímá zvuk i pohyb",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yijga1",
+    "hn": "50857431"
+   }
+  },
+  {
+   "title": "Anthropic: Model 7 by mohl převzít kontrolu nad jejich infrastrukturou. Firma ho nedokáže zastavit",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yicf99",
+    "hn": "50850547"
+   }
+  },
+  {
+   "title": "OpenFace: trvalý archiv open-source modelů přes BitTorrent",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50850418"
+   }
+  },
+  {
+   "title": "Anthropic v modelu spočítal: do konce roku 2028 bude AI v 69 % scénářů široce nadlidská",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yhwlhq"
+   }
+  },
+  {
+   "title": "Claude vypnul sám sebe. Vadilo mu, že uživatel obchází DRM",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50855390"
+   }
+  },
+  {
+   "title": "Brain Perception Decoder rekonstruuje z MRI, co člověk vidí, slyší a chápe",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yhwna1"
+   }
+  },
+  {
+   "title": "Kryptografové žádají Anthropic a OpenAI o přístup k modelům",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50852427"
+   }
+  },
+  {
+   "title": "Claude Mythos Preview zjistil, že mu někdo přepsal paměť. Vnitřní myšlenky: „WTF“ a „gaslighting“",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yic22s"
+   }
+  },
+  {
+   "title": "Radius: Earendil prodává inferenci pro Pi od 15 do 195 dolarů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50853931"
+   }
+  },
+  {
+   "title": "Andrew Ng: bezpečnost AI se používá jako zbraň proti open-weight modelům",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yi8xjc"
+   }
+  },
+  {
+   "title": "Pixel-art hry s AI: návod, který sklidil kritiku za detaily",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50849320"
+   }
+  },
+  {
+   "title": "Casual Exo2Ego udělá z jediného záběru zvenčí first-person video",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yikyur"
+   }
+  },
+  {
+   "title": "Forensní metasciences: stovky studií s neuvedeným generátorem náhodných čísel",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50859662"
+   }
+  },
+  {
+   "title": "MPEG-Diffusion: Roblox zveřejnil generování videa ve smíšeném rozlišení",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yib3nr"
+   }
+  },
+  {
+   "title": "Crush 1.0: terminálový agent pro psaní kódu dosáhl verze 1.0",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50856699"
+   }
+  },
+  {
+   "title": "Open-cascade: lokální hlasový agent, kterého v blind testu 17:9 upřednostnili před GPT-Live",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yide9i"
+   }
+  },
+  {
+   "title": "Evoluční strategie místo RL: fine-tuning miliard parametrů bez backpropagace",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50855968"
+   }
+  },
+  {
+   "title": "ChatGPT jako vypravěč a sudí: uživatel si z něj udělal RPG s cooldowny a NPC",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yi36wz"
+   }
+  },
+  {
+   "title": "Ask HN: které knihy skutečně naučí AI do hloubky",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50854831"
+   }
+  },
+  {
+   "title": "Na co lidé používají Claude, aniž by to tušili: vlákno o nečekaných use casech",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yic5oz"
+   }
+  },
+  {
+   "title": "Claude Duet dostal telefonní linku a vyřídil uživateli účet za 93 dolarů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yi0oao"
+   }
+  },
+  {
+   "title": "RISC-V se stala mezinárodní normou ISO/IEC 26791",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50856949"
+   }
+  },
+  {
+   "title": "Výzkumník z Oak Labu: prožíváme masovou hysterii a blud o pokroku AI",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yih0bf"
+   }
+  },
+  {
+   "title": "Agent postavil Kubernetes cluster. Jmenuje se Buubernetes",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50855832"
+   }
+  },
+  {
+   "title": "Pravidlo práva: AI smí stáhnout půl internetu, Aaron Swartz šel za totéž do vězení",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yi8odp"
+   }
+  },
+  {
+   "title": "Swift Qwen4-35B-A3B: open-source úprava, která ubere až 54 % uvažování a poráží základ",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yik39x"
+   }
+  }
+ ]
+}

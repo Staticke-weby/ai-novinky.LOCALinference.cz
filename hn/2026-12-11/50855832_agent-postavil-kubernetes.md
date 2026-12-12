@@ -1,0 +1,18 @@
+# 50855832
+**Agent postavil Kubernetes cluster. Jmenuje se Buubernetes**
+
+Hacker News · mooreds · 11. prosince 2026, 18:03 · 54 bodů / 50 komentářů · [diskuse](https://news.ycombinator.com/item?id=50855832)
+
+Buu Lam z blogu NGINX zadal svému agentovi jednu krátkou větu: jeden control plane, dva workery, NGINX Gateway Fabric, položky do DNS a IPAM a stavovou stránku, která cluster a jeho topologii ukáže. Žádné konfigurační soubory, žádný runbook. O deset minut později měl funkční cluster, který si sám pojmenoval Buubernetes. Svou úroveň znalostí NGINX přitom autor sám označuje za základní — zajímal ho výsledek, ne ruční konfigurace.
+
+Agent zvolil tři Ubuntu 24.04 VM naklonované z cloud-init šablony, Kubernetes v1.37.0 přes kubeadm a containerd, Calico (VXLAN) pro pody, MetalLB v L2 režimu pro load balancer IP a NGINX Gateway Fabric v2.7.2 nad Gateway API. Stavovou stránku servírují tři repliky rozprostřené po workerech a čtou data přímo z Kubernetes API, takže čísla jsou živá. Dvě věci podle autora ukazují, že nešlo o slepé opsání skriptu: agent si ručně vybral pod CIDR, protože Calico default 192.168.0.0/16 koliduje s domácí LAN, a control plane endpoint namířil na DNS jméno místo IP, aby cluster přežil přečíslování sítě.
+
+Na Hacker News se ale debata nestočila kolem Kubernetes. Uživatel iririririr napsal, že při každém článku „wow, AI“ hloupne: strojové zpracování textu a velký vyhledávací index podle něj vysvětlí recept i zaplněnou IP adresu a není třeba dělat překvapení. origini oponoval, že agent nejen dosadil IP, ale objevil konflikt v adresách a našel funkční řešení — a dost možná použil stejný postup jako expert. UltraSane připomněl, že modely už dokázaly věty, které lidem unikaly.
+
+Samostatnou linku otevřel otterley, který ocenil, že v titulku zůstala gramatická chyba („Your agent can do it to.“ místo „too“): v době nekonečného AI slopu je lidská nedokonalost osvěžující. tomcam přitakal „taky jsem to ocenil“ a bluebarbet dodal, že jakmile by to autor opravil, lidé by si stěžovali, že to psal AI. Rishabh-Singhal to shrnul jako zbrojní závod o to, kdo zní víc jako AI.
+
+Nejostřejší výměna se vedla o poučku „dej agentovi nejdřív úzký přístup a pak mu důvěru rozšiřuj“. lowbloodsugar namítá, že „získá si důvěru“ doslova znamená „zatím nic nepokazil“ — a že u lidí to funguje díky sdíleným hodnotám, přičemž i tak se jejich kód reviewuje. AI je podle něj jako nový stážista každou hodinu: každý další nezdědí důvěru předchůdce. teekert s ním souhlasí a dodává, že hranice, kde agent selže, není ostrá — jeden den předčí očekávání a druhý ztroskotá na něčem triviálnějším. emrehan to bere jinak: důvěra nevzniká v agentech, ale v artefaktech, které po nich zůstávají pro další iterace.
+
+Druhá část vlákna článek zpochybňuje věcně. jedbrooke čekal, že agent napíše engine podobný Kubernetes od nuly v Rustu, a místo toho dostal „požádal jsem agenta o věc a on ji udělal“. nater5000 nevidí pointu, protože v prosinci 2026 je takový výsledek triviální. Rodmine doufá, že agent sám nepřišel s nápadem instalovat Ubuntu místo Talosu. seanp2k2 to nazval „not-invented-here-as-a-service“ a Rapzid „reklamou v podobě obsahu“. gnfargbl naopak připomíná, že sdílení nadšení je normální tok znalostí — věci, které se před rokem vůbec nestavěly, jsou najednou v dosahu. adamcharnock pak přidal vlastní projekt kix.run, takzvaný „Kubernetes kompilátor“ v Nixu a Rustu, který chyby zachytí už při překladu.
+
+Z článku i vlákna zbývá střízlivý závěr: hodnota není v tom, že agent umí naklikat cluster, ale v tom, že měl přesnou, veřejnou a aktuální dokumentaci — a v tom, že ho autor nechal svou práci dokázat testem na špatný Host header a screenshotem.

@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-12",
+ "clanky": 31,
+ "temata": [
+  {
+   "title": "Komunita postavila s GPT-6.3 Astra 3D scénu, která běží v prohlížeči",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yj3cg1"
+   }
+  },
+  {
+   "title": "Search smuggling: AI si nejdřív tipne odpověď a pak hledá zdroje, které ji potvrdí",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50863065"
+   }
+  },
+  {
+   "title": "Astra přečte z videa, co píšete. Stačilo jedno nahrání na telefon",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yj4jm9"
+   }
+  },
+  {
+   "title": "OpenAI prý zpomaluje růst tržeb. Financování stojí na každém novém modelu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50869544"
+   }
+  },
+  {
+   "title": "Blender a persistent mode: z jedné fotky draka vznikla celá scéna",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yitjdp"
+   }
+  },
+  {
+   "title": "OpenAI zveřejnil dvanáct matematických rukopisů, jeden míří na Schanuelovu hypotézu",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yjawtx",
+    "hn": "50870672"
+   }
+  },
+  {
+   "title": "Terence Tao: lidstvo už není středem intelektuálního vesmíru",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yje6i8"
+   }
+  },
+  {
+   "title": "Konec éry TensorFlow. Verze 2.22 je poslední velké vydání",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yj9jnm",
+    "hn": "50860741"
+   }
+  },
+  {
+   "title": "Advent of Code se zmenšil na polovinu. Ubývá zájemců, nebo je vysává AI?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50863489"
+   }
+  },
+  {
+   "title": "Uživatelé Claude chtějí Opus 5.6. Místo toho přišel kůň",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yisc6p"
+   }
+  },
+  {
+   "title": "Lidé mají práva, stroje ne. Stanger a Schneier odmítají dát AI imunitu i svobodu projevu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50863491"
+   }
+  },
+  {
+   "title": "DommyMommy-12B: Gemma 4, která přebírá iniciativu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yiui63"
+   }
+  },
+  {
+   "title": "Dvě třetiny plánovaných datacenter v Texasu nemají zákazníka",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50864702"
+   }
+  },
+  {
+   "title": "Thinking Machines vydali čistý základ: Inkling-2-Mini-Base",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yioxl3"
+   }
+  },
+  {
+   "title": "Claude Ultra za 200 dolarů: 10× limity Pro a konec pětihodinové pauzy",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50869666"
+   }
+  },
+  {
+   "title": "Winamp 2.95 ožil na Macu. Postavil ho Claude Code",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yjauwe"
+   }
+  },
+  {
+   "title": "AI rozluštila ruskou číselnou stanici UVB-76. Kód odpovídá sovětské příručce z roku 1986",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50869673"
+   }
+  },
+  {
+   "title": "Codex našel v počítači těžaře kryptoměn, běžel od března 2025",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yjam2o"
+   }
+  },
+  {
+   "title": "„Tohle je mučení.“ Obyvatelé Mississippi popsali život u datacentra xAI",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50860563"
+   }
+  },
+  {
+   "title": "Open Models Are Free Speech: kampaň staví váhy modelů na první dodatek",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yiuuxi"
+   }
+  },
+  {
+   "title": "Zaměstnanci Anthropicu kupují bunkry. Po IPO jsou z nich milionáři",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50868206"
+   }
+  },
+  {
+   "title": "Dva roky čínských open modelů na špici. Leaderboard to spočítal",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yj0t8e"
+   }
+  },
+  {
+   "title": "No Slop UI: skill, který učí Claude Code a Codex nedělat ošklivá rozhraní",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50865101"
+   }
+  },
+  {
+   "title": "Model s 1,1 bilionu parametrů běží offline na notebooku za 499 dolarů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50868221"
+   }
+  },
+  {
+   "title": "AI hry jsou zatím slop, míní komunita. Hezká 3D scéna nestačí",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yiz5yd"
+   }
+  },
+  {
+   "title": "lakeFS Mount porazil Mountpoint od AWS v MLPerf Storage",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50864368"
+   }
+  },
+  {
+   "title": "Čekání na Gemini Krypton: uživatelé Googlu závidí Astra",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yj3176"
+   }
+  },
+  {
+   "title": "AI Era: otevřená časová osa umělé inteligence od roku 1700",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50861666"
+   }
+  },
+  {
+   "title": "Patnáct minut a jeden prompt: autor navrhuje měřit modely tvorbou her",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50864361"
+   }
+  }
+ ]
+}

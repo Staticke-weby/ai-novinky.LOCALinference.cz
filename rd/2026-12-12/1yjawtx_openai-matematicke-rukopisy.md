@@ -1,0 +1,16 @@
+# 1yjawtx
+**OpenAI zveřejnil dvanáct matematických rukopisů, jeden míří na Schanuelovu hypotézu**
+
+r/singularity · u/Electronic-Weekend66 · 12. prosince 2026, 19:53 · 864 bodů / 151 komentářů · [diskuse](https://www.reddit.com/r/singularity/comments/1yjawtx/)
+
+OpenAI zveřejnilo v repozitáři openai/math dvanáct matematických rukopisů, mezi nimi i důkaz Schanuelovy hypotézy. Ta se týká čísel vzniklých z π a e: matematikové už dokázali, že alespoň jedno z čísel π + e a π × e musí být iracionální, ale neuměli říct které. Kdyby důkaz obstál, platilo by obojí — a zároveň by to znamenalo, že z π a celých čísel se žádnou kombinací sčítání, odčítání, násobení a dělení nedá dostat přesně e. Autor příspěvku upozorňuje i na časování: matematický rámec podle OpenAI vzešel z dřívějšího výzkumu efektivního násobení matic, publikovaného 24. listopadu, tedy 18 dní před rukopisy. V dodatku vysvětluje, odkud se bere 144 let — Hermite v roce 1873 dokázal transcendenci e, Lindemann v roce 1882 totéž pro π, zatímco samotná hypotéza se v tisku objevila až v roce 1966.
+
+Záběr je širší než jeden problém. Vedle Schanuela jsou v balíku rozšířená Riemannova hypotéza pro Dedekindovy zeta funkce a abc conjecture, dále Mumford–Tate, Vojta s ostrou Bombieri–Langovou hypotézou, Zilber–Pink, Leopoldt a Gross–Kuz'min, p-adický Schanuel nebo algebraická nezávislost lichých hodnot zeta funkce. Navazující galerie 1yj9bwz pak odkazuje přímo na jednotlivé preprints v tomtéž repozitáři. Ověření ale chybí: rukopisy neprošly recenzním řízením a v sousední diskusi to uživatel grifti shrnul tak, že zveřejněný je anglický důkaz, ne však ověřený Lean důkaz — jistotu, že v textu není chyba nebo mezera, tedy zatím nikdo nemá.
+
+Nejvíc hlasů v diskusi dostala drobná historka. Uživatel Rivenaldinho napsal, že na tom „dnes doslova pracoval s Astra 6.3 a ono to prostě přestalo, když našlo ten důkaz" — a přiložil snímek obrazovky. FateOfMuffins pod to přidal odkazy na tweety Elliota Glazera, který se na AI v matematice specializuje díky projektu Frontier Math v Epoch, a připomněl, že Glazer ještě pět dní předtím považoval Schanuelovu hypotézu za jednu z vůbec nejtěžších.
+
+Část vlákna si ale výsledek překládá do vlastní ironie. Bladee___Enthusiast litoval, že se neprokázala racionalita π + e, protože „to by byl fakt vtipný výsledek". Ready_Delivery9920 se podivuje, že po tolika letech a tolika brilantních myslích je odpověď přesně ta, kterou tušil každý se špetkou matematického selského rozumu. Nearing_retirement naopak čeká na důkaz, že π je normální číslo.
+
+Skepse má i věcnější podobu. Jabulon mluví o „kvasící krizi v matematice" a ptá se, co je ještě slop a co ne. Ok-Rise2070 tvrdí, že nejde o práci OpenAI, ale o formalizaci cizího výzkumu staženého v červenci ze Zenoda, a přidává dva DOI odkazy; overcorrection to komentuje stručně „ok, ai written OP". Elhombremontana si zase všiml, že abc conjecture je v balíku vedená „nad pevnými číselnými tělesy", a neví, jak to souvisí se standardní verzí. QueenGorda to celé rámuje praktičtěji: řešení matematických problémů podle ní přináší nové postupy pro počítání dalších věcí — a čím dřív přijdou lékařské pokroky, tím lépe.
+
+Zůstává tedy působivý seznam tvrzení a zatím žádná recenze. Dokud rukopisy neprojdou ověřením, je Schanuelova hypotéza pořád hypotézou — jen s hlasitějším doprovodem.

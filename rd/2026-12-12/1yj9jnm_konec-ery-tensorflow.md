@@ -1,0 +1,16 @@
+# 1yj9jnm
+**Konec éry TensorFlow. Verze 2.22 je poslední velké vydání**
+
+r/MachineLearning · u/takuonline · 12. prosince 2026, 18:52 · 442 bodů / 52 komentářů · [diskuse](https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/)
+
+Google vydal TensorFlow 2.22 a podle blogu „What's new in TensorFlow 2.22“, na který odkazuje příspěvek na r/MachineLearning, jde o poslední velké vydání tohoto frameworku. Autor postu to shrnul titulkem „End of an era“ — konec jedné éry. Pro knihovnu, která dlouho platila za standard pro trénink neuronových sítí, je to definitivní tečka za více než dekádou vývoje.
+
+Komunita to nečte jako překvapení, ale jako potvrzení dlouho tušeného. Uživatel Hulksulk666 píše, že to bylo „docela očividné“ — Google sám vydal konkurenční JAX, přestal podporovat TensorFlow na Windows a signálů bylo dost. Podobně to vidí antichain: „Jen další důkaz nepopiratelné převahy JAX.“ A kkngs dodává, že svému managementu roky říkal, ať začnou migrovat starší ML aplikace, protože „bylo jasné, že to Google opouští“ — a odkaz právě poslal do firemního Teams.
+
+Hned druhý nejvýše hodnocený komentář je vzpomínka. Fan_is_ready, který začínal s Theano, reaguje na první komentář slovy: „Poprvé, co?“ Naráží na to, že zánik oblíbeného frameworku už jednou zažil — Theano bylo kdysi stejně samozřejmou součástí oboru. Podobný tón má i ThinConnection8191: „Odešel jsem od toho v roce 2017. Už se nikdy nevrátím. Nejlepší rozhodnutí.“ A snowdrone shrnuje úplně jiný druh ztráty: „Učit se TensorFlow mám na seznamu už roky. Tak co teď?“
+
+Nejvěcnější kritika míří na produktové řízení, ne na technologii. Podle soraki_soladead se TensorFlow potýkal hlavně s „mismanagementem na produktové úrovni“ — snažil se být vším pro všechny, a když přišel PyTorch, uživatelé dostávali šok za šokem v podobě nového doporučeného postupu: estimatey, Keras, přechod z TF1 na TF2, tf.contrib. Autor komentáře přesto přiznává nepopulární názor: TensorFlow 1 s explicitními grafy se mu líbil, hlavně kvůli optimalizaci výkonu. U PyTorchu mu vadí „magie“ kolem `.backward()`, která čte dobře, ale skrývá spoustu implicitního stavu — zatímco funkční design JAXu dělá tok stavu a dat explicitní. Za úspěchem obou frameworků podle něj stojí to, že měly vyhraněný názor a netvářily se, že vyhoví každému.
+
+Dojmy se ale rozcházejí ostře. NikEy slaví: „Díkybohu, TensorFlow byl hrozný. Nesnášel jsem ho a nesnášel jsem každý produkt postavený na TensorFlow. Jsem rád, že to PyTorch vyhrál.“ SunshineBiology to komprimuje do jedné věty: „A nic cenného se neztratilo.“ Aargau se loučí po svém: „Sbohem jedinému frameworku, kde tisk proměnné vyžadoval zapojení vedlejšího efektu do výpočetního uzlu.“ ds_account_ má výhrady konkrétnější — „budu ti chybět, kromě tvého data loaderu. Ten loader může shnít v pekle.“ RedEyed__ se ptá úplně jinam: „Takže vyhrál café?“, narážka na starý spor s Caffe. A ammar_sadaoui nedůvěřuje ani budoucnosti: „Nepřekvapilo by mě, kdyby Google příště ukončil Gmail nebo YouTube. Neumí se k ničemu zavázat, stejně jako moje ex.“
+
+Otázka „co dnes použít“ zůstává viset ve vzduchu. Odpovědi v diskusi směřují k PyTorchu a JAXu, což je i pointa celého vlákna: TensorFlow nekončí kvůli tomu, že by nestačilo, ale protože Google sázel na vlastní JAX a zbytek oboru už dávno přešel k PyTorchu.

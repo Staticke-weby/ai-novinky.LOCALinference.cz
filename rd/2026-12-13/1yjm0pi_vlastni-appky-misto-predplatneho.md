@@ -1,0 +1,16 @@
+# 1yjm0pi
+**Vlastní appky místo předplatného: co si lidé postavili s Claude**
+
+r/ClaudeAI · u/Mr-and-Mrs · 13. prosince 2026, 05:16 · 485 bodů / 605 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1yjm0pi/)
+
+Jediná otázka stačila na jednu z nejaktivnějších diskusí dne: „Postavil si někdo vlastní verzi aplikace, která mu usnadnila zrušit placené předplatné?“ Za pár hodin se ve vlákně sešlo přes šest set komentářů a skóre 485 bodů. Odpovědi nejsou teoretické — lidé vypisují konkrétní hotové nástroje, které nahradily Strong, Shootproof, YNAB, Flo, Duolingo nebo placené verze deskových her.
+
+Nejvýše hodnocený příspěvek poslal u/jfurd1337: web mygamecloset.com s víc než 180 deskovými, karetními a slovními hrami, které jde hrát s přáteli i sám, bez reklam, bez nákupů v aplikaci a bez registrace. Sám ho prý používá každý den a s odstupem mu přijde „šílené“, za kolik digitálních verzí jediné hry — zmiňuje Catch Phrase — dřív platil předplatné.
+
+Druhá linka je ryze praktická a hodně osobní. u/ConversationLazy6821 napsal aplikaci na sledování kojení, spánku a přebalování, když se mu narodila dcera, a přiznává motivaci bez servítků: „Ne že by neexistovaly free alternativy, ale prostě proto, že můžu.“ u/Specialist-Lack-4257 si postavil rozpočtovou aplikaci poté, co ho zklamaly Mint, Rocket Money, Monarch i YNAB — žádná se nechovala podle jeho pracovního postupu, tak si napsal vlastní s napojením na banky. u/Murdathon3000 si zase vyřešil pokojové rostliny aplikací na jejich určování a péči.
+
+Mezi větší a kurióznější kusy patří Pilot od u/SquareImpossible945: androidí spolujezdec pro staré SUV Honda z roku 2005, který se přes malý adaptér OBD-II ptá na živá data motoru a při rozsvícení kontrolky „check engine“ vysvětlí lidsky, co se děje. u/mpellman nahradil Shootproof aplikací na doručování fotek klientům s vlastním logem, u/slickshoes12 si napsal čtečku s barevným pruhem postupu a konfetami ve 25 procentech, v polovině a na konci knihy, a u/Valuable_Weather si na Linuxu postavil vlastní Fruity Loops. u/TytalusWarden shrnul, jak mu Claude za 45 minut postavil web na hostování herních serverů s přihlašováním přes Discord — dřív kvůli tomu ručně spouštěl batch soubory.
+
+Nejvíc peněz ale řeší firemní nasazení. u/Double_Recover_867 píše, že jeho firma loni zaplatila 230 tisíc dolarů za přístup ke starému výpočtovému nástroji, protože je v oboru standard; po dvou dnech s Claude měli verzi s lepší integrací a rychlejšími výpočty. u/saltydot89 si napsal software na rozpočty sádrokartonu, který mu ušetří tisíce dolarů ročně na předplatném a podle jeho odhadu 20 až 30 hodin týdně, které dřív trávil kalkulacemi. u/Imnewtoallthis věnoval 50 hodin nástroji devmaps.net, jímž nahradil REGRID a onX poté, co zpoplatnily vyhledávání parcel.
+
+Proti nadšení stojí dvě věcné námitky. u/voodoomamajuju22 se ptá, jak ostatní převádějí nápady do skutečných aplikací v telefonu — jemu Claude zatím dělá jen webové stránky, které si uloží jako zkratku na plochu, a to prý „není totéž“. u/Fr4m3It míří na obchodní model: kdyby se aplikace vrátily k jednorázovým platbám, rád zaplatí, ale měsíční předplatné podle něj obhájí jen málokterá appka. Právě to je pointa celého vlákna — lidé neodmítají platit za software, odmítají platit donekonečna za něco, co si umějí napsat sami.

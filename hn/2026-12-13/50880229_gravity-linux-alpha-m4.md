@@ -1,0 +1,20 @@
+# 50880229
+**Gravity Linux Alpha: Linux na všech M4 Macech s Vulkanem 1.4**
+
+Hacker News · ADevWithAnIdea · 13. prosince 2026, 20:39 · 428 bodů / 195 komentářů · [diskuse](https://news.ycombinator.com/item?id=50880229)
+
+Projekt Gravity Linux oznámil první Alpha vydání pro všechny M4 třídy Maců a pro MacBook Neo. Kromě samotného systému přibyl Vulkan 1.4 s podporou D3D12, díky čemuž se na Macu rozjely i AAA hry, dále výstup na externí monitory přes USB-C, přepsaný audio stack a nový instalátor. Instalace začíná příkazem `curl -fsSL https://install.gravitylinux.org | sh` spuštěným z macOS.
+
+Podle autora Codyho je hotový i reverse engineering M5 včetně GPU driveru s plným Vulkanem 1.4, raytracingem a mesh shadingem — vydání ale blokuje nedostatek hardwaru, protože M5 Pro ani Max nikdo z týmu nevlastní. Alpha pro 13" M5 MacBook Air má dorazit, jakmile vyjde macOS 27.3, možná během týdne; funkční image už prochází integračními testy na betě. Na výběr je KDE (nejvíc testované), GNOME a Sway, instalátor je přepsaný od nuly v Swiftu a nabízí GUI i TUI.
+
+Zároveň projekt přiznává omezení: nefunguje čtečka otisků, u MacBook Neo je nespolehlivé 6GHz Wi-Fi a webkamera víc šumí, HDR je nestabilní a spotřeba je mírně vyšší než u macOS. Zařízení, která neprošla rukama členů týmu — třeba všechny iMacy a 14" MacBook Pro — jsou proto v instalátoru schovaná za přepínačem Developer Mode. Herní čísla ale zní slibně: Elden Ring běží na M4 Mac mini kolem 40–45 fps ve 1080p a i osmigigový MacBook Neo zvládne Skyrim a Terraria.
+
+Diskuse se hned ohradila proti marketingu titulku. LoganDark upozornil, že článek vede „M4 podporou", aby vzápětí přiznal, že jde jen o alpha — „dejte to alpha nahoru". rowanG077 si všiml, že konkurence je teď trojí: kromě Gravity existuje Aurora Linux, za kterou podle něj stojí finance z omarchy, a dvě z projektů jsou „s asistencí AI, jedno bez". LoganDark ale nesouhlasí s tím, že by konkurovaly Asahi Linux: „širším cílem Asahi je dostat podporu Apple Silicon upstream do Linuxu a open source, nic takového od spin-offů nevidím." novafunc to shrnul podobně — Gravity je podle něj v podstatě fork poháněný AI, protože původní projekt se AI vyhýbá.
+
+Na otázku, jestli někdo tyhle „vibe coded" drivery reálně používá denně, se ale ozvali spokojení uživatelé. erikwb píše, že Aurora Silicon mu běží výborně na M1, M4 i M5 Max, s hlubokým spánkem, Thunderboltem, rychlou GPU akcelerací a Touch ID — s poznámkou, že se na vylepšování sám podílí. ThomasGlanzmann popsal, že denně používá M1 mini, M1 Air, M5 Air i M6 mini a že jednomu správci Linuxu pomohl rozběhnout M5 Pro OLED, který předtím Linux nikdy nenabootoval: dvě hodiny k prvnímu bootu, osm hodin k použitelnému stavu a další den k hlubokému spánku se spotřebou 0,145 W/h. Tronickle k tomu dodává, že u reverzních projektů je tempo s AI „tisíckrát rychlejší než dřív".
+
+Nejzajímavější spor se strhl o zvuk. coldtea se ptá, co vlastně znamená, že audio stack „zní neuvěřitelně" — „je to digitální ovladač, takže co lidsky postřehnutelného přinese oproti kterémukoli jinému OS driveru?" vel0city a Retr0id oponují, že u malých reproduktorů v laptopu je ladění DSP zásadní a rozdíl je „noc a den". guipsp přidává praktičtější argument: reproduktory v Macu mají na softwarové straně dost věcí, které je při špatném buzení mohou poškodit. wky pak dohledal, že projekt reverzně inženýroval ladění reproduktorů z macOS v repozitáři beatdropd.
+
+Projekt zároveň řeší, co dál: na upstream kódu do hlavního Linuxu zatím podle svých slov nedosáhl, ale chce to změnit, a na M5 třídu by prý stačilo 1–2 týdny, kdyby měl hardware — odhaduje, že na celou řadu M4, M5 a M6 by pomohlo 10 000 dolarů. miki123211 to celé zarámoval titulkem „rok 2027 je rokem Linuxu na Macu" a přiznal, že už nevěří v uzavřené ekosystémy: „problémy, které jsem s Linuxem vždy měl — nepřátelskost k uživateli, všechno přes terminál — byly strašné v softwarové éře, ale v éře AI jsou to skvělé vlastnosti."
+
+Ať už vyhraje Gravity, Aurora nebo Asahi, jednu věc mají společnou: Mac s cizím systémem už není jen koníček.

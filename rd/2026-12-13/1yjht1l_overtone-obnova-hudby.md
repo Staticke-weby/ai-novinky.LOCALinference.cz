@@ -1,0 +1,14 @@
+# 1yjht1l
+**Overtone: malé modely vracejí hudbě zvuk z 32 kbps MP3**
+
+r/LocalLLaMA · u/mrfakename0 · 13. prosinec 2026, 01:21 · 382 bodů / 101 komentářů · [diskuse](https://www.reddit.com/r/LocalLLaMA/comments/1yjht1l/)
+
+Uživatel mrfakename0 natrénoval od základu malý model pro rozšíření pásma a obnovu kodekem zničeného zvuku, zaměřený na hudbu. Zveřejnil dva checkpointy: základní s 30 miliony parametrů, který na notebooku běží zhruba 1,4krát rychleji než reálný čas, a menší s 20 miliony parametrů a rychlostí kolem 4,2násobku. Oba umí vzít audio degradované až na 32 kbps MP3 a ve dvou krocích z něj udělat 48 kHz stereo. Autor sám přiznává, že výsledek není dokonalý a artefakty jsou slyšet, podle něj ale jde o výrazné zlepšení; demo je na Hugging Face Spaces, váhy na Hugging Face a inference kód na GitHubu. Slíbil také, že na větším datasetu trénuje větší verzi a vydá ji v následujících týdnech.
+
+Nejvýš hodnocený komentář hodnotí projekt bez zdráhání: pro u/chuckaholic je to „nejchladnější věc, kterou v AI viděl od doby, kdy vyšel Ultimate Vocal Remover". u/buttplugs4life4me dodává, že je s podivem, jak prázdné tohle pole je, když se nabízejí use cases kolem „otevřených vod" a stahování z YouTube. Hned se ptá na složení datasetu — různé žánry, nástroje, se zpěvem i bez — a všímá si difuzní architektury: zajímá ho, jestli vyšší počet kroků zlepšuje výstup, a plán na převod z downmixovaného mona nebo sterea do prostorového zvuku. u/geearf na něco takového čeká roky a poukazuje na nerovnováhu: video filmů a anime se vylepšovat dá, pro audio skoro nic není. Model by si představil zapojený do mpv nebo hudebního přehrávače.
+
+Diskuse ale není jen nekritické nadšení. u/vertigoflow varuje, že falešných FLACů v p2p obchodech už je dost, a ptá se, jestli by model nemohl přidat watermark, aby se odlišil od legitimních bezztrátových ripů. u/dedSEKTR má podezření, že zveřejněná ukázka pochází přímo z trénovacího datasetu, a žádá výsledek na něčem jiném než mainstreamové písni, ideálně v cizím jazyce. u/krakoi90 postrádá srovnání s alternativami jako AudioSR a UniverSR a bez něj, spolu s „očividným shillingem v komentářích", mu post přijde podezřelý; u/ain92ru se ptá, proč chybí porovnání s ground truth.
+
+Věcné námitky mají i posluchači. u/Celaphais u skladby Take Five nabyl dojmu, že si model „vyhalucinoval" štětce na snare tam, kde byly jen údery hi-hat, i když levý kanál stejně nic neměl. u/thongjesus naopak žasne, jak se ve výsledku objeví štětce, které v originále úplně chyběly, a u/69420trashpanda69420 slyší dramatický rozdíl ve vyšších pásmech, ale na basech podle něj „se neděje nic". u/dentino_F vidí potenciál ve skladbách o velikosti kolem 200 kB a ptá se na jiné ztrátové formáty jako .ogg; u/maxwell321 nabídl darovat GPU čas na trénink větších modelů.
+
+Zůstává otázka, nakolik je Overtone obecně použitelný nástroj a nakolik zatím jen chytrá ukázka — rozhodnout mají větší verze a srovnání s existujícími řešeními.

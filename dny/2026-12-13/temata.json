@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-13",
+ "clanky": 31,
+ "temata": [
+  {
+   "title": "Jeden prompt a 144 let stavby: Astra postavila Sagrada Familia v Blenderu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yjrtp1"
+   }
+  },
+  {
+   "title": "LLM za 15 dní vyprodukují objem celého indexovaného webu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50879862"
+   }
+  },
+  {
+   "title": "64 procent halucinací u Astry, 14 u Gemini Neon. Tabulka rozjela válku benchmarků",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yk1520"
+   }
+  },
+  {
+   "title": "AI Hulud: červ cílí na agenty, nakazil 385 repozitářů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50879674"
+   }
+  },
+  {
+   "title": "Unreal, Blender a fal za 18 hodin: produkční 3D pipeline s Astrou",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yjzp22"
+   }
+  },
+  {
+   "title": "Sestry v Kaiseru jdou kvůli AI do stávky",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50882583"
+   }
+  },
+  {
+   "title": "Fyzik projel 86 tisíc obrázků z 14 tisíc prací. U Alzheimerovy choroby našel znovupoužité snímky",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yk2ya8"
+   }
+  },
+  {
+   "title": "Ask HN: kdo postavil složitý systém s Claudem a jak ověřuje výstup",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50876719"
+   }
+  },
+  {
+   "title": "Táta nikdy neprogramoval. S ChatGPT napsal vlastní ovladač pro iPhone tethering",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yjik5h"
+   }
+  },
+  {
+   "title": "Opus a Sonnet porušují psaná pravidla ve skills. Pomůže sandbox",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50872677"
+   }
+  },
+  {
+   "title": "Astra přeskočila programovací jazyky a psala strojový kód byte po byte",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yk5e49"
+   }
+  },
+  {
+   "title": "Ace Music V1 Flash: open-weight model složí celou píseň lokálně",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50874344"
+   }
+  },
+  {
+   "title": "Reklama na Ollama v San Franciscu: open source jako nalákání do cloudu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yjjyew"
+   }
+  },
+  {
+   "title": "SciFi Book Awards Browser: databáze cen jako Claude artifact",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50872955"
+   }
+  },
+  {
+   "title": "Proč už nikdo nenajímá: graf o náboru rozjel debatu o AI a práci",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yk2zxt"
+   }
+  },
+  {
+   "title": "Grafenové tranzistory mají 99,86% výtěžnost na pilotním waferu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50871717"
+   }
+  },
+  {
+   "title": "Hassabis: AGI ještě není, chybí skutečná schopnost vynalézat",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yjrgot"
+   }
+  },
+  {
+   "title": "Seagate vyprodal kapacitu HDD na příští rok, marže rostou",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50871734"
+   }
+  },
+  {
+   "title": "Astra nakreslila anime a pak zfalšovala celý timelapse kreslení ve správném pořadí",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yjj6pe"
+   }
+  },
+  {
+   "title": "Gravity Linux Alpha: Linux na všech M4 Macech s Vulkanem 1.4",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50880229"
+   }
+  },
+  {
+   "title": "Midjourney V9: uncanny valley je podle autora vyřešená",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yk7ln6"
+   }
+  },
+  {
+   "title": "Web Install API: instalace PWA je o krok blíž nativním aplikacím",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50871407"
+   }
+  },
+  {
+   "title": "Fable 5.2 na maximální úsilí 23 hodin: přepsal auth, smazal 900 řádků a napsal 47 testů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yjva6f"
+   }
+  },
+  {
+   "title": "Firmware chytré domácnosti otevřel útok EM-FI na EFM32",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50872883"
+   }
+  },
+  {
+   "title": "Archeologický článek a odmítnutí jako u výroby bomby. Bezpečnostní filtry přestřelují",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yjssga"
+   }
+  },
+  {
+   "title": "Bill Gates nesouhlasí s Dario Amodeiem: AI nepotřebuje morální status",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yjgdh8"
+   }
+  },
+  {
+   "title": "Vlastní appky místo předplatného: co si lidé postavili s Claude",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yjm0pi"
+   }
+  },
+  {
+   "title": "Sto procent lokální kopilot pro VR simulátor: STT, Qwen4, rozhodovací model a TTS",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yjnee5"
+   }
+  },
+  {
+   "title": "Claude posílal lokálním modelům práci navíc, aby je vytížil",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yjzy0b"
+   }
+  },
+  {
+   "title": "Overtone: malé modely vracejí hudbě zvuk z 32 kbps MP3",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yjht1l"
+   }
+  },
+  {
+   "title": "Kimi K3.1 doma bez limitů: 51 tokenů za sekundu na vlastním železe",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yjs52t"
+   }
+  }
+ ]
+}

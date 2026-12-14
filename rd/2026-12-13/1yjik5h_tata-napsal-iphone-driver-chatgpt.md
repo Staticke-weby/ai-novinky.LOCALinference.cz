@@ -1,0 +1,14 @@
+# 1yjik5h
+**Táta nikdy neprogramoval. S ChatGPT napsal vlastní ovladač pro iPhone tethering**
+
+r/ChatGPT · u/S4lVin · 13. prosinec 2026, 02:01 · 1021 bodů / 172 komentářů · [diskuse](https://www.reddit.com/r/ChatGPT/comments/1yjik5h/)
+
+Otci uživatele u/S4lVin dlouho vadilo, že USB tethering iPhonu k Windows je mnohem pomalejší než rychlost v samotném telefonu. Ukázalo se, že ovladač Applu pro Windows je zhruba z roku 2013 a připojení dusí. Syn to večer okomentoval žertem „tak si nech od ChatGPT napsat nový" a odešel od stolu. Otec o programování neví vůbec nic, ani základy — a přesto ho o pár hodin později zavolal k sobě a ukázal hotový vlastní ovladač s malým oknem, které se samo reconnectuje a zobrazuje živé rychlosti. Speedtest po kabelu dal kolem 500 Mbit/s dolů a 72 Mbit/s nahoru, tedy prakticky stejně jako telefon, a syn prý nesáhl na myš ani klávesnici.
+
+Nejvíc hlasů v diskusi dostala prosba, aby to šlo veřejně. Uživatel u/PurpleCandle58 píše: „Řekni prosím tátovi, ať nechá ChatGPT dát to na GitHub a pošle odkaz 😭 potřebuju to a tenhle týden mám vyčerpaný limit." u/U_wind_sprint navrhuje ještě praktičtější variantu — přidat do widgetu odkaz na dobrovolný příspěvek 0,99 dolaru, dokud to otec zveřejní zdarma.
+
+Zároveň se ale zvedla vlna technické skepse. u/djdadi upozorňuje, že maximum toho fyzického konektoru je 480 Mbps, a to ještě s Windows pravděpodobně méně — „buď je to falešný post, nebo vám ChatGPT lhal". u/charbo187 je stručný: „drivers are really complicated", tohle mu nesedí. u/RevolutionaryLock535 se ptá, jak Windows vůbec načetl nepodepsaný kernel driver, který je obvykle blokovaný, dokud se nezapne test signing. u/XViciousCycle nabízí smířlivé vysvětlení: realističtější je, že ChatGPT postavil user-space WinUSB/usbmuxd bridge nebo upravil INF, ne skutečný podepsaný kernel driver — což je podle něj vlastně chytřejší. A dodává, že vibe-coding ovladače pro Windows bez jediné modré smrti znamená, že táta spotřeboval všechno štěstí na celý život.
+
+Část vlákna řeší, jestli to vůbec psal člověk. u/lonewolf9378 se ptá: „Nenechal si tenhle post napsat taky ChatGPT?" a detekční bot u/stylome-ai-detection text příspěvku označil za AI-generated. Proti tomu stojí zkušenost u/ideapit: nikdy nestudoval programování, ručně napsal méně než sto řádků kódu, a přesto dnes řídí flotilu čtyřiceti agentů s orchestrací o zhruba 300 tisících řádcích. „Nic z toho, co dělám, by pro mě nemělo být vůbec možné." u/PicturePsychological z toho má smíšené pocity — podle něj je to začátek konce lidské inteligence, protože patnáctiletý sice postaví raketu, ale otázka je, jestli ji opravdu postavil, nebo ji jen složil jako model autíčka.
+
+Nejlepší shrnutí nakonec patří uživateli u/cherrylioff: táta přeskočil všechny tutoriály a opravil jen tu jednu jedinou věc, která ho štvala. A ještě jeden komentující si celý příběh spletl — Adventure Time běželo na pozadí a on si přečetl „Můj pes neumí vůbec programovat".

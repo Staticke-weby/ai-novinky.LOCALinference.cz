@@ -1,0 +1,18 @@
+# 1ykvwyp
+**OpenAI představila Skydive. Počítač ovládaný myšlenkou**
+
+r/singularity · u/acoolrandomusername · 14. prosinec 2026, 20:34 · 1997 bodů / 850 komentářů · [diskuse](https://www.reddit.com/r/singularity/comments/1ykvwyp/)
+
+OpenAI ukázala Skydive, systém pro „superhuman computer use" — tedy ovládání počítače v reálném čase místo pouhého psaní a klikaní. Na r/singularity se k tomu sešel příspěvek s ukázkou, který nasbíral 1997 bodů a 850 komentářů. Mezi demy vystupuje hraní 2048, psaní e-mailů v Gmailu i dojemná ukázka s Dannym Kurtzmanem a Steven Wayem. Oficiální stránka nese motto „Use your computer at the speed of thought" a ukázka v aplikaci ChatGPT desktop předvádí ovládání počítače naživo.
+
+Nejvýš vyskočil komentář u/chaosfire235, který jen odcitoval otázku „Můžete jít ještě rychleji?" a přidal pointu, že i tohle je už OpenAI vlastní „whiplashposting". u/New_World_2050 s 380 body přiznává, že když zjistil, že jde o computer use, čekal zklamání — a místo toho viděl „nejšílenější věc od původního ChatGPT". To je sice jedna z nejvyšších poklon, jakou Reddit umí složit, ale u/Anonplox má z toho sevřený žaludek a prorokuje, že miliony pracovních míst „zmizí" a že bílé límečky jsou uvařené. Vzápětí se ptá, jakou budoucnost čeká jeho děti.
+
+u/troll_khan to považuje za největší vývoj od ChatGPT samotného, zatímco u/AvocadoAlternative se ptá, jestli tohle není jen „astroturfing“ na tomto subu, protože mu na tom nepřijde nic revolučního. u/lamBerticus se diví, proč vůbec, když většina věcí už má nějaké rozhraní, se kterým AI umí spolupracovat. A u/ExampLLC přidává úlevnou poznámku, že pro dvou faktorové ověření a captcha je lidstvo pořád ještě nepostradatelné.
+
+Uživatel u/meenie ovšem přidal snímek a k němu komentář: „Opravdu doufám, že ty limity budou lepší než tohle…" To je ostatně známý vzorec — u/kvothe5688 připomíná, jak se hlasové demo zdálo okamžité, a přesto v aplikaci tak rychlé dodnes není, takže pochybuje, že to u běžných spotřebitelů poběží tak svižně jako v ukázce. u/MysteriousPepper8908 čeká na verzi pro Windows a upozorňuje, že ukázky jsou vybrané programy a je otázka, jak se to chová ve zbytku softwaru. Podobně u/chronoit nechápe, kolik lidí mimo osoby s postižením by chtělo trávit den mluvením s notebookem, a považuje to za spíš otravné.
+
+Právě osoby s postižením ale hrály v diskusi velkou roli. Kdo byl u ukázky s Dannym Kurtzmanem a Steven Wayem, neodcházel suchý: u/MdeJgr napsal, že u dema s lidmi s handicapy plakal — „takoví milí lidé a tak krásné vidět, jak se jeho vášeň vrací". u/butwhataboutmen42 je přesvědčený, že hlasové ovládání počítače se stane výchozím nastavením, jakmile zlevní, a bude to jako počítače ve Star Treku.
+
+Nejzajímavější technologická linka patří u/IMovedYourCheese: pointa podle něj není v ovládání počítače samém, ale v tom, že OpenAI postavila model schopný reagovat v reálném čase — a když čas nebude problém, „tohle bude řídit auta za méně než rok". u/MourningMymn myslí ještě dál a vybaví si Halo knihy o Forerunnerech: žádné obrazovky, jen řeč a myšlenka, počítače tiše fungující na pozadí jako bojler. u/k0zakinio to ilustruje po svém: „skydive navštiv p\*rnhub, skydive vyber náhodnou kategorii…" u/Background-Wafer-548 pak pobavilo, že v demu OpenAI je vidět tlačítko „Ask Gemini" — byť jen chrome funkce prohlížeče.
+
+A pak je tu zkušenost z první ruky: u/bparrish napsal, že to hned zkusil a je to „úžasné" — jako správce systému už computer use zapojuje do spousty úkolů, ale tohle je mnohem rychlejší. Zatím to prej funguje jen s tím, co je na obrazovce, a když něco potřebuje dohledat, prostě to vygooglí. Připomnělo mu to film Her a přiznává, že by to možná koupil mamince k Vánocům.

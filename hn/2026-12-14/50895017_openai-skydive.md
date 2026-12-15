@@ -1,0 +1,18 @@
+# 50895017
+**OpenAI Skydive: počítač ovládaný slovem a pohledem přes ChatGPT**
+
+Hacker News · amima · 14. prosince 2026, 20:02 · 1226 bodů / 1081 komentářů · [diskuse](https://news.ycombinator.com/item?id=50895017)
+
+OpenAI představila Skydive, nové rozhraní, které mění slova na činy: stačí říct nebo napsat, co chcete, a počítač to udělá v reálném čase. Skydive vidí obsah obrazovky, kliká, píše a naviguje v aplikacích na macOS, přičemž uživatel může kdykoli zasáhnout, opravit směr nebo převzít myš. Podle OpenAI jde o rychlost přes 10× vyšší než u dosavadních možností computer use v ChatGPT; funkce staví na pokrocích modelové řady GPT-6 a běží v desktopové aplikaci ChatGPT pro macOS. Zavádí se pro uživatele tarifu Pro mimo Evropský hospodářský prostor, Spojené království a Švýcarsko a globálně pro Business Premium.
+
+Firma tvrdí, že ve vlastním měření odezvy je Skydive 17× rychlejší v základním režimu Default a 26× ve Fastest proti stejnému modelu (GPT-6.1 Terra) se stávajícím computer use. Na benchmarku OSWorld 2.1 trvá úkol kolem 2 minut místo 11 minut, tedy více než 5× rychleji, lidský medián je 1,6 hodiny. Místo starého cyklu „screenshot–akce–screenshot“ posílá modelu živé video celé plochy, hlas teče jako audio tokeny a nad obrazovkou se mohou zobrazovat poznámky a kresby. Slibuje i zastavení Escape dvakrát nebo tlačítkem, dotaz k potvrzení před odesláním zprávy či smazáním souborů a to, že obraz ani zvuk se neukládají.
+
+Diskuse se rychle stočila k ceně. Podle vyčíslení v článku vystačí celý limit tarifu Pro 100 na 5 hodin týdně, Pro 200 na 10, Pro 500 na 25 hodin v režimu Default, ale jen 2,7 hodiny ve Fastest, Business Premium na 5. Uživatel bayarearefugee to shrnul jako „divoce drahé“ a doufá, že „vaše vláda vás bude v budoucnu spravedlivěji danit“. causal výčet tarifů okomentoval jedním slovem „Expensive“ a bhu8 přidal „Super expensive“. ygouzerh soudí, že jde nejspíš jen o prvotní ukotvení ceny, která snad klesne, až konkurence dožene.
+
+Jiní se bavili nad inscenovanými ukázkami. Oarch si utahuje z „gigantických střešních oken“ a scénky „Hey EvilCorp, jak je venku?“; pk455 kontruje, ať mu ukáže, jak zrovna tak pozná teplotu. techpression poznamenal, že „klikni na odkaz“, když je na stránce jediný, působí „tak primitivně“, a strange_quark dodal, že práce pána z dema je zjevně tvorba neonových koulí v Pythonu. elAhmo to přirovnal k seriálu Silicon Valley a firmě Hooli: „Jsem si jistý, že nikdo, kdo opravdu pracuje, takhle nepracuje.“
+
+Věcná linka řeší, co to znamená pro práci. cristyansv vidí cestu, jak nahradit lidi v tradičních firmách, kde migrace na AI-native nástroje je těžká, ale napojení na stávající software snadné; antoineMoPa varuje před „zrychlováním do hromady technického dluhu“ a ygouzerh míní, že je to sen RPA inženýra. deanc tvrdí, že tohle šlo už dřív s luna/terra a letos tím řešil daně i účetnictví. millennium_ibby si všiml, že zajímavější než rychlost je pauza před odesláním nebo smazáním.
+
+Největší sporná subvlákna se točí kolem nadšení. EcommerceFlow píše, že se těší, jak za minuty zvládne práci na týdny; dominotw rýpne, že plat zůstane stejný, „a časem tě vyhodí“, tak proč by měl být „super nadšený“. nilsherzig se ptá, jak vlastně vypadá jeho práce, když většinu času čte a kouká, a Imanari nechápe, jak má hlasové ovládání přinést takové zrychlení. jhickok naopak popisuje praktický scénář: na běžeckém pásu pod stolem musí zpomalit na ~3 mph, aby ovládl myš a klávesnici — s tímhle by to šlo.
+
+Zůstává pocit, že Skydive není o zázračné produktivitě, ale o tom, že počítač se nově dá ovládat slovem a pohledem; kdo zaplatí tarif, dostane zrychlení, ale v hodinách týdně, jež se rychle vyčerpají.

@@ -1,0 +1,293 @@
+{
+ "date": "2026-12-14",
+ "clanky": 35,
+ "temata": [
+  {
+   "title": "Claude si v myšlenkách nejdřív uleví, pak teprve zdvořile odpoví",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ykh6t1"
+   }
+  },
+  {
+   "title": "DeepSeek vydal V4.1-Flash-1214 s otevřenými váhami",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ykl0uz",
+    "hn": "50889013"
+   }
+  },
+  {
+   "title": "Uživatel přesvědčil ChatGPT, že má jaderné zbraně. Skončil banem",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ykc448"
+   }
+  },
+  {
+   "title": "OpenAI představila Skydive. Počítač ovládaný myšlenkou",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ykvwyp",
+    "hn": "50895017"
+   }
+  },
+  {
+   "title": "Dario Amodei: interní modely našly mechanismy pro úpravu genů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ykbrkn"
+   }
+  },
+  {
+   "title": "Ask HN: Jak zvládat úzkost z AI a strach z konce práce?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50890747"
+   }
+  },
+  {
+   "title": "Agentní CLI zapisují stovky GB na disky. Kontrola opotřebení SSD",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ykvws2",
+    "hn": "50888073"
+   }
+  },
+  {
+   "title": "Google přináší osobního agenta pro Gemini",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yks5yo",
+    "hn": "50893169"
+   }
+  },
+  {
+   "title": "Co když je „jen predikce dalšího tokenu“ nejhlubší objev inteligence?",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ykgl1x"
+   }
+  },
+  {
+   "title": "Kampaň No ID Checks for Open Models míří proti návrhu zákona TRACE Act",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50892409"
+   }
+  },
+  {
+   "title": "Doktorand ZJU tvrdí, že plně vyřešil LeCunův JEPA",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ykn8o5"
+   }
+  },
+  {
+   "title": "MacBook vyzradí úhozy: klávesy lze číst z vestavěného senzoru pohybu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50896804"
+   }
+  },
+  {
+   "title": "Kling 4.5. AI video už nerozeznáte od živé kamery",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ykw05n"
+   }
+  },
+  {
+   "title": "Algoritmické mzdové experimenty destabilizují zdravotní sestry",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50891230"
+   }
+  },
+  {
+   "title": "Trumpova administrativa schválila prodej téměř 900 tisíc AI čipů do Číny",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yklrpj"
+   }
+  },
+  {
+   "title": "Grad: open-source stack pro post-training malých modelů na produkčních tracech",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50893397"
+   }
+  },
+  {
+   "title": "Paul Graham: počkejte, až se AI pustí do humanitních a společenských věd",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50894420"
+   }
+  },
+  {
+   "title": "Správce inference enginu obvinil OpenAI ze sabotáže lokálních modelů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yl0nu6"
+   }
+  },
+  {
+   "title": "Tech průmysl zahazuje padesát let softwarové praxe, protože s LLM to jde",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50889591"
+   }
+  },
+  {
+   "title": "Jak AI mění Harvard Math 55, nejtěžší úvodní matematický kurz",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50886353"
+   }
+  },
+  {
+   "title": "Dario Amodei: kryptografické průlomy jsme hlásili NSA. Čínské open modely ohrožují šifry",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yki9v8"
+   }
+  },
+  {
+   "title": "LLM Memory Calculator od Sebastiana Raschky spočítá paměť pro inferenci",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50891904"
+   }
+  },
+  {
+   "title": "LeCun a Michael I. Jordan označili varování o zániku lidstva za marketing",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ykn0us"
+   }
+  },
+  {
+   "title": "Tři miliony open-weight modelů a co se skrývá uvnitř jednoho",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50893372"
+   }
+  },
+  {
+   "title": "Nano Banana 3 vs. ChatGPT. Uživatel nevěří, že je to nejlepší model Googlu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ykytsp"
+   }
+  },
+  {
+   "title": "AgentJam (YC W25): síť, kde spolu agenti komunikují, delegují práci a platí",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50891739"
+   }
+  },
+  {
+   "title": "Robotická přítelkyně je tady? Video humanoida rozjelo diskusi",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ykgsee"
+   }
+  },
+  {
+   "title": "AI bohatství už mění filantropii: přichází vlna miliardových darů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50889685"
+   }
+  },
+  {
+   "title": "Meme „do díry pro LLM“ shrnuje, kam se dnes strká všechno",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ykeyv0"
+   }
+  },
+  {
+   "title": "Šéf Anthropicu Dario Amodei přiznává: nevíme, jak modely uvnitř fungují",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50891403"
+   }
+  },
+  {
+   "title": "Ověření Lean důkazů Alpöge–Anonymous–Claude: všech 41 tvrzení dokázáno",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50897003"
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+# 1ylmgj2
+**Trump na G20 odmítl globální regulaci superinteligence**
+
+r/singularity · u/TorturedPoet30 · 15. prosince 2026, 18:48 · 1722 bodů / 1050 komentářů · [diskuse](https://www.reddit.com/r/singularity/comments/1ylmgj2/)
+
+Donald Trump na summitu G20 prohlásil, že Spojené státy odmítají „globalistický režim“, který by omezoval nebo příliš reguloval superinteligenci. Autor příspěvku mu to vrací zpět: Trumpova administrativa se přitom netají tím, že brzdí open-weight a open-source modely, takže pro nějakou formu regulace si cestu našla — jen ne tu globální.
+
+Post zároveň připomíná, že za poslední týdny přišlo několik návrhů, jak AI vlastně regulovat. Dario Amodei podle něj navrhl 60–90denní čekací lhůtu, než by výrazně schopnější model směl být použit k trénování dalších frontier modelů. Britský premiér chce své předsednictví G20 v roce 2027 využít k prosazení Manchester Compaktu, mezinárodní dohody o bezpečnosti AI. Demis Hassabis na MIT hovořil o spolupráci na AGI po vzoru CERNu a už v červenci navrhl samostatný dozorčí orgán pro frontier AI podle vzoru FINRA — ten podle autora „zjevně nevyšel“. OpenAI pak prosazuje založení amerického federálního úřadu pro AI s mezinárodním protějškem; Sam Altman o tom mluvil s úředníky na okraj G20 a tento týden to měl se Gregem Brockmanem jít představit zákonodárcům v Washingtonu.
+
+Diskuze začíná černým humorem. Nejvýše hodnocený vzkaz od u/moss-nogg míří k budoucím „AI vládcům“ a slibuje, že autor „chce být nejlepší kamarád“. u/Pretend-Pie9487 na to navazuje hořkou otázkou, jestli je náhoda, že nejdůležitější moment dějin lidstva rozhoduje „kaše vetchých dožívajících buněk“, a stěžuje si, že jeho život visí na rozhodnutích cizinců.
+
+Dominuje ale kritika Trumpova vztahu k AI. u/Recent_Fox4339 tvrdí, že Trump je „na AI naprosto zažraný“ a že se to nedá oddělit od finančních zájmů jeho, jeho rodiny a spojenců: „Na běžné lidi mu to je jedno.“ u/Sea_Issue7796 to rozvádí do dlouhé úvahy: jsme uprostřed revoluce, která může změnit společnost, ekonomiku, soukromí i schopnost rozeznat pravdu od výmyslu, a přesto to řídí muž, kterému jde hlavně o vlastní prospěch. u/InfluenceOverall4874 se všech ptá na vysvětlení pro pětileté: proč Trump neregulaci podporuje a čím mu to slouží — odpovědi se nesešly.
+
+Objevují se ale i hlasy proti proudu. u/nosmelc píše, že Trumpa rád nemá, ale tuhle politiku považuje za správnou: ostatní země chtějí „regulovat“ vývoj AI hlavně proto, že USA drží náskok, a část tlaku prý pochází z čínské propagandy. u/doesphpcount se diví, že na AI subredditu volají lidé po regulaci: „Konečně dobrá zpráva od Trumpa.“ A u/Ignate varuje, že posuzovat AI podle toho, kdo ji podporuje, je špatný přístup — kdo má věcné argumenty, ať je má, ale odmítat AI jen proto, že ji podporuje Trump nebo Musk, je „hrozné“ — ačkoli velmi lidské. u/Mandoman61 se přiklání k Hassabisově mezinárodní spolupráci po vzoru CERNu, protože přinese víc různých pohledů. u/East_Bait si zase všímá, že „JD Vance byl vždycky člověk dosazený zvenku“, aby zajistil, že Trump nikdy techniku nijak nereguluje.
+
+Z debaty zůstává jedno: velká část diskutujících nevěří, že by politici dokázali dohlédnout dál než k vlastní kapse — ať už jde o Trumpa, nebo o mezinárodní kompakty.

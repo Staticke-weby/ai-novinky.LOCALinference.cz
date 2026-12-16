@@ -1,0 +1,16 @@
+# 50906026
+**AMDA: CUDA binárky na AMD GPU bez ROCm v 10MB Rust runtime**
+
+Hacker News · cleett · 15. prosince 2026, 16:21 · 132 bodů / 31 komentářů · [diskuse](https://news.ycombinator.com/item?id=50906026)
+
+Projekt AMDA tvrdí, že na AMD GPU spustí neupravené CUDA binárky zcela bez ROCm, nvcc a externích Rust crateů — je to 10,04 MiB runtime napsaný v čistém Rustu, který mluví přímo s linuxovým `/dev/kfd` a 64bajtovými HSA AQL frontami. Nahrazuje přitom 10 až 25 GB těžký stack HIP → CLR → ROCr a přináší drop-in shim vrstvy pro CUDA 12/13.5, cuBLAS, cuBLASLt, NCCL (`libnccl.so.2`) i NVML. Podporuje CDNA i RDNA2/3/3.5/4 (gfx908, gfx90a, gfx942, gfx950, gfx1030, gfx1100–1103, gfx1150/1151, gfx1200/1201) bez allowlistu konkrétních karet.
+
+Autor uvádí, že na stejném GPU poráží stock ROCm s llama.cpp: až 1 007,3 tokenu za sekundu (1,28×) u dekódování Qwen2.5-0.5B a 1,12 až 1,28násobné zrychlení u Qwen2.5-7B, se shodou greedy výstupu a nulou chyb v dmesg po pěti stress bězích. Matricové operace se drží na úrovni hipBLASLt — 834,1 TFLOP/s BF16 na MI325X (1,01× ROCm) a 1 488,5 TFLOP/s FP8, respektive 264,9 TFLOP/s u GQA FlashAttention-2. Kód je pod Apache 2.0 v open-core modelu, testy na 8× MI300X podpořily kredity od Hot Aisle.
+
+V komentářích autor `cleett` vysvětluje, jak se zrychlení dosahuje: předpřipravené CUDA Graphs se single-doorbell dispatchí běží kolem 2,69 µs na uzel místo průchodu čtyřmi userspace vrstvami a protože AMDA vlastní jak zavaděč PTX/IR, tak plánovač grafu, dokáže přes hranice cuBLAS a GGML spojit celé transformerové dekódovací vrstvy do jediného dispatch. "HIP → ROCr tohle na neprůhledných předkompilovaných HSACO binárkách nedokáže," dodává.
+
+Na dotaz `bigwheels`, jak se vypořádává s rozdílem mezi CUDA warpem a AMD wavefrontem, autor odpovídá, že kombinace sub-warp emulace a packování 2×32 na 64 přináší plnou korektnost PTX a eliminuje poloviční ztrátu linek, zatímco nativní Wave64 interceptace knihoven je to, co dovoluje vyrovnat hipBLASLt. Uživatel `ycui7` se diví, proč kompatibilní vrstva třetí strany jede rychleji než nativní nástroje AMD; `cleett` reaguje, že je k dispozici a že pracuje i na projektu amdriver.
+
+Část vlákna se ale točí kolem něčeho jiného než kódu: `15155` si stěžuje na "Claudeovskou prózu" a označí ji za mrtvý signál, `aappleby` přidá "Žádné přiznání AI". Následuje hádka — `nicce` mluví o farmení kreditu, `roarcher` se ptá, jestli se bude muset pět let dopředu psát do každého PR, že s AI pracujeme, `tombardier` chce vědět, z čeho autor cítí nárok na přiznání, a `anonreplier` radí podívat se na GitHub contributions graf. `cpburns2009` to uzavírá tím, že u všech těchto nových reverse-engineering projektů se to stejně předpokládá.
+
+Věcná část diskuse se ptá, proč něco takového neudělalo samo AMD — `flying-kestrel` píše, že dlouho přemýšlel, proč místo těžkého ROCm není tenká překladová vrstva, a slibuje dodat report ze svých karet. `pyreko` připomíná ZLUDA, `wmf` varuje, že NVIDIA by mohla žalovat (i když by to přilákalo antitrust), a dodává, že kernely optimalizované pro 32vláknovou architekturu NVIDIA neběží dobře na 64vláknové CDNA. `latchkey`, CEO Hot Aisle, pod vlákno poznamenává, že 8× MI300X je u nich k dispozici on-demand, a `jimbobbam` to shrnuje dvěma slovy: "To je velká věc."

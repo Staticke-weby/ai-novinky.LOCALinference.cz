@@ -1,0 +1,327 @@
+{
+ "date": "2026-12-15",
+ "clanky": 38,
+ "temata": [
+  {
+   "title": "GPT-6.3 Astra složila roztrhané dokumenty za 20 minut",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ylpzz6"
+   }
+  },
+  {
+   "title": "Google vydal Gemini Decision 2, frontier rozhodovací model",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yltip3",
+    "hn": "50911482"
+   }
+  },
+  {
+   "title": "ChatGPT po ukončení hovoru dál mluvil sám se sebou",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yl52ii"
+   }
+  },
+  {
+   "title": "SDK Anthropicu a OpenAI nafoukla Go binárku o 75 MB",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50906767"
+   }
+  },
+  {
+   "title": "Trump na G20 odmítl globální regulaci superinteligence",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ylmgj2",
+    "hn": "50909523"
+   }
+  },
+  {
+   "title": "ChatGPT sloučil limity Chat a Work, uživatelé ruší předplatné",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yley88",
+    "hn": "50906936"
+   }
+  },
+  {
+   "title": "Falešný internet roku 2027 probudil pět AI modelů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yl3q91"
+   }
+  },
+  {
+   "title": "Perplexity přidala prohlížeč do Agent API",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50905922"
+   }
+  },
+  {
+   "title": "Jack Clark: rok 2027 bude desetkrát rychlejší než 2026",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ylqmwi"
+   }
+  },
+  {
+   "title": "Google DeepMind uvádí Lyria 4 pro spolupráci při tvorbě hudby",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50908817"
+   }
+  },
+  {
+   "title": "AI animace a videa dobývají Reddit: Frieren, Pokémon i realisté",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ylpg23"
+   }
+  },
+  {
+   "title": "Meta fyzicky rozřezává knihy a skenuje je ve snaze dohnat AI konkurenci",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50908952"
+   }
+  },
+  {
+   "title": "ChatGPT vyřešil CAPTCHA a uživatel nestačil zírat",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yl1pzs"
+   }
+  },
+  {
+   "title": "OpenPilot 1.0: open-source asistent řízení se učí z deseti milionů minut jízdy",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50909348"
+   }
+  },
+  {
+   "title": "Go tým řeší lavinu LLM příspěvků: změn za tři měsíce dvojnásobek",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50905666"
+   }
+  },
+  {
+   "title": "OpenAI předložil důkaz Bealovy hypotézy i nový důkaz Fermatovy věty",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ylbckt"
+   }
+  },
+  {
+   "title": "AI bylo levné, dokud jsme bez něj nedokázali pracovat",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50911359"
+   }
+  },
+  {
+   "title": "AI agent s plným přístupem prohledal cizí složky a spustil soubor",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ylfm81"
+   }
+  },
+  {
+   "title": "AMDA: CUDA binárky na AMD GPU bez ROCm v 10MB Rust runtime",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50906026"
+   }
+  },
+  {
+   "title": "Ask HN: jak přijímat vývojáře v éře AI",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50903238"
+   }
+  },
+  {
+   "title": "Dario Amodei v 60 Minutes: obavy z „vlastizrady“ míří na ostatní",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yle4mm"
+   }
+  },
+  {
+   "title": "Ask HN: jak se s AI agenty nezhloupnout",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50906074"
+   }
+  },
+  {
+   "title": "Engram tabulky lze přenášet mezi modely, úspora až 15×",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ylj5qa"
+   }
+  },
+  {
+   "title": "Principy loop engineeringu: jak nechat AI pracovat v autonomních smyčkách",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50903585"
+   }
+  },
+  {
+   "title": "Dust: malé open-weight modely píší 3D objekty jako kód",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ylk7ou"
+   }
+  },
+  {
+   "title": "Ask HN: používáte vibecoded nástroje od kolegů?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50908326"
+   }
+  },
+  {
+   "title": "OpenAI: jak zachovat lidské porozumění v éře superinteligence",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yl12ja"
+   }
+  },
+  {
+   "title": "Fly.io uvádí Sprites 2: trvalé Linux sandboxy pro agenty",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50906969"
+   }
+  },
+  {
+   "title": "Strata čelí kritice: vynucené stahování modelů i neukliditelný temp",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yl4k5l"
+   }
+  },
+  {
+   "title": "Tato váha nepřináší radost: mazání vah jako levnější fine-tuning LLM",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50905672"
+   }
+  },
+  {
+   "title": "NVIDIA vydala NVFP4 kvantizaci Qwen4-35B s benchmarky nad BF16",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yljrqm"
+   }
+  },
+  {
+   "title": "Dedalus Machines: škálovatelné VM pro agenty, které spí a budí se v milisekundách",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50905886"
+   }
+  },
+  {
+   "title": "Je rozdíl mezi programátorem a vibecoderem, tvrdí autor blogu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50905789"
+   }
+  },
+  {
+   "title": "Blacklight odhalil datové anomálie v článku, ústav přiznal chyby",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50910904"
+   }
+  },
+  {
+   "title": "Technofeudalismus: geohot píše o singularitě a nových technologických impériích",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50906472"
+   }
+  }
+ ]
+}

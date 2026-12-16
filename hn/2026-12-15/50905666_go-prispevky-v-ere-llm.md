@@ -1,0 +1,18 @@
+# 50905666
+**Go tým řeší lavinu LLM příspěvků: změn za tři měsíce dvojnásobek**
+
+Hacker News · technics256 · 15. prosinec 2026, 15:53 · 371 bodů / 128 komentářů · [diskuse](https://news.ycombinator.com/item?id=50905666)
+
+Tým Go 14. prosince na blogu popsal, jak LLM mění příspěvky do projektu. Celkový počet change listů (CL) se za poslední tři měsíce více než zdvojnásobil oproti stejnému období loni a tempo dál roste. „Příležitostné“ příspěvky od nováčků se ztrojnásobily a jejich úspěšnost při sloučení klesla na polovinu, tedy na pouhých 30 %. Bariéra vstupu zmizela: příspěvek teď může poslat kdokoli, kdo má síť a nápad.
+
+Tvůrci proto trvají na lidském review, zvlášť u základního softwaru — operačních systémů, knihoven, kompilátorů a databází. Černé testování tam podle nich nestačí, protože chyby mohou být bezpečnostní a dlouhodobá udržovatelnost vyžaduje vědomá designová rozhodnutí. LLM chybí úsudek na to, udržet jednoduchost a čitelnost Go kódu; lidské a strojové slabiny se mají kombinovat, ne měnit jedna za druhou. Nové zvyklosti vycházejí z toho, že autor musí svůj příspěvek před odesláním sám zkontrolovat, rozumět každému řádku a umět ho vysvětlit, AI nesmí být uvedená jako spoluautorka a popis změny má mít krátké, ideálně ručně psané shrnutí. Kdo to opakuje, může být z review vyřazen nebo z přispívání zablokován.
+
+Diskuse se soustředila hlavně na to, jak pravidla vynutit. Uživatel flowerthoughts píše, že pravidla jsou „velmi benevolentní a rozumná“, ale těžko ověřitelná — s googlovským přístupem se předpokládá dobrá víra, takže reviewerův čas je utracený ještě dřív, než pozná, že jde o slop. Navrhuje posunout review „shora dolů“ a ptát se, jestli by s tím nepomohly LLM nebo přehled o PR minulosti projektu. lantry sdílí stejný problém z praxe: firma zavedla podobné požadavky, ale bez mechanismu vynucení „neexistuje způsob, jak zjistit, zda to člověk skutečně dodržuje“. Uvažuje o mechanicky vynutitelných pravidlech, například omezení počtu změněných řádků na PR, i ty se ale dají snadno obejít.
+
+Pár lidí se pochlubilo, že slop je ve skutečnosti poznat. cannonpalms tvrdí, že „je extrémně zjevné, co slop je a co ne“ a že 90 % se dá vyloučit za prvních 30 sekund. uluyol zase dělá víc prvních kol review, kdy se během pár minut podívá na strukturu a požádá o úpravy, než se k tomu vrátí; kvalitní změny projdou na jeden průchod. 6thbit nesouhlasí se zákazem uvádění AI jako spoluautora — chápe důvod zodpovědnosti, ale chtěl by vědět, s čím autor pracoval.
+
+Větší spor se vedl o samotném východisku článku. kolja005 žádá vysvětlení, proč černé testování nestačí, a dudeinhawaii je skeptický optimismus k nejlepším praktikám: lidsky psaný a lidsky revidovaný software „opakovaně přišel s vážnými chybami“ a jakmile se náklady na hledání zranitelností blíží nule, nelze rychlost odsouvat na druhou kolej. geraneum přirovnává věc k stavařině: kůlnu postavíš sám, pětipatrový dům nebo most bez znalosti ne — „nevíš, že je něco špatně, dokud se to nezřítí“. softwaredoug vidí rostoucí propast mezi fundamentálním open source, kde je review a skepticismu hodně, a uživatelskými aplikacemi, kde se na generovaný kód nikdo nedívá.
+
+Další vlákno je o alternativách. satvikpendem se ptá, proč by po přečtení článku měl používat Go a ne Rust s lepším typovým systémem a paměťovou bezpečností; odpovědi zmiňují kompilaci, jednoduchost a ekosystém. raincole s nadsázkou tvrdí, že programátoři nakonec budou potřebovat licenci jako lékaři: malá skupina licencovaných bude udržovat jádro a zbytek, tedy hlavně uživatelé Claude Code, na tom postaví aplikace.
+
+Z diskuse plyne, že Go nabízí jedno možné řešení: jasná očekávání, přiznaná odpovědnost lidského autora a odmítnutí být review bot.

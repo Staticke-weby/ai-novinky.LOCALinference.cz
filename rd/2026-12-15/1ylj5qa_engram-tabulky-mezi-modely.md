@@ -1,0 +1,18 @@
+# 1ylj5qa
+**Engram tabulky lze přenášet mezi modely, úspora až 15×**
+
+r/LocalLLaMA · u/rhino_ai_ · 15. prosinec 2026, 16:34 · 419 bodů / 49 komentářů · [diskuse](https://www.reddit.com/r/LocalLLaMA/comments/1ylj5qa/)
+
+Autor příspěvku představil techniku, která staví na práci XMemTransfer: Engram tabulku stačí natrénovat jednou a další modely se ji naučí používat přes sdílené adaptéry. Funguje to prý napříč rodinami modelů, tokenizéry i architekturami — co se naučí model A, automaticky převezme i model B. Praktický dopad je, že při výměně základního modelu nepřicházíte o odvedenou práci: parametry se dají „outsourcovat“ do Engram tabulky a pak je injektovat do nového modelu. Podle autora se tak dá ušetřit až 15× nákladů na trénink.
+
+Druhá zajímavost je průběžný zápis. Do Engram tabulky lze doplňovat nová data, jak přibývají, takže se nemusí trénovat od nuly. Tabulky jsou řídké, a proto autor pozoroval jen velmi malé katastrofické zapomínání základních schopností modelu — s výhradou, že starší fakta v Engramu mohou časem erodovat. Protože adaptéry stačí natrénovat jednou, veškeré další učení může běžet na malém modelu: když se učí ten malý, učí se i ty větší. Autor přiložil odkaz na projekt Universal Engram Memory a stejnojmenný GitHub repozitář.
+
+Diskusi nejvíc rozvířila otázka u/mr_Owner, jestli LLM můžou s ngramovými tabulkami místo fine-tuningu skutečně učit nové věci. u/Old-Juggernut-101 rovnou přemýšlí radikálněji: proč ne vzít Qwen4 35B a připojit k němu tabulky QFN, nebo dokonce obří 1,5T parametrový ngram čtený ze SSD a dát ho 35B modelu. Sám ale dodává, že tam musí být klesající výnosy, protože modely na obrázku jsou malé.
+
+u/Artistic_Okra7288 přišel s návrhem konkrétnějšího řešení: místo adaptéru pro každou kombinaci modelu a Engramu by stačil standardní rozhraní adaptér, kde se každá strana trénuje jen jednou a zapojení je plug and play. Vidí v tom cestu ke sdíleným Engramům a snazšímu mixování modelů na lokálním výpočtu, případně i k přepínání Engramů podle úlohy. Na to navazuje vtip u/la8pc: stáhnout si „dovednost“ jako ngram soubor — začít s programátorským, přidat kuchařský a bude spokojená i manželka.
+
+Několik lidí přiznává, že o Engramech slyší poprvé a ptají se, jestli jde o tabulky pro různé domény připojené k jednomu základnímu modelu — u/OpenEvidence9680 to formuluje jako svůj dlouholetý sen. u/Double_Cause4609 odhaduje, že by šlo použít klouzavé learning rate okno: průběžně přidávat záznamy, starším dát téměř nulovou rychlost a na konci je v jednom kroku obnovit, což přirovnává k model merging a k AdEMAMix optimalizátoru.
+
+Zazněly ale i výhrady. u/bokatip po nahlédnutí do repozitáře tvrdí, že „reverse recall je v podstatě 0 %“, takže to podle něj působí spíš jako vyhledávací cache než skutečné učení. u/Middle_Bullfrog_6173 hlásí, že při trénování ngramů ve spojení s modelem dochází k memorování a k přeučení už po jedné epoše. u/TheRealMasonMac dodává, že Engram zatím kóduje spíš povrchní fakta, a proto výrazně nezvedá výsledky na benchmarcích hlubokých znalostí. u/oxygen_addiction se ptá, jestli to funguje jen u Engramu trénovaného od nuly v kanonickém adresním prostoru, a nabízí experiment: přeindexovat tabulku DeepSeek-V4.1-Flash do podoby, kterou by použil Qwen4-35B-A3B.
+
+Jádrem optimismu zůstává myšlenka u/mr_andrey_isachenko: udržet doménový Engram napříč upgrady základního modelu bez přetrénování od nuly je podle něj skutečná výhra a i s malým adaptérem na každý model se to vyplatí víc než držet nasazené LoRy napořád. Ať to nakonec dopadne jakkoli, z diskuse je cítit, že sdílená a přenositelná paměť se stává tématem, které má komunita čím dál víc na radaru.

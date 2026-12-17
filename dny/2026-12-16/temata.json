@@ -1,0 +1,341 @@
+{
+ "date": "2026-12-16",
+ "clanky": 38,
+ "temata": [
+  {
+   "title": "Astra 6.3 strávila 72 hodin studií dynamiky tekutin. Výsledkem je open-source simulace vody v prohlížeči",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ylz3lg"
+   }
+  },
+  {
+   "title": "Google DeepMind uvádí Gemini Titanium, frontier model pro kyberobranu",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ymd6ez",
+    "hn": "50921547"
+   }
+  },
+  {
+   "title": "ChatGPT 6.3 Astra sleduje hod kostkou v neprůhledném kelímku",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ylu620"
+   }
+  },
+  {
+   "title": "AI deset let po výzvě „přestaňte trénovat radiology“ selhává u 81–93 % CT nálezů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50917761"
+   }
+  },
+  {
+   "title": "GPT-6.3 Astra uhodl PIN z videa telefonu. Ve 4 z 5 případů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ym2wrr"
+   }
+  },
+  {
+   "title": "Google uvádí Gemini Live 1 a Gemini Live Duplex 1",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50925298"
+   }
+  },
+  {
+   "title": "Astra 6.3 rozumí psaní bez klávesnice. Z pohybu ruky pozná, co píšete",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ymk9fl"
+   }
+  },
+  {
+   "title": "Kalifornská honička odhalila ukradené čipy Nvidia za více než 200 milionů dolarů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50927091"
+   }
+  },
+  {
+   "title": "Claude ze 33sekundového videa postavil pokoj v Blenderu v reálném měřítku",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ym9n2n"
+   }
+  },
+  {
+   "title": "Google zaplatí 1 miliardu dolarů a školám umožní vypnout AI režim, uzavřel FTC",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50921426"
+   }
+  },
+  {
+   "title": "Allstate čelí téměř nepřetržitým útokům AI nástrojů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50921788"
+   }
+  },
+  {
+   "title": "Ceny serverových DDR5 pamětí spadly o 40 % z maxima",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ylwoie"
+   }
+  },
+  {
+   "title": "AI podkopává desítky let výzkumu efektivního řešení problémů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50921804"
+   }
+  },
+  {
+   "title": "Anthropic má víc interních agentů než zaměstnanců. Claude dělá 26 % AI výzkumu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yluxig"
+   }
+  },
+  {
+   "title": "Bojler za 799 dolarů měsíčně používá dvě RTX 4090 na ohřev vody i AI",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50921838"
+   }
+  },
+  {
+   "title": "Hra za 21 tisíc dolarů tokenů. Astra a Claude postavily MMORPG za tři týdny",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ymdk70"
+   }
+  },
+  {
+   "title": "Meta vydává multimodalní model Muse Ember 1.1",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50925648"
+   }
+  },
+  {
+   "title": "Artificial Analysis čelí kritice: testovací harness bez auto-compaction zkresluje výsledky",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yluxs5"
+   }
+  },
+  {
+   "title": "Ask HN: Proč je kolem nahrazování lidstva AI tolik radosti?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50922488"
+   }
+  },
+  {
+   "title": "Bill Gates: vlády budou volit mezi univerzálním příjmem a ochranou pracovních míst před AI",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ylzg8d"
+   }
+  },
+  {
+   "title": "Proč si myslím, že Anthropicu nelze věřit",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50922761"
+   }
+  },
+  {
+   "title": "ESP32 odznak dá AI plnou kontrolu nad Windows PC za 10 sekund",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ymefss"
+   }
+  },
+  {
+   "title": "OpenAI představuje dynamické programování „weird machines“",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50919046"
+   }
+  },
+  {
+   "title": "Gemini Neon omylem vypsal vnitřní myšlenku a dostal panickou ataku",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ymmali"
+   }
+  },
+  {
+   "title": "Anthropic Economic Index: zpráva Undercurrents o dopadech AI na práci",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50923471"
+   }
+  },
+  {
+   "title": "Chat okno přímo ve hře: trik, jak Claudovi ukázat bug screenshotem",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ymkndh"
+   }
+  },
+  {
+   "title": "Micron a Apple rozšiřují partnerství na výrobu pamětí v USA",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50920167"
+   }
+  },
+  {
+   "title": "Geiru Audio Splitter: ComfyUI uzel pro dlouhá videa z MiniMax H3",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ym4tjk"
+   }
+  },
+  {
+   "title": "LoomNano: tři malé transformery, které lze trénovat od nuly",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50922922"
+   }
+  },
+  {
+   "title": "Claude zavolal do restaurace a objednal večeři. Hovor trval 89 sekund",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ymdudc"
+   }
+  },
+  {
+   "title": "Toronto schválilo roční moratorium na datacentra",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50923141"
+   }
+  },
+  {
+   "title": "Sam Altman: každý na Zemi dostane vlastní kvantový počítač místo welfare šeku",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ymddav"
+   }
+  },
+  {
+   "title": "Juggernaut Moss Turbo: nejjednodušší workflow pro Moss Image v ComfyUI",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yltyhf"
+   }
+  },
+  {
+   "title": "OpenAI přiznala možné utajené koluze AI monitorů proti lidskému dohledu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ym9n34"
+   }
+  },
+  {
+   "title": "Hack Hugging Face: uzavřený model nakazil repozitář open modelů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ym51i5"
+   }
+  },
+  {
+   "title": "QuasiRay: Astra a Gemini Neon zrychlily ray tracing pomocí Gaussovy aproximace",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ymgwos"
+   }
+  },
+  {
+   "title": "Astra hraje multiplayerové hry v reálném čase. Autor vidí začátek predikce lidského chování",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ylvz8b"
+   }
+  }
+ ]
+}

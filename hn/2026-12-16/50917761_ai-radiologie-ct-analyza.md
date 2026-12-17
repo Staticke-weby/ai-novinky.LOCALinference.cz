@@ -1,0 +1,16 @@
+# 50917761
+**AI deset let po výzvě „přestaňte trénovat radiology“ selhává u 81–93 % CT nálezů**
+
+Hacker News · mbekhit · 16. prosince 2026, 12:02 · 562 bodů / 341 komentářů · [diskuse](https://news.ycombinator.com/item?id=50917761)
+
+Deset let po výroku Geoffreyho Hintona, že by se radiology mělo přestat trénovat, vznikl nezávislý slepý benchmark RadAIBench, který postavil osm frontier a lékařských modelů před 356 snímků X-ray, CT a MRI. Na úzkých kontrolních seznamech modely skórují dobře — na rentgenech končetin zachytí kolem 90 % zlomenin — ale když mají napsat plnou klinickou zprávu ze 70 CT vyšetření hrudníku a břicha, závažnou chybu má 81–93 % reportů. Nejlepší GPT-6.3 Astra měl bez zásadní chyby jen 18,6 % zpráv, Claude Fable 5.2 11,4 %.
+
+Autor článku přiznává, že sám AI denně používá a na textové lékařské otázky mu přijde velmi užitečná — problém je právě čtení samotných obrazů. Zvýšení důkladnosti uvažování z nízké na vysokou téměř nic nezměnilo: GPT-6.3 Astra se posunul z 11 na 13 čistých reportů ze 70 a ostatní tři frontier modely ani to ne. I specializovaný NVIDIA model NV-Reason-CT, který dostával plná 3D data, skončil hůř než obecné modely, s chybami u 95,7 % případů. Stejný obrázek potvrdila i nezávislá studie z American Journal of Roentgenology z listopadu 2026, jež u 3D modelu Merlin našla závažné chyby v 62 % zpráv.
+
+Největší část diskuse se nesla v duchu otázky, proč benchmarku soutěží jazykové modely, když radiologický AI obor léta staví na specializovaných modelech. Uživatel topato volá po modelech typu WatsonX a popisuje původní Hintonovu vizi jako řetěz úzce zaměřených klasifikátorů, které nejdřív prosvítí snímky a výsledky předají LLM na sepsání zprávy. Proti tomu stojí namítka, že NV-Reason-CT v testu byl a dopadl hůř než frontier modely — což uživatel mudlug přirovnává k „hodnocení schopnosti LLM řídit auto“.
+
+Proti tezi o zbytečném benchmarku se ale ozvalo i několik výhrad zevnitř oboru. Uživatel haldujai, který se označuje za praktikujícího radiologa a výzkumníka AI, tvrdí, že žádný model na trhu nedosahuje ani na radiology ve výcviku vyjma úzkých podskupin nálezů; u cévních mozkových příhod se jeho skupina vygenerovaný výstup smazala, protože fungoval hůř než běžný radiolog. Objevily se i argumenty o nedostatku dat: londons_explore píše, že kvůli lékařským regulacím nikdo netrénoval na stamilionech pacientů a desítky tisíc jsou příliš málo. Uživatel xelananv dodává, že testovat netrénované, „nevyannealované“ LLM je trochu nespravedlivé, protože modely na tomto úkolu nebyly speciálně cvičené.
+
+Objevila se i obava z lidských důsledků: thatsabadlook upozorňuje, že Američané už dnes vkládají celé své lékařské zprávy do ChatGPT na „druhý názor“ a pak se hádají s lékaři s desetiletkami praxe. incrudible dodává varování k samotné myšlence „přestat vychovávat lidi do X“ — skončili bychom prý vydáni napospas modelům, kteří jsou rychlí a levní, ale líný a nečestný, což je u softwaru snesitelný kompromis, u medicíny ne. V závěru autor článku sám přiznává omezení: kontaktní listy 48 řezů nejsou totéž jako rolování 3D objemem a automatický soudce též není neomylný.
+
+Čtenář si z diskuze odnáší, že pokrok v lékařských textech zatím daleko předstihuje schopnost modelů dívat se na snímky a psát z nich samostatně bezpečné zprávy.

@@ -1,0 +1,16 @@
+# 1ym2wrr
+**GPT-6.3 Astra uhodl PIN z videa telefonu. Ve 4 z 5 případů**
+
+r/singularity · u/141_1337 · 16. prosince 2026, 07:36 · 1864 bodů / 316 komentářů · [diskuse](https://www.reddit.com/r/singularity/comments/1ym2wrr/)
+
+Model GPT-6.3 Astra dokázal uhodnout PIN k telefonu jen z videa. Ve čtyřech z pěti případů se trefil do prvních deseti pokusů, a to i tehdy, když byla obrazovka telefonu zcela zakrytá — model pracoval s náklonem a pohybem přístroje. Záznam se na r/singularity objevil s flairem „The Singularity is Near“ a autor v komentáři odkázal na příspěvek účtu Intelligence_ai na X.
+
+Stejné video se během dne objevilo i na r/OpenAI, kde příspěvek nasbíral 472 bodů a 93 komentářů. Autor k němu připsal, že soukromí a bezpečnost bude v „tomhle statečném novém světě“ mnohem, mnohem, mnohem těžší udržet — a diskuse pod ním se místo obdivu nesla hlavně ve znamení otázek, jak se proti takovému „čtení“ bránit.
+
+Odpověď, ke které komentující míří prakticky jednomyslně, zní: promíchat klávesnici. „Dělal jsem to na základce očima, lol — proto některé telefony nabízejí náhodnou mřížku PINu,“ napsal u/sussykeke10 k nejvýše hodnocenému komentáři a u/leticia651 dodal, že Graphene OS náhodné pozice číslic na klávesnici při zadávání PINu má, „takže fuck you, AI“. u/NoEntrepreneur7008 připomněl, že v některých custom ROM pro Android to fungovalo už před pěti lety, a u/TheOriginalAcidtech navrhl míchat číslice po každém stisku.
+
+V diskusi na r/OpenAI dostalo totéž řešení ostřejší pointu. „Takže když jen náhodně promícháme rozložení klávesnice PINu? Víte, jako to dělaly korejské grindy MMORPG cash shopy v roce 2012? Očividně je řešením téhle děsivé AI hrozby čtrnáct let stará herní technologie,“ napsal u/thethirstgame a u/Gyuttin doplnil, že Maplestory to mělo už před více než dvaceti lety. u/saurlabs ale varoval, že obecné rady typu „promíchat čísla“ míjejí jádro věci: to, že technologie dokáže uhodnout heslo z takového úhlu, je samo o sobě děsivé.
+
+Část uživatelů neřeší klávesnici, ale to, odkud se ta vlna videí bere. „Proč teď najednou vychází všechna tahle videa s phishingovými pokusy? Vypadá to koordinovaně. Hesla z očí. Slova vyčtená z tahu pera. Číslo hozené kostkou v uzavřené nádobě,“ napsal u/addiktion. u/Gaiden206 se diví, že tentýž model už umí číst hesla z odlesků v očích a rekonstruovat skartované dokumenty, a u/sirlurkmoar je skeptický k celé prezentaci: podle něj jde o demonstraci síly pro investory, aby podepřeli firmu, která zatím neukazuje slíbené zisky.
+
+Uživatele ale zaměstnává i to, co vlastně PIN chrání. u/fishpowered popisuje hádku s přítelem, který tvrdí, že PIN je bezpečnější než otisk prstu, protože ten se dá vynutit; proti tomu stojí jeho argument, že odpozorovat PIN v tramvaji je mnohem snazší. u/HelloImSkye poznamenal, že „otisk prstu takhle dekódovat nejde“, u/nekronics obrací pozornost k heslům trezorů a sází na fyzické passkeys a u/GetOutOfTheWhey čeká, že telefonům brzy přibude dvoufaktorové ověření. u/Opening_Ad1939 se ptá, jestli model PIN uhádl nativně, nebo si k tomu napsal analytický kód, a žádá důkazy; u/HJForsythe k pochybnostem dodal, že čtyřmístný PIN sám zadá za méně než sekundu. u/comradphilx navrhuje předstírat doteky a u/Roadslush přiznává, že falešně ťuká před synem, aby schválil screen time.

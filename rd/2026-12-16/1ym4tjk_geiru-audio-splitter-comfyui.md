@@ -1,0 +1,14 @@
+# 1ym4tjk
+**Geiru Audio Splitter: ComfyUI uzel pro dlouhá videa z MiniMax H3**
+
+r/StableDiffusion · u/roychodraws · 16. prosinec 2026, 09:38 · 697 bodů / 130 komentářů · [diskuse](https://www.reddit.com/r/StableDiffusion/comments/1ym4tjk/)
+
+Autor u/roychodraws vydal open-source ComfyUI uzel Geiru Audio Splitter, který celý jeho postup pro dlouhá videa s MiniMax H3 zabalí do jednoho panelu s tlačítky. Uzel načte nebo nahraje zvuk, nechá ho upravit a rozdělí dlouhou stopu na klipy přesně tak dlouhé, jaké H3 zvládne. Při každém průchodu vydá aktuální záběr jako prosté audio i jako maskovaný audio latent připravený pro sampler. Funguje s Motion Context a Geiru Context Suite a kód je v repozitáři roycho87/geiru_audio_splitter.
+
+Video v příspěvku je podle autora složené z 58 řetězených klipů vygenerovaných tímto uzlem. Dodal k němu titulky, generované obrázky pro mmh3, nahrávky obrazovky i starší rendery, aby to vypadalo věrohodně. „Tohle je celé vtip. Má to být zábava,“ píše autor a dodává, že smyslem je, aby ostatní mohli dělat totéž. Uzel vychází z jeho staršího workflow se stejnou matematikou střihu a je takovou „Clown Creator“ zvukovou částí jeho tvorby s postavou Geiru Toneido. V editu pak přiznává, že workflow je k dispozici už asi tři měsíce.
+
+Nejvíc hlasů v diskusi dostala u/2jul s pochybností nad dvanáctiminutovým videem: „12 minut, to je statečné, když průměrná délka pozornosti tady je 10 sekund :D.“ u/mr_randomspam ocenil výsledek: „Dal jsi do toho přiměřeně úsilí, protože z toho vzešlo něco cool a originálního“ — a přiznal, že autorovo „biker babe“ workflow zkoušel na Colabu s podobným nadšením. u/Enshitification rovnou vidí uplatnění: prý by rád vzal audio každé epizody rozhlasové série Stopařova průvodce po galaxii a nechal ho převyprávět scény tak, jak si je jako dítě představoval.
+
+Věcnou chválu přidává u/sword772, kterému se „klaunské workflow“ stalo výchozí volbou: s ním na 10GB 3080 udělal 78 sekund dlouhé, devítiklipové dílo v šesti jazycích. Za největší přínos označil právě funkci nového uzlu — pevnou hlasovou stopu nařezanou po klípech a poslanou do H3 jako maskovaný audio latent, takže model dělá jen lip-sync a přestává si vymýšlet slova a špatné důrazy v pauzách. u/obvpm děkuje, že se objevil ve videu, a chválí Keystone Attention jako „nejúčinnější opravu degradace, jakou našel“; chystá k tomu novou verzi svého node packu. u/Professional-Tax-934 podotkl, že ve srovnání s tímhle jeho „otřesně namluvené příběhy na YouTube“ působí líně.
+
+Vyřešené nebo zůstávající otázky jsou spíš technické: u/djdevilmonkey se ptá, jestli je potřeba nový prompt pro každý klip, nebo stačí jeden obecný, který sedne k audiu, a u/Aksxxx si všiml, že část postav ve videu zní „podvodním“ hlasem. Autor zároveň prosí o hlášení chyb na GitHubu — uzel má podle něj velmi základní možnosti úpravy zvuku, zhruba jako Premiere Pro, ale dalším nápadům na vylepšení se nebrání.

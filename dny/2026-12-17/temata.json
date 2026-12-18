@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-17",
+ "clanky": 36,
+ "temata": [
+  {
+   "title": "GPT-6.3 Astra složila 182 Epsteinových roztrhaných dokumentů, FBI jen část",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ymsaii",
+    "hn": "50939678"
+   }
+  },
+  {
+   "title": "Mistral představil NemoChonk 95B A6.7B a další otevřené modely",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yn7sde",
+    "hn": "50940325"
+   }
+  },
+  {
+   "title": "JD Vance: UBI je špatný nápad, nechceme společnost závislých",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ymqedw"
+   }
+  },
+  {
+   "title": "OpenCode 2.6: konec Electronu, desktop a web na Rune",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50936753"
+   }
+  },
+  {
+   "title": "GPT-6.3 Astra nadchl uživatele v Malování: z kreseb dělá olejomalby",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yn7188"
+   }
+  },
+  {
+   "title": "Opus 5.5 má blokovat čtení vlastních publikací Anthropicu",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ynagta",
+    "hn": "50933107"
+   }
+  },
+  {
+   "title": "Anthropic zveřejnil Claude Conjectures: tisíce kandidátních objevů v biologii",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yn845m",
+    "hn": "50938868"
+   }
+  },
+  {
+   "title": "Google suspendoval celý GCP projekt kvůli podezření na porušení podmínek Gemini",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50938539"
+   }
+  },
+  {
+   "title": "DeepSeek V4 Pro 1,6T běžel přes 11 GPU v 7 zemích po veřejném internetu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ymnxkb"
+   }
+  },
+  {
+   "title": "1Password autofill prozradil jména, e-maily a části karet",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50939439"
+   }
+  },
+  {
+   "title": "Na AI akci se divili, že někdo provozuje LLM lokálně doma",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ymw28x"
+   }
+  },
+  {
+   "title": "Keycloak: obcházení autentizace a převzetí účtu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50942394"
+   }
+  },
+  {
+   "title": "Magnolia: bezplatná post-kvantová certifikační autorita v Evropě",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50942178"
+   }
+  },
+  {
+   "title": "ChatGPT sám navrhl kontaktovat Claude a pak s ním řešil projekt",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ymy6kf"
+   }
+  },
+  {
+   "title": "USB LiDAR VL53L9: levný senzor pro robotiku a SLAM",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50937027"
+   }
+  },
+  {
+   "title": "V Gemini se objevily stopy po modelech Helium a režimu MAX",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yn0hus"
+   }
+  },
+  {
+   "title": "Ask HN: Obáváte se exploze kyberútoků přes Vánoce?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50933620"
+   }
+  },
+  {
+   "title": "AI agenti prý objevili 23. geneticky kódovanou aminokyselinu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ynbfzd"
+   }
+  },
+  {
+   "title": "Pangram vyplatil odměnu za falešný pozitivní záchyt AI",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50944080"
+   }
+  },
+  {
+   "title": "Kreativní ředitel vytvořil s Claude 3D pop-up knížku WonderFold",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yndccq"
+   }
+  },
+  {
+   "title": "1Password zveřejnil technickou analýzu listopadového incidentu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50939388"
+   }
+  },
+  {
+   "title": "GPT-6.3 Astra vytvořila za 8 hodin plně procedurální generátor planet",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ymvx43"
+   }
+  },
+  {
+   "title": "Sergey Brin a jeho proměna Googlu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50933214"
+   }
+  },
+  {
+   "title": "Kontroverze: dokáže GPT-6.3 Astra opravdu odezírat ze rtů?",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yn04zq"
+   }
+  },
+  {
+   "title": "AI firmy konečně řekly nahlas, co si myslí",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50943084"
+   }
+  },
+  {
+   "title": "300 matematiků chce bojkotovat Anthropic kvůli Leventu Alpögemu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yn43wh"
+   }
+  },
+  {
+   "title": "Mojo 1.3.0 přináší enumy, uniony a guard statements",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50940786"
+   }
+  },
+  {
+   "title": "Když AI přebere práci, co budou lidé dělat celý den?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50935626"
+   }
+  },
+  {
+   "title": "Křesťanství jako technologie alignmentu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50935726"
+   }
+  },
+  {
+   "title": "Chybí mi moji lidé: práce mezi AI agenty a vzdálenými kolegy",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50938432"
+   }
+  },
+  {
+   "title": "Ask HN: Změnil se s AI kvalita softwaru kolem vás?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50934336"
+   }
+  },
+  {
+   "title": "Whiteboard: code review pro AI generované pull requesty",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50941287"
+   }
+  }
+ ]
+}

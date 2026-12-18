@@ -1,0 +1,16 @@
+# 1yn845m
+**Anthropic zveřejnil Claude Conjectures: tisíce kandidátních objevů v biologii**
+
+r/singularity · u/ResultBackground2450 · 17. prosinec 2026, 18:20 · 1279 bodů / 332 komentářů · [diskuse](https://www.reddit.com/r/singularity/comments/1yn845m/)
+
+Týmy agentů postavených na Claude podle Anthropicu za dva měsíce prošly veřejně dostupná genomická data a vyprodukovaly desítky tisíc kandidátních biologických objevů. Firma teď stovky těch nejnadějnějších vydala jako takzvané „conjectures" – hypotézy sice podložené důkazy, ale dosud nepotvrzené v laboratoři – a nabízí až 100 milionů dolarů na jejich experimentální ověření. Katalog je otevřený na conjectures.claude.com.
+
+Anthropic podle Fortune upozorňuje, že konjektury zasahují od bakterií po zvířata a některé zpochybňují učebnicovou biologii: Claude našel signály, že některé organismy mohou číst DNA po pěti či osmi písmenech místo tří, nové sady genových editorů, novou rodinu čichových receptorů nebo proces v lidských buňkách po virové infekci, který by mohl vysvětlovat některé autoimunitní potíže. Vlastní laboratoř firmy už u čtyř konjektur hlásí předběžné důkazy, například novou rodinu programovatelných genových editorů nebo první „samosestřihové" proteiny popsané u živočichů. Schválený projekt dostane 120 000 dolarů a dalších 100 000 dolarů v kreditech na Claude; Anthropic tvrdí, že nad výsledky nebude uplatňovat žádná práva duševního vlastnictví.
+
+Podle šéfa biologického oddělení Erica Kauderera-Abramse jsou konjektury dobře podložené a „všechny by byly významné, kdyby se ukázaly jako pravdivé", jenže zásluhu prý má dostat ten, kdo je dotáhne do konce. Komunita na příspěvek reagovala nadšeně. Nejvýše hodnocený komentář autora příspěvku cituje Anthropicův web, podle něhož je experimentální testování „další důležitou fází". Uživatel u/Delumine to shrnul slovy, že tohle je pro něj „skutečná AGI – hackování vlastní biologie", a u/Arsene_Yuka_1980 dodal, že biologický pokrok financovaný částkou 100 milionů je nejlepší způsob, jak AI firma může veřejnosti ukázat, že technologie umí i dobro. Emotivnější tón přinesl u/oh_fuck_yes_please: „Prosím, už konečně vyléčte rakovinu, matka mi umírá."
+
+Zároveň se ozvala i skepse. Několik komentujících se chytilo slova „possible" v popisu objevů – u/vintergroena poznamenal, že tady nese dost velkou váhu, a u/Financial_Airport72 rovnou napsal, že „možná cítí BS". U/MeanderingSquid49 dal odpověď, která zní jako rozumný kompromis: i kdyby se ukázalo, že za něco stojí jen jedno procento z těch tisíců, pořád jde o čistý zisk, pokud ověřování poběží rychleji než staromódní výzkum. U/TronCat1277 je skeptický natolik, že chce nejdřív vidět „nějaký zásadní průlom AI, který pomáhá lidem".
+
+V části vlákna se z toho stala klasická redditovská legrace. U/Fit_Expression_7129 prohlásil plešatost za „poslední eval lidstva" a navrhl ji jako BaldBench, na což u/HourInvestigator5985 odvětil, že navzdory všemu pokroku pořád neexistuje lék na vypadávání vlasů. U/kimjongspoon100 napsal, že Claudovi bude muset vysvětlit, co to vlastně znamená, protože z toho nechápe ani slovo.
+
+Zpráva je tak zatím spíš příslib než hotový objev – ale posun od „zajímavých hypotéz" k financovanému laboratornímu testování dává téhle debatě o něco konkrétnější obsah než většina diskusí o AGI.

@@ -1,0 +1,16 @@
+# 1ynymw2
+**Erdősův problém 361 prý vyřešili AI agenti za desítky tisíc dolarů**
+
+r/singularity · u/Distinct-Question-16 · 18. prosince 2026, 16:46 · 571 bodů / 84 komentářů · [diskuse](https://www.reddit.com/r/singularity/comments/1ynymw2/)
+
+Řešení Erdősova problému 361 vzniklo s pomocí modelu Astra 6.3 a mnoha dalších AI agentů. Původní strojově vygenerovaný důkaz měl kolem 40 milionů řádků, po více než týdnu zjednodušování se ho ale podařilo stlačit na zhruba 100stránkový článek a 1 MB kódu v Lean, který se ověří během několika minut. Celá práce prý stála desítky tisíc dolarů v tokenech. Problém zadal Paul Erdős s Ronaldem Grahamem v roce 1980 a patří do aditivní kombinatoriky: hledá se největší množina čísel od 1 do ⌊cn⌋ taková, aby žádná její podmnožina nesčítala na zadané n.
+
+Vysvětlení problému dal v diskusi několikrát jako první: uživatel elehman839 odkázal na článek na arXivu (arxiv.org/pdf/2612.28414) a nabídl názorný speciální případ — jak největší množinu čísel z rozsahu 1 až 50 sestavit tak, aby žádná podmnožina nedala součet 100. Snadná strategie je vzít všechny násobky 3 (3, 6, 9, …, 48): každý jejich součet je dělitelný třemi, a tak 100 nikdy nedosáhne. ChiaraStellata přidala shrnutí od Neonu: formálně jde o otázku, zda se maximální velikost takové množiny chová nepravidelně, když se n mění.
+
+Nejvíc hlasů (163) dostal komentář u/Tasty-Ad-3753, který se ptá na povahu takových obřích leanovských důkazů: jestli jsou opravdu dveřmi do „mimozemské matematiky“, nebo jen dočasným vedlejším produktem modelů, které jsou dost chytré na to, aby problém zdolaly, ale ne dost na to, aby to udělaly elegantně. Trefně to shrnul u/Wairezu_Jyodan: „ztrátová komprese, ne elegance“. A u/ProfessionalMoose123 dodal, že tenhle důkaz rozhodně není v Knize — tedy v Erdősově sbírce nejeleganějších důkazů.
+
+Věcnou linku nabídl u/joeg26reddit: čistě číselně-teoretická odpověď na problém 361 prý přímé praktické uplatnění nemá, ale matematika a AI nástroje kolem ní ano. Výzkum subset-sumu se podle něj promítá do algoritmů v kryptografii, do optimalizace logistiky a alokace zdrojů i do návrhu samoopravných kódů pro přenos dat. Za důležitý výsledek považuje i to, že modely umí produkovat formálně ověřený Lean kód a nafouklé důkazy komprimovat — takový workflow by prý mohl pomoci při kontrole leteckého softwaru, čipů nebo smart kontraktů.
+
+Zbytek diskuse osciluje mezi údivem a pochybnostmi. u/just-do-it-bro se ptá, co to vůbec znamená, a lituje, že příspěvek nemá víc lajků, když málokdo tuší, o co jde. u/Sea-Star8225 komentoval cenu: „vypadá to levně, jen tisíc dolarů“. u/MrNebby22 si zase všiml zmínky o „3000 hodinách na ověření“ a převedl to na 125 dní. u/jazir55 žasne nad kompresí z 3 GB na 1 MB a soudí, že i slabší modely dokážou vyřešit velmi těžké matematické problémy, když je necháte dlouho „točit kola“. u/Feeling-Schedule5369 se ptá, jestli autoři důkaz sami kontrolovali, když může být chyba v Lean kódu nebo v jeho kompilátoru. A u/VitruvianVan napsal, že by si přál, aby to Erdős mohl vidět — byl by ohromený.
+
+Zůstává otevřená otázka, na kterou vlákno nedává jednoznačnou odpověď: jestli je tohle cesta k jiné, strojové matematice, nebo jen první hrubý výkop, který bude ještě dlouho čekat na lidsky krásné zjednodušení.

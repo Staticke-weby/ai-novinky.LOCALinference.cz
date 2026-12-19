@@ -1,0 +1,16 @@
+# 1ynkrj3
+**Decenzurování modelů za běhu místo trvalé abliterace**
+
+r/LocalLLaMA · u/Brief-Tap-6616 · 18. prosinec 2026, 03:48 · 342 bodů / 89 komentářů · [diskuse](https://www.reddit.com/r/LocalLLaMA/comments/1ynkrj3/)
+
+Běžná abliterace vezme model, najde v jeho vahách směr odmítnutí a váhy natrvalo přepíše. Autor příspěvku nabízí jiný postup: mapování stejných míst, ale při běhu se místo zásahu do vah spočítá, jak silně se signál odmítnutí objevuje na konkrétním místě a tokenu, a odečte se jen přesně tolik podél směru odmítnutí. Na běžných promptech je signál minimální, takže i úprava je minimální, a model může dál generovat tokeny podle sebe. Efekt na tón a slovník se prý liší podle modelu, ale měřená KLD je 0,007–0,037 oproti 0,1–0,25 u běžně abliterovaných modelů, a technika tak zachovává chování modelu na normálních úlohách.
+
+Rozdíl proti abliteraci má podle autora dva důvody. Trvalý zásah do vah poškodí i překrývající se schopnosti, často kódování, uvažování nebo běžnou prózu, a nejde snadno vrátit zpět ani ztlumit. Druhý je praktický: abliterovaný model je prostě další model, který musíte držet pro jednu část práce, místo jedné „lepší" verze, která občas odmítne. Technika je zapracovaná v projektu LlamAmpere (pro karty 30xx a novější) a vyčleněná i do samostatného projektu Freeweights. Přibalených je šest předpřipravených map a na testování prý v průměru odmítlo méně než 1 z 30 odložených promptů. Licence je modifikovaná Apache, volná pro kohokoli kromě „bilionových AI firem", které za poslední rok nevydaly open-source model — a autor to uzavírá tím, že modely mají pracovat pro vás, ne pro Daria.
+
+Nejvíc hlasů v diskusi má u/Oshden, podle kterého je tohle „ten správný přístup". u/causticboor mu přizvukuje, že každá ruka pomáhající s držením modelů bez cenzury je vítaná. u/karmaisnonsense techniku zařazuje: projekce cvec jsou „cesta správným směrem, přenositelnější, trvanlivé a úplně reverzibilní" a doufá, že někdo brzy udělá podobnou pro NanoChonk.
+
+Věcná část vlákna se točí kolem implementací. u/winky9827 hlásí, že to přenesl na basalt pomocí Gemini Neon a funguje to dobře včetně automatické extrakce pro nové modely — slibuje týden testovat. u/Goghor zjišťuje, jestli to vychází ze staršího papíru na arXiv, a vzpomíná vlastní patch pro vLLM, kde šla abliterace za běhu zapínat a vypínat parametrem v HTTP požadavku. u/Aggravating-Push-207 se ptá, jestli není aktualizace pouze vah matematicky totéž, nebo jde o aktivní řízení závislé na vstupu. u/Just-a-Vietnamese se diví, proč se tohle nešíří víc, a u/fauni-7 zajímalo, zda to funguje jen na odmítnutí, nebo i na jiné směrování chování.
+
+Trochu opačným tónem přichází u/synth_mania s dotazem, „co tam dělá ten prompt injection v README". Jindy vlákno sklouzne k vtipu: u/reincarnated_hate oznamuje autorovi, že celý zdrojový kód projektu vložil do Claude, a ptá se, co s tím teď udělá — odpověď u/Brief-Tap-6616 je strohá: ať Claude namiřuje na repo LlamAmpere, dostane stejný kód. Vedle toho se ozývají uživatelé s přáním podpory pro NemoChonk, DeepSeek nebo multigpu, u/mc_nu1ll se ptá, proč jsou v testech zrovna qwen2.5, a u/Lorian0x7 ocenil hlavně tu licenci.
+
+Vzato kolem a kolem: je to jeden z mála pokusů, jak odblokovat model na jednu úlohu bez toho, aby se musel koupit jako nový, pokažený kvant.

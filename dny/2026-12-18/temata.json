@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-18",
+ "clanky": 37,
+ "temata": [
+  {
+   "title": "GPT-6.3 Astra saturoval Vending Bench 2 absurdním skóre",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ynh7fd"
+   }
+  },
+  {
+   "title": "NoModem: LTE na pětidolarovém ESP32-S3 bez modemu a SIM",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50947421"
+   }
+  },
+  {
+   "title": "Astra 6.3 postavila San Francisco v GTA 6",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yng9lp"
+   }
+  },
+  {
+   "title": "Anthropic vyvíjí Rattle, jazyk pro LLM s formální verifikací",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ynz710",
+    "hn": "50953345"
+   }
+  },
+  {
+   "title": "Humanoid Engine.AI předvedl trojité salto v jednom skoku",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yo4jg4"
+   }
+  },
+  {
+   "title": "Lži, zatracené lži a AI benchmarky",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50948647"
+   }
+  },
+  {
+   "title": "Dodávky RTX 5090 v USA prý vzrostly desetkrát",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yo2viv"
+   }
+  },
+  {
+   "title": "OpenAI uvádí GPT-Live-1.2 s plně duplexním videem",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50953208"
+   }
+  },
+  {
+   "title": "Kelvin: open-source PCB editor s KiCad a živým Claude",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ynv0x1"
+   }
+  },
+  {
+   "title": "Meta vydala Muse Glimmer 1.5, hustý 30B multimodální model",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yo6cp1",
+    "hn": "50957517"
+   }
+  },
+  {
+   "title": "Britská daňová správa byla hacknuta, 8,5 milionu lidí to neví",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50955223"
+   }
+  },
+  {
+   "title": "Státy žalují OpenAI, Anthropic, SpaceX a Meta kvůli bezpečnosti AI",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ynob7y"
+   }
+  },
+  {
+   "title": "Contabo bylo kompromitováno. Jak vážné to je?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50951711"
+   }
+  },
+  {
+   "title": "Open-source alternativa k OpenAI Skydive v Go o velikosti 30 MB",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50947359"
+   }
+  },
+  {
+   "title": "Erdősův problém 361 prý vyřešili AI agenti za desítky tisíc dolarů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ynymw2"
+   }
+  },
+  {
+   "title": "Nové verze CockroachDB už nebudou open source",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50957123"
+   }
+  },
+  {
+   "title": "Neel Nanda odchází z Google DeepMind",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yo6np0",
+    "hn": "50956920"
+   }
+  },
+  {
+   "title": "Immich v4.0 přidává passkeys, HDR náhledy a FUTO Backups",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50957839"
+   }
+  },
+  {
+   "title": "Astra 6.3 z fotek vytvořila 3D tisknutelný klíč, který fungoval",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ynuc1l"
+   }
+  },
+  {
+   "title": "Redis potvrdil útok přes GitHub a únik podpisového klíče",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50957204"
+   }
+  },
+  {
+   "title": "Astra 6.3 přečetla zprávu z důlků v papíře",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ynwpdo"
+   }
+  },
+  {
+   "title": "Ask HN: Jaký smysl má licence v době AI?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50954030"
+   }
+  },
+  {
+   "title": "Decenzurování modelů za běhu místo trvalé abliterace",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ynkrj3"
+   }
+  },
+  {
+   "title": "Interní model Claude odhalil chybu v rakovinovém výzkumu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ynhezy"
+   }
+  },
+  {
+   "title": "Americké obchodní řetězce stahují AI chatbot hračky po znepokojivých testech",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50955160"
+   }
+  },
+  {
+   "title": "Soukromí v éře AI: tajemství zůstane jen myšlenka",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ynjbnx"
+   }
+  },
+  {
+   "title": "Použití Apple Foundation Models ve Wolfram Language",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50951473"
+   }
+  },
+  {
+   "title": "Claude prý odmítá stále více neškodných požadavků",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ynnxel"
+   }
+  },
+  {
+   "title": "Když armáda zavedla AI, rostly počty civilních obětí",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50949205"
+   }
+  },
+  {
+   "title": "Astra 6.3 pomohla vyřešit záhadu nahrávek Roberta Johnsona",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50952582"
+   }
+  },
+  {
+   "title": "Co by se studenti strojového učení ještě měli učit?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50948271"
+   }
+  },
+  {
+   "title": "Nvidii se zpochybňují hladké marže a účetní praktiky",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50952722"
+   }
+  },
+  {
+   "title": "Paradox prý nutí zaměstnance používat AI, odmítnutí má mít následky",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50949692"
+   }
+  },
+  {
+   "title": "Fredrin: multiplayerová továrna na software s AI agenty",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50948678"
+   }
+  }
+ ]
+}

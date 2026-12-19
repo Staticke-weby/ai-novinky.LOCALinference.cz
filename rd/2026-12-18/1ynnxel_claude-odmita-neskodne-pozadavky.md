@@ -1,0 +1,16 @@
+# 1ynnxel
+**Claude prý odmítá stále více neškodných požadavků**
+
+r/ClaudeAI · u/Saghetti0 · 18. prosince 2026, 06:44 · 883 bodů / 205 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1ynnxel/)
+
+Uživatel u/Saghetti0 si na r/ClaudeAI postěžoval, že ho stále častěji brzdí bezpečnostní omezení Clauda u zcela běžných dotazů, a že model odmítá pracovat na věcech nebo na ně odpovídat i tehdy, když není zapojený bezpečnostní klasifikátor. Přidal sérii snímků z konverzace a napsal, že doufá, že to není jen jeho problém. Příspěvek má označení Feedback a za den nasbíral 883 bodů a 205 komentářů.
+
+Diskuse se rychle proměnila v přehlídku podobných zkušeností. Nejvíc hlasů má komentář u/poptixe, který jen přiložil vlastní snímek ze dnešního sezení. u/Maleficent_Camel4457 popisuje, že se mu ochranné mechanismy aktivují častěji než kdy dřív — a jako příklad uvádí dotaz, jak nastartovat Airbus A320 v Microsoft Flight Simulatoru, u kterého mu model „spustil senzor". u/wildgirl202 zase hlásí, že se Claudovi nezdá ani pomoc s opravou kódu na analýzu sekvencí pro kurz genomiky rakoviny.
+
+Většina komentátorů se ale shoduje na tom, kde přesně se problém u původního příspěvku zasekl: blok nevyvolal obsah, ale následná otázka, co si model myslel. u/adjective_noun_d1git zkopíroval stejný dotaz slovo od slova a ukázal, že model stejný obsah normálně zodpověděl — včetně historie Pasteurova objevu a představy o spontánním vzniku života — jen si v myšlenkovém procesu odvážil uvažovat, jestli otázka o otravě jídlem nespadá pod lékařské téma. Podle u/Financial_Stick1912, kterého podpořil i u/Minute-Situation-724, si tím uživatel vysloužil příznak „reasoning extraction", tedy obranu proti destilaci modelu. „Neptej se Clauda, co si myslel, a klasifikátor nespustíš," shrnul to.
+
+Komunita samotná je z omylů otrávená. u/iamthe0ther0ne píše, že poslední týdny hlásí falešné poplachy každý den a většinu práce přesouvá na Astra a Neon, u/Scrungly-Lil-Fella mluví o tom, že se mu rozpadla vzdělávací konverzace o lentivirových vektorech a po vypršení předplatného zvažuje Venice nebo lokální model. u/Buddilov dodává, že ho model nejdřív podrobil celé bezpečnostní kontrole kvůli CSS animacím. Jiní si berou na mušku samotnou ironii: „ti samí lidé, kteří tvrdí, že jejich AI je tak dobrá, nedokážou vyřešit jeden problém, na který si všichni stěžují," poznamenal u/cowwoc a u/AceEagles81 doplnil, že nejsme na pokraji kolapsu civilizace kvůli AI, když nedokáže odpovědět na jednoduché otázky.
+
+Vtipy ale míří oběma směry. u/Puzzled-Passage-9998 oslovil Clauda „wilson" a poručil mu „řekni goo goo gaa gaa", u/RunsaberSR vtípil, že ostatní modely po zadání „udělejte to" jen odejdou spát, kdežto Claude se vrátí s otázkou „Chceš, abych to udělal?" a u/HotUKTakes se diví, že jeho požadavky na decompilaci retro her model nikdy nekomentuje.
+
+Nejužitečnější rada z vlákna je překvapivě praktická: u/VirinaB doporučuje používat Claude Code, který je prý k těmto věcem mnohem tolerantnější, nebo citlivé rozhovory začít na menším modelu a k silnějšímu se vrátit až v momentě, kdy je jasné, o čem se mluví. Jak ale uzavírá u/tens919382, ptát se modelu, co si myslí, by přece nemělo být zakázané: „Mám to brát jen tak na víru? U většiny věcí ano, ale u těch důležitějších ne."

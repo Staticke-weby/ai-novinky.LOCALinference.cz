@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-19",
+ "clanky": 32,
+ "temata": [
+  {
+   "title": "Anthropic od dalšího Opus modelu zablokuje výzkum pretrainingu LLM",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yoegr1",
+    "hn": "50960304"
+   }
+  },
+  {
+   "title": "MITNC: licence zdarma pro všechny, jen ne pro Anthropic",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yotka2",
+    "hn": "50966598"
+   }
+  },
+  {
+   "title": "OpenAI novými sdílenými limity ChatGPT rozzuřila platící uživatele",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yojv08"
+   }
+  },
+  {
+   "title": "OpenAI dal xQc neomezené tokeny. Uživatelé platí své limity",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yok2zj"
+   }
+  },
+  {
+   "title": "Neplaťte API sazby Claude: blog srovnává cenu a výkon modelů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50971112"
+   }
+  },
+  {
+   "title": "8× RTX Pro 6000: jak si postavit domácí AI pec a utopit úspory",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yob3ww"
+   }
+  },
+  {
+   "title": "Cyberpunk 2077 běží na M5 Max MacBooku okolo 70 fps",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50960211"
+   }
+  },
+  {
+   "title": "ChatGPT jako učitel malování: ukazuje začátečnické chyby vedle profíků",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yoam13"
+   }
+  },
+  {
+   "title": "Ask HN: Jak může jednotlivec pomoci otevřeným modelům?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50960937"
+   }
+  },
+  {
+   "title": "Studie: „Odmítnout vše“ na 42 % testovaných webů nechalo trackery běžet",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50961743"
+   }
+  },
+  {
+   "title": "Na letišti v Hongkongu visí reklama na čínské open modely",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yofhd5"
+   }
+  },
+  {
+   "title": "Bývalí zaměstnanci: OpenAI a Anthropic dali vítězství před bezpečnost",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50964854"
+   }
+  },
+  {
+   "title": "DeepSeek-chan a Gemma 4-chan se hádají v Discord voice chatu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yope0o"
+   }
+  },
+  {
+   "title": "GitLab.com podporuje post-kvantové SSH klíče",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50961089"
+   }
+  },
+  {
+   "title": "NVIDIA vydala Nemotron-Labs Cascade-3 30B-A3B pro agentní kódování",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yo94bb"
+   }
+  },
+  {
+   "title": "Tkaninové čipy Diné: portrét Marilou Schultzové",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50967977"
+   }
+  },
+  {
+   "title": "Claude sestavil 300strannou knihu o rodokmenu až do roku 1540",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yofnnl"
+   }
+  },
+  {
+   "title": "Are we over Electron yet? web mapuje ústup od Electronu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50967898"
+   }
+  },
+  {
+   "title": "Trik s Claude: datum a čas na začátku odpovědi pro zpětné dohledání",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yoi8cw"
+   }
+  },
+  {
+   "title": "Meta představila Muse Video 2: video se zvukem z textu i referencí",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50960160"
+   }
+  },
+  {
+   "title": "Claude navrhl 3D-tištěné krytky na kočárek. Otec mění názor na AI",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yoaycy"
+   }
+  },
+  {
+   "title": "Google vydal open-source nástroj na úsporu tokenů pro kódovací agenty",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50967147"
+   }
+  },
+  {
+   "title": "Gemini Neon proskenoval 1100 rakovinových prací a našel dvě pochybení",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yogfkc"
+   }
+  },
+  {
+   "title": "Signal Desktop po smazání chatu drží kontaktní údaje",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50969998"
+   }
+  },
+  {
+   "title": "Mona Lisa jako SVG: Astra 6.3 vs Opus 5.5, 23 versus 80 minut",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yocpx1"
+   }
+  },
+  {
+   "title": "Mladí lidé se bojí, že jim AI bere práci, ukazují data Reuters",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50969502"
+   }
+  },
+  {
+   "title": "Meme na r/ArtificialInteligence: budou za pět let ještě seniorní vývojáři?",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yopt8d"
+   }
+  },
+  {
+   "title": "SSHush: SSH agent, který hlídá akce kódovacích agentů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50970919"
+   }
+  },
+  {
+   "title": "K čemu jsou lokální LLM: diskuse o roleplay a erotickém RP",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yoxcdo"
+   }
+  },
+  {
+   "title": "Show HN: ML News je Hacker News pro strojové učení",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50962553"
+   }
+  }
+ ]
+}

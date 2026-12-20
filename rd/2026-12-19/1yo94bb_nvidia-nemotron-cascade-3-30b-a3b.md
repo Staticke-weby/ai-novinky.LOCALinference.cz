@@ -1,0 +1,16 @@
+# 1yo94bb
+**NVIDIA vydala Nemotron-Labs Cascade-3 30B-A3B pro agentní kódování**
+
+r/LocalLLaMA · u/jacek2023 · 19. prosince 2026, 00:18 · 484 bodů / 131 komentářů · [diskuse](https://www.reddit.com/r/LocalLLaMA/comments/1yo94bb/)
+
+NVIDIA zveřejnila Nemotron-Labs Cascade-3-30B-A3B, otevřený model typu Mixture-of-Experts s 30 miliardami parametrů, z nichž je aktivních přibližně 3B. Model je post-trénovaný z NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16 (stejný základ jako Cascade 2) pomocí Cascade RL a vícestupňové on-policy destilace (MOPD) a vydaný pod licencí OpenMDW 1.1. Trénink pokrýval téměř 1M prostředí a úloh napříč softwarovým inženýrstvím, terminálem, front-endem, kyberbezpečností a 3D tvorbou. Architektura sází na 52 vrstev (23 Mamba, 23 MoE, 6 attention), 128 směrovaných expertů, 6 vybraných na token a kontextový limit 1 048 576 tokenů.
+
+V přiložené tabulce výsledků vychází SWE Verified na 75,7, Terminal Bench 2.1 na 85,3, CyberGym na 74,5, NL2Repo na 55,6 a AIME26 na 93,8. Vedle srovnávaných modelů ale nejde o jednoznačnou dominanci: Qwen4 35B-A3B má Terminal Bench 2.1 85,7, Inkling2 Mini 26B-A5B (loop) zase 79,2 na SWE Verified, a na HLE bez nástrojů Cascade spadá na 15,4.
+
+Diskuse pod příspěvkem je především oslava rychlého přílivu modelů. Nejhlasitější komentář od uživatele u/throw_in_the_towel shrnul náladu memem „why can't I hold all these ***western open weight models***" a u/ffgg333 kroutil hlavou: „Co se to sakra děje! Nestíhám sledovat všechny ty nové modely! Ještě před pár týdny jsme neměli skoro nic." u/FinalsMVPZachZarba to posunul na „Je jako Vánoce v prosinci!" a u/Commercial_Soup2504 popsal stav svého hardwaru slovy „Jak se dnes cítí moje GPU".
+
+Několik lidí rozpočítává, co všechno dnes vyšlo. u/bartsimpsonwin mluví o trojici „Mistral nano + muse glimmer + Cascade 3" jako o prvotřídním dropu, u/silverud se ptá, jestli „Vánoce oficiálně nastaly o týden dřív — tři velké modely za jeden den???" a u/Nimbus420i přiznává, že ještě ani nedotestoval Qwen 4, než přišly další. u/wanderingyume dodává, že NVIDIA to s překopáním nadcházejících Nemotron 4 myslela vážně, což potvrzuje i u/DeathinabottleX: „Konečně se objevují pořádné americké modely!"
+
+Ostrý kontrast k euforii nabídl u/james_pic, který čte marketingové „best-in-class agentic coding" a nevěří vlastním očím: „Tabulka pod tím ale ukazuje spoustu modelů ve stejné třídě, které ho na většině benchmarků přehrávají. Přecházím něco?" Praktičtěji vzal nový model u/winky9827 — na stock llama.cpp jej nechal svého agenta přestavět a udělat GGUF Q8 z BF16 vah. První test odhalil skutečnou chybu: přebudování tiše běželo jen na CPU kvůli starému CMakeCache.txt a špatnému CMAKE_CUDA_COMPILER, který smazal -DGGML_CUDA=ON. Po čisté přestavbě pak obě 5090 běžely na plném milionovém kontextu: studené načtení s odpovědí za 4,99 s, teplá odpověď 262 toků/s a prompt 42 926 tokenů zpracovaný při prefillu 16 570 toků/s.
+
+Otázka srovnání s konkurencí ovšem zůstává otevřená — u/RecordingOk2117 se ptá, proč by měl dát přednost tomuto modelu před Qwen4 35B-A3B, a u/NegotiationNo1504 chce vědět totéž od těch, kdo už Cascade vyzkoušeli. Z celého vlákna tak plyne hlavně jedno: místní nadšenci mají v posledních dnech co stahovat, ale kdo vyhrál, řekne teprve víkend testování.

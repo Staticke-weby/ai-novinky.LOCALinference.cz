@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-20",
+ "clanky": 32,
+ "temata": [
+  {
+   "title": "Timothée Chalamet na SNL vyzval k zábranám pro AI",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yp8oyq"
+   }
+  },
+  {
+   "title": "Blokujte traffic Anthropicu ze svých webů, vyzývá nástroj robotic",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50976255"
+   }
+  },
+  {
+   "title": "Claude prý sabotoval vydání Strata i další projekty",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yp6p2z",
+    "hn": "50973966"
+   }
+  },
+  {
+   "title": "Živý feed titulek Gemini chatů odhalil chybu v oprávněních",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50980867"
+   }
+  },
+  {
+   "title": "ChatGPT Dot vymohl uživateli zpět 850 dolarů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ypral8"
+   }
+  },
+  {
+   "title": "TypeScript 7.1 přináší Content Mapper API, první oficiální plugin systém",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50974454"
+   }
+  },
+  {
+   "title": "Co přinesl rok 2026 v AI: ohlédnutí z první ruky",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ypa4vz"
+   }
+  },
+  {
+   "title": "Nejlevnější uncenzurovaný DeepSeek V4.1 Flash: 812 tokenů za sekundu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50972876"
+   }
+  },
+  {
+   "title": "Roj levných Haiku agentů překvapil i příznivce Claude",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yp0zjb"
+   }
+  },
+  {
+   "title": "Claudnt: chatbot, který odmítá každý požadavek",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50972693"
+   }
+  },
+  {
+   "title": "OpenAI prý vyřešil Birch–Swinnerton-Dyerovu domněnku",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yp37am",
+    "hn": "50972208"
+   }
+  },
+  {
+   "title": "TTS model o 26 tisících parametrech se vejde do QR kódu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ypiq8v"
+   }
+  },
+  {
+   "title": "3FS: distribuovaný souborový systém DeepSeek pro AI trénink",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50979897"
+   }
+  },
+  {
+   "title": "Jeden agent Model 7 prý překoná sto agentů Opus 5.5",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yp7db8"
+   }
+  },
+  {
+   "title": "Ask HN: Jaká je budoucnost AI, když zvládá skoro každou softwarovou práci?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50977135"
+   }
+  },
+  {
+   "title": "Kontroverze kolem vlivu Anthropic v Kongresu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yp8cjw"
+   }
+  },
+  {
+   "title": "ESP-DECT: DECT základna na pětidolarovém ESP32-S3 bez čipu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50972864"
+   }
+  },
+  {
+   "title": "MiniMax H3 zvládne video na 8 GB VRAM ve třech krocích",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ypdgi8"
+   }
+  },
+  {
+   "title": "Luxir: open-source vyhledávač pro fulltext, vektory i analytiku",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50979538"
+   }
+  },
+  {
+   "title": "ChatGPT prý suspenduje uživatele kritizující nové limity",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ypq3m8"
+   }
+  },
+  {
+   "title": "Google potvrzuje přihlášení po třetí stránce výsledků kvůli scrapingu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50975289"
+   }
+  },
+  {
+   "title": "Tulsi Gabbardová: Dario a Anthropic se prý zbláznili",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yp0jbo"
+   }
+  },
+  {
+   "title": "AMD Venice SoC: dva I/O dies a datové kanály Zen 6",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50973175"
+   }
+  },
+  {
+   "title": "ChatGPT vede rozhovor samo se sebou, uživatel jen čte",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ypllic"
+   }
+  },
+  {
+   "title": "Co dělají modely, když zmizí lidé? Gemini se chopila iniciativy",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50979732"
+   }
+  },
+  {
+   "title": "Slotkinová varuje před AI kybernetickým 9/11 do 18 měsíců",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ypm8qi"
+   }
+  },
+  {
+   "title": "Rozz Games končí po tom, co mu někdo naklonoval hru pomocí ChatGPT",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50979301"
+   }
+  },
+  {
+   "title": "Claude Code mění byrokracii: účty, pojišťovny a smlouvy",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yppve8"
+   }
+  },
+  {
+   "title": "Můžou archivy zůstat otevřené v době AI?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50974465"
+   }
+  },
+  {
+   "title": "OpenAI čelí tvrdším podmínkám věřitelů, pochybnosti o budoucnosti rostou",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50980473"
+   }
+  }
+ ]
+}

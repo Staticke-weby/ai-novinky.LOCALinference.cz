@@ -1,0 +1,16 @@
+# 1yp0zjb
+**Roj levných Haiku agentů překvapil i příznivce Claude**
+
+r/ClaudeAI · u/Beatsu · 20. prosince 2026, 00:44 · 2085 bodů / 169 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1yp0zjb/)
+
+Uživatel u/Beatsu chtěl ve svém městě najít místo s konkrétní atmosférou, a tak zkusil promptování ve stylu streamera xQc — tedy hromadné vypuštění roje agentů. Výsledek ho překvapil: „swarming haiku agents is NOT BAD!" Jeho logika je jednoduchá: Haiku 5.5 je přibližně 40× levnější než Opus 5.5, takže si můžete dovolit radu deseti builderů a k tomu radu pěti auditorů a pořád se cenově dostanete někam k úrovni Opus 5.5. Právě u nejasných zadání, která se dají vyřešit stovkami různých cest, mu to prý dalo výrazně lepší výsledky.
+
+Nejvýše hodnocený komentář přišel od u/nezvanovova, který tomu dal jméno „Mega-swarm Make-no-mistakes Workflow". Sám dosud Opus a Sonnet prosil, ať mu „ukážou 10 různých obrázků/verzí X", aby design vedl dřív, než model stihne vyrobit něco špatného — že by stejně mohla fungovat parta Haiku, ho prý vůbec nenapadlo. Další vtipně poznamenal u/Gigaslavx, že se zasmál u představy Haiku, jak jednorázově chrlí slop. A u/iPutMilkNbowlB4Creal dodal, že Haiku je prostě „rádo, že je konečně užitečné".
+
+Přesně tohle podrytí vlastního vtipu je ale to, co diskusi nejvíc baví. u/Active_Respond_8132 pod příspěvkem pouze napsal „Oh no… It was supposed to be satire." u/DMAE1133 to rozebral vážněji: „Satira se mění v reálný workflow, to je nejvtipnější část. Levný roj prozkoumává mlhavé možnosti, zatímco silnější modely jeho výsledky poctivě posuzují — zní jako rozumné rozdělení rolí."
+
+Odvážnější nápady na téma „a co kdyby" se nesly v duchu gradace. u/Link_Farore navrhl totéž udělat s Fable a Opus agenty, u/Due-Front-8215 navrhl udělat z každého subagenta roje Haiku 5.5 s tím, že je to „hrozné, ale pravděpodobně podivně efektivní a zároveň k popukání". Objevily se i vtipy na manažerská klišé: u/AidanAmerica shrnul přístup jako „Jack Welch jako prompt" a u/Agnostify prohlásil, že když do promptu dal hromadné propouštění, roj si začal psát navzájem hodnocení výkonu. u/swagfire0 si dokonce rýpnul, že promptování ve stylu xQc by mělo spadat pod smluvní podmínky jako „vytrvalé a zbytečně kruté chování" vůči Claude.
+
+Vážnější otázky odhalily, kde má koncept meze. u/MarekPazik to zkusil a narazil: „Verifikace mě stála víc než generování. Jak jste to udělali, že to funguje?" u/PrimaryAdorable1254 popsal, že mu multiagentní přístup secvakl ve chvíli, kdy agenty přestal brát jako paralelní zaměstnance a začal je brát jako paralelní návrhy — jeden zkoumá, druhý implementuje, třetí jen kontroluje a testuje; výhrou není rychlost, ale to, že revizor odhalí předpoklady, které si implementátor zapéká v hlavě. Jeho varování zní: pokud se úkol nedá čistě rozdělit, strávíte sléváním víc času, než jste ušetřili. u/Train4Endurance si zase všiml, že mu srovnávání rovnocenných rojů výsledky spíš ničí. Zazněly i praktické dotazy — u/Apprehensive-Elk7898 se ptal, jestli jde roj aktivovat jedním promptem bez dalšího softwaru, a u/Joozio popsal vlastní dělení práce: Haiku čte soubory, volá API a řeší seznamy úkolů, Opus zůstává na plánování a architekturu.
+
+Pointa, kterou si z vlákna odnesete: levní agenti jako odbytiště nápadů a drahý model jako soudce zní v roce 2026 podezřele rozumně.

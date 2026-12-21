@@ -1,0 +1,20 @@
+# 50973175
+**AMD Venice SoC: dva I/O dies a datové kanály Zen 6**
+
+Hacker News · zdw · 20. prosince 2026, 04:36 · 104 bodů / 34 komentářů · [diskuse](https://news.ycombinator.com/item?id=50973175)
+
+Chips and Cheese se podívali na SoC architekturu AMD Venice a našli dvě velké změny oproti Turinu. Venice má místo jednoho I/O die rovnou dva a k tomu výrazně vyšší počet spojů mezi CCD a I/O die. Testované systémy SP7 nesly 16 kanálů MRDIMM-12800 se 64 GB na modul, což dává teoretickou propustnost 1 638 GB/s na socket — zhruba 2,67násobek toho, co Turin vytěží z DDR5-6400.
+
+Rozdíl mezi dvěma variantami čipů je v propojení. Dvanáctijádrové CCD má k I/O die tři spoje, dvaatřicetijádrové čtyři, a každý spoj zvládne 32 bajtů čtení plus 16 bajtů zápisu za cyklus při FCLK 1800 MHz. Venice navíc přidala obousměrné dráty, takže zápis se dostal přes 25 bajtů za cyklus — naměřené je kolem 26 bajtů zápisu na cyklus a spoj. Praktický dopad: 9996 vytáhne přibližně 1,42 TB/s čtení (86 % teorie), kdežto 9686F se zasekne okolo 1,25 TB/s, protože mu dojdou spoje dřív než paměť. Zápis a add bandwidth jsou přitom u obou čipů v rozmezí zhruba 2 %.
+
+Dva I/O dies mají i svou daň. V režimu NPS1 se paměťové kanály obou polovin střepí dohromady, takže polovina propustnosti jednoho I/O die — asi 400 GB/s — musí přes meziprocesorový spoj na druhý die. Článek ukazuje, že spoj zvládá 400 GB/s každým směrem, což při 1800 MHz odpovídá 256 bajtům na směr. Za to se platí přibližně 17 až 18 nanosekund latence navíc oproti přístupu na vlastní I/O die. A to je i důvod, proč AMD udělalo z NPS2 výchozí nastavení: v SPEC 2026 přidává NPS2 na 9996 asi 7 % v integeru a 14 % v plovoucí řádové čárce, u 9686F pak 4,5 % a 7 %. Hlavní skok jde na vrub dvou subtestů, 722.palm a 736.ocio — u 722.palm se 9996 zvedne z 414 na 806.
+
+Komunita si toho všimla zejména jako stroje na propustnost. cmovq napsal, že „512 vláken a 1 600 GB/s paměťové propustnosti zní, jako by to mohlo být blízko GPU území pro inference?" — a dočkal se věcné korekce. eldenring oponuje, že nejvýkonnější Zen 5 (192 jader) na AI inference zaostává i za RTX Pro 6000 a že na B300 to není ani blízko; jedbrooke přidává srovnání s A100, které na papíře vypadá překvapivě těsně: u EPYC 9996 uvádí 41,8 TFLOPS FP32 a 1 638 GB/s proti 19,5 TFLOPS a 1 555 GB/s u A100, jenže to je bez tensor cores, se kterými má A100 kolem 150 TFLOPS a inference se v FP32 stejně nedělá.
+
+To shrnuje moffkalast jednou větou: „Všechna ta propustnost a žádný výkon na její využití." Ptá se, proč výrobci nepřidají tensor cores vedle AVX SIMD místo omezených NPU, které nikdy plnou propustnost nevyužijí. forrestthewoods se k tomu vyznává ze svého: „Pane, jak já toužím po 9996 a 256 vláknech." rbanffy to doplňuje vizí malé workstation z heat exchangia, ať mu sedí pod stolem, adrian_b ale brzdí — poměr výkonu k ceně u serverových CPU je dnes mnohem horší než u desktopů a levněji vyjde koupit několik stolních PC.
+
+Druhá linka diskuse je čistě technická. sinoevnet upozorňuje, že rozdíl NPS2 vs NPS1 je u Venice mnohem citelnější než u Turinu, protože přechod mezi I/O dies nese 17–18 ns latence. LoganDark si stěžuje na čipy s více CCD: „nenávidím skupiny jader s obrovskými komunikačními úzkými hrdly," na což rbanffy odpovídá, že monolitický čip by byl mnohem dražší, a AnotherGoodName dodává vlastní zkušenost, že vyplatí AI požádat o „rekompilaci pro můj CPU a vícvláknový běh s přiřazením jader" podle rozložení CCD.
+
+Nakonec pár drobností z terminologie a čísel: nbf_1995 upřesňuje, že 256 jsou jádra a 512 vláken, protože Zen 6c má hyperthreading. trebligdivad přiznává, že o MRDIMM slyšel poprvé a překvapilo ho, jak jsou velké, a formerly_proven přidává tip na ještě exotičtější CDIMM. znpy to rámuje v čase: „celý rack takových by byl to, co bývala celá datacentra před 25 lety — těším se, až si ty CPU koupím za padesát eur za deset let."
+
+Pro čtenáře z toho plyne, že Venice není jen pokračování v přidávání jader: přepnutí na dva I/O dies a vyšší počet CCD linek určuje, kde se propustnost skutečně projeví — a proto dává smysl sledovat NPS mód, ne jen počet kanálů.

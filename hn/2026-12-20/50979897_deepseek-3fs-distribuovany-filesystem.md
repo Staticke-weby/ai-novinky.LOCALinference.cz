@@ -1,0 +1,16 @@
+# 50979897
+**3FS: distribuovaný souborový systém DeepSeek pro AI trénink**
+
+Hacker News · anigbrowl · 20. prosince 2026, 19:22 · 275 bodů / 58 komentářů · [diskuse](https://news.ycombinator.com/item?id=50979897)
+
+DeepSeek zveřejnil aktualizovanou větev vnext svého open-source distribuovaného souborového systému Fire-Flyer File System (3FS) pro trénink a inferenci AI. Proti větvi main přidává erasure coding a vyhrazeného klienta KVCache, který místo běžných souborů přistupuje přímo ke storage službě přes její chunk API. Projekt pod licencí MIT uvádí, že na 240uzlovém produkčním clusteru s 20× 30,72TB SSD a dvěma 400Gbps RDMA kartami na uzel čtení v průměru dávalo 0,96 TiB/s a špičkově 4,67 TiB/s.
+
+Architektura je disaggregovaná a silnou konzistenci řeší CRAQ (Chain Replication with Apportioned Queries), metadata stojí na transakčním key-value storu, například FoundationDB. Klienti mají na výběr FUSE, user-space USRBIO nebo nativní filesystem a blob klienty bez mountu. Pro KVCache DeepSeek provozuje samostatnou 300uzlovou instanci s ~100 PiB kapacity: průměrné čtení 6,3 TiB/s (špička 10,8 TiB/s), zápis 530 GiB/s, medián latence 14,7 ms a hit rate kolem 95,0 % pro DeepSeek-V4-Flash a 97,6 % pro DeepSeek-V4-Pro.
+
+Diskusi odstartoval vtip o názvu — loloquwowndueo poznamenává, že „3FS" je nejspíš jen způsob, jak se vyhnout zkratce FFFS. Věcněji se neerajsi ptal, jak design řeší incast. jeffbee odpověděl, že přijímač musí nejdřív uvolnit chunk server, podobně jako v paperu Microsoft FDS z roku 2012, počet rozpracovaných operací je omezený na 32 a požadavky jsou pacingované. Totéž podle něj nelze dělat nad objektovými stóry typu S3, které nabízejí jen HTTP/1.1 přes TLS a maximálně primitivní open-loop řízení. V přirovnání ke GFS dodal, že GFS nemělo POSIX API, replikaci si řešili klienti sami a běželo v podstatě přes websockety.
+
+Nejostřejší spor se vedl o původ kódu. titzer napsal, že vidí tři commity a whitepaper bez autorů, takže to „páchne slopem" a nedá se rozlišit skutečná inženýrská práce od vygenerovaného kódu. Ostatní ho mírnili: tancop tvrdí, že jde o produkční systém, protože inference DeepSeek je spolehlivá a levná, IanCal připomíná, že squashování historie při zveřejnění je běžné, a gr_norm s QuantumNomad_ upřesnili, že výchozí je teď větev vnext a původní main má 123 commitů téměř dva roky zpátky. qianli_cs odkázal na diskusi z roku 2025 a Ryan5453 doplnil, že se nic nemazalo, jen se změnila výchozí větev.
+
+Zbytek vlákna se točí kolem peněz a železa. sneak přepočítal storage uzly na „240× $300k" a orthoxerox přisvědčil, že za trénink frontier modelů se platí právě takhle; vatsachak se ptá na opotřebení SSD a fc417fc802 odkazuje na enterprise disky pro caching. LoganDark byl z ~100 PiB KVCache šokovaný a buckle8017 vysvětluje, že každý token přečtený z cache je token, který se nemusí počítat. rbehrends dodává, že k vysokému hit rate přispívá i zhruba třídenní TTL a že i po optimalizacích je KV cache pořád skoro 1 kB na token. londons_explore nakonec nadhodil otázku, jak jsou naměřené hodnoty rychlé proti teoretickému limitu úložiště.
+
+3FS není novinka pro efekt, ale pro rozsah: ukazuje, kolik infrastruktury si dnes žádá levná a rychlá AI inference.

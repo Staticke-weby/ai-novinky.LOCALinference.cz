@@ -1,0 +1,14 @@
+# 50976255
+**Blokujte traffic Anthropicu ze svých webů, vyzývá nástroj robotic**
+
+Hacker News · ashbreaker · 20. prosince 2026, 13:37 · 1479 bodů / 613 komentářů · [diskuse](https://news.ycombinator.com/item?id=50976255)
+
+Na GitHubu se objevil repozitář LEXUGE/robotic s popisem „Block known Anthropic source networks" — tedy seznam známých sítí, ze kterých Anthropic odesílá svůj crawling traffic, který si správci webů mohou nasadit jako blokovací pravidla. Projekt měl v době náhledu 681 hvězd a 87 forků, přičemž historie ukazuje jediný commit. Samotný text README je na stránce už jen jako „Removed", což v diskusi hned vyvolalo otázky „proč to bylo odstraněno".
+
+Komunita se rozdělila na dva tábory. Uživatel Yajirobe se ptá, proč blokovat Anthropic a ne OpenAI, willmadden by klidně blokoval všechny uzavřené poskytovatele LLM a místo toho volá po antitrustové legislativě, která by jim dovolila jen prodávat tokeny. Praktické nápady přišly také: binaryturtle chce možnost vyexportovat pravidla přímo do `.htaccess` pro Apache nebo nginx, microtonal varuje, že bez blokování archive.org si Anthropic obsah stejně stáhne odtud, a waffle_0 upozorňuje, že blokování na úrovni ASN trefí i běžné uživatele, kteří si web vyžádají sami.
+
+Odpůrci se ptají, co vlastně blokováním získáte. holyknight píše, že chce, aby AI jeho obsah našla a doporučila lidem, načež cyanydeez opáčí, že to AI stejně „neporučí, ale vydá obsah za svůj". midas0m připomíná, že návštěvnost webů po nástupu LLM klesla, takže o nic nejde, a trungto dodává, že mu vadí, když model obsah přeposílá koncovým uživatelům jako vlastní a většina lidí si zdroj vůbec nezkontroluje. qurren vidí riziko pro podniky, protože stále víc lidí hledá informace o místních firmách právě přes Anthropic nebo OpenAI.
+
+Další vlákno řeší licencování. random-sampling navrhuje změnit licence open source repozitářů tak, aby je Anthropic nemohl legálně použít, throwaway7356 ale namítá, že přelicencovat projekt nejde bez souhlasu všech držitelů práv a že navrhované licence už nejsou open source. FabCH přidává fígl: ověřit, zda se resolvuje `kcprr.ant.dev`, a pokud ano, odmítnout nástroj spustit s hláškou o porušení licence. nubinetwork tvrdí, že Claude svůj agent string používá a robots.txt respektuje, a více by mu vadilo blokovat boty ze Singapuru a Číny; ur-whale o tom ale pochybuje a myslí si, že obsah za robots.txt scrapují „jemněji".
+
+Několik komentátorů navrhuje místo blokování jedovat data či posílat agentům falešné informace — pheggs to považuje za efektivnější než cokoli blokovat a toomuchtodo přidává odkazy na výzkum poisoningu. throwaway132448 míní, že Anthropic je teď neoblíbený, protože se stavěl do role morální autority, a lidé ho chtějí za to potrestat; watty k tomu poznamenává, že přiznávat použití AI při psaní netřeba víc než to, že jste psali na bezdrátové klávesnici. Pro čtenáře je to jasný signál: spor není jen o crawler, ale o to, komu má web patřit.

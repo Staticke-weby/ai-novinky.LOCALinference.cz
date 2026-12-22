@@ -1,0 +1,19 @@
+# 50994007
+**Google Antigravity míří na Android a iOS**
+
+Hacker News · xnx · 21. prosinec 2026, 18:48 · 421 bodů / 146 komentářů · [diskuse](https://news.ycombinator.com/item?id=50994007)
+
+Google Antigravity vyšel jako nativní mobilní aplikace pro Android i iOS. Je to „mission control“ pro správu AI agentů: na telefonu lze spustit build lokálně i vzdáleně, sledovat živý průběh a do běhu agenta zasahovat. Remote agents nepotřebují laptop — úlohy běží v izolovaných prostředích spravovaných Googlem, včetně živých náhledů aplikací a prohlížeče. Remote control naopak nechá těžké buildy na domácí workstation a telefon je jen dálkově řídí přes šifrované spojení s desktop aplikací nebo Antigravity CLI.
+
+Blog doplňuje detaily: dashboard s připnutými vlákny a přehledem, co čeká na zásah, co běží a co skončilo na pozadí; push notifikace přijdou jen tehdy, když je agent zablokovaný nebo hotový. Na tabletech, iPadu a skládacích telefonech se layout rozšíří do side-by-side pracovního prostoru s diffy a plány vedle chatu. Přihlásit se dá osobním Google účtem nebo vybranými Workspace tarify, Gemini Enterprise účty eligible nejsou. Dostupnost je omezená na země, kde Google Antigravity podporuje, tedy mimo EEA, Velkou Británii a Švýcarsko.
+
+Diskuse začíná pochvalou, že tahle funkce dlouho chyběla, ale hned ji koriguje zkušenost s webem: uživatel jeffbee píše, že si stěžoval na absenci appky, ale „mobilní webová verze je zatraceně dobrá“ a po instalaci appky že „vypadá a chová se stejně jako ta webová“. mdaniel připomíná, že starý web používal WebAPK protokol, takže se choval jako normální aplikace. Neuronexmachina dřív musel pouštět cloudové sezení přes webové UI na telefonu a novou appku vítá. Někdejší kolega z Googlu podle thehappypm tvrdí, že Antigravity se interně používá pod jiným jménem nonstop, takže firma má „třeba 100 000 beta testerů“. aizk situaci komentuje slovy, že Google produkt tlačí tak agresivně jako nikdy, na což malfist odpovídá jedinou otázkou: „Byl jsi u Google+?“
+
+Nejostřejší spor se vede o regionální dostupnost. argsnd píše, že nechápe, proč je Google v tomhle tak špatný, když Ant a OAI většinou nejsou, a arthur-st odpovídá, že nejsou špatní, ale „hrají politiku s Evropskou komisí“. eloisant to komentuje krátce: „Jo, naser si taky.“ user_7832 se ptá, jaká ochrana soukromí brání dostupnosti v EU, nebo jestli jde jen o výbuch vzteku Googlu. K tomu se přidávají čistě praktické stesky: rmetzler hlásí, že v německém App Store appka ještě není, villosil dostává na Samsungu S25 chybu „vaše zařízení není s touto verzí kompatibilní“ a rustyhancock to samé na telefonu s Androidem 17.
+
+Do diskuse se přimotalo i odbočné, ale živé vlákno o banech účtů. paoliniluis tvrdí, že mu Google zabanoval účet a víc než dva týdny se nikdo neozval, benley odpovídá, že jemu obnova zabrala přes měsíc a bez protekce uvnitř firmy by to prý nešlo. load-bearing si všímá hořké ironie: „Líbí se mi, jak je tohle hned vedle několika lidí, kteří si stěžují, že je Google zabanoval a nikdo jim nepomohl.“ Surdaf-nuvdo7-w dodává, že on sám šest měsíců agy proxoval bez problému, zatímco jediný známý případ banu prý vznikl kvůli OAuth obchůzce.
+
+Mezi drobné zkušenosti se vmísí i poměrně konkrétní kritika kvality. rushi_agrawal z Indie píše, že appku používá pár týdnů a že nejhorší částí je voice-to-text — na špatném spojení vypadává, nepřesný je i jinak, a od dneška se navíc objevuje permission prompt, který otevře klávesnici a znečitelní text. Jeho verdikt zní: „Skvělé modely, ale ten harness chce ještě hodně vyleštit.“ mkuhn přiznává, že si dřív sám vibecoded vlastní Remote Control App jako obal kolem webového rozhraní s lepším inboxem a notifikacemi, a těší se, co přinese oficiální verze.
+
+Z diskuse tak zůstává dvousečný dojem: mobilní Antigravity je logický krok, který vývojáři chtěli, ale evropská výluka, nedostupnost na části zařízení a nedotažené detaily kolem hlasu a oprávnění kazí jinak silný první dojem.
+

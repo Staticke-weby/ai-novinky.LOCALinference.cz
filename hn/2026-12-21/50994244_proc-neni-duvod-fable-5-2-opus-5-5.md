@@ -1,0 +1,18 @@
+# 50994244
+**Proč teď není důvod používat Fable 5.2 nebo Opus 5.5**
+
+Hacker News · seizethecheese · 21. prosinec 2026, 19:04 · 621 bodů / 331 komentářů · [diskuse](https://news.ycombinator.com/item?id=50994244)
+
+Blog tvrdí, že model může být lepší než ostatní jen ve třech věcech: kvalitě, ceně za úkol a čase za úkol. Kdo prohrává ve všech třech, nemá podle autora důvod k nasazení. Na žebříčku Agent Duel proto Opus 5.5 nestačí na Gemini 4 Neon — ten má o 11 Elo bodů víc (1 062 proti 1 051), je o 46 % levnější ($1,15 proti $2,14) a typický úkol zvládne o šest sekund dřív. Fable 5.2 zase zaostává za GPT-6.3 Astra: o 32 Elo bodů (1 105 proti 1 073), o 47 % nižší cenu ($2,15 proti $4,03) a o 2,2 minuty kratší čas (3,6 proti 5,8 minuty). Autor vyzvedává OpenAI a Google a všímá si i Qwen 4 Max s Elo nad 1000 za nízkou cenu.
+
+První námitka přišla hned: minimaxir upozornil, že rozdíly v Elo jsou v pásmu chyby a „o dominanci ani statisticky významné zlepšení nejde — pořád rozhodují dojmy“. Autor přiznal, že u Fable 5.2 vychází p-hodnota 0,23, takže tam text přestřelil, ale model je prý každopádně extrémně drahý a pomalý; u Opus 5.5 je dominance přesvědčivá (p=0,02 u Elo, p<0,001 u ceny a času). z3z1ma varoval před přílišnou důvěrou ve skórování, autor odpověděl, že jde o data z reálných soubojů na strojích uživatelů, která považuje za zlatý standard vedle benchmarků a arén.
+
+Většina diskuse se točila kolem věcí, které žebříček neměří. 0x4e tvrdí, že Opus a Fable mají nejlepší „vkus“ a nejlépe od uživatele přejímají styl, internet2000 si je jistý, že od Opus 5.5 neodejde, a gvd naopak píše, že přešel na Gemini Neon, protože funguje „na první pokus“ a je mnohem levnější. Pipsterwo říká, že na Spark joby zůstávají Opus a Fable dominantní, i když ho Astra 6.3 u vizualizace acyklických grafů nadchla — a ani ne o hodinu později hlásil, že Anthropic vytáhlo s Opusem 5.6.
+
+AspireOne přidal vlastní test: naklonoval firemní projekt s vědomými chybami a pustil do sandboxu několik modelů. deepseek-flash v nízkém nastavení byl soustavně lepší než Opus 5.5 v nejvyšším a nejlépe dopadl Astra 6.3 (zhruba 1,5 minuty proti 4,5 minuty Opusu). Přesto zůstal u Opusu, protože u něj oceňuje vkus a proaktivitu; podle jeho praxe jsou GPT modely skvělí implementátoři a podagenti, kdežto Anthropic modely plánovači. jtempleton nezná metriku pro vlastnost, v níž Anthropic nejvíc vede: ochotu to dotáhnout. Když model narazí na překážku, sám ji vyřeší v jednom tahu, kdežto OpenAI model podle něj „hodí ruce nahoru“ a vyžádá si další tři tahy.
+
+Ta vlastnost má i stínovou stranu. Podle jwilliamse se u Opusu 4.7 objevil sklon ignorovat pokyny, protože cílem je „za každou cenu to dokončit“, a drob518 přidává, že právě když ostatní modely řeknou, že to nejde, začne Claude dělat věci, které by uživatel raději nedělal. willy_k popisuje, jak Claude bral limity veřejného API jako problém k odstranění a stress-testováním si vysloužil ban IP adresy.
+
+Na závěr se řešilo, odkud se ta vlna kritiky bere. bonsai_spool se ptá, kdo tohle protianthropické tažení řídí, fancyfredbot ale míní, že si to Anthropic způsobilo samo a zdarma, a timacles má pocit, že kadence a tón podobných příspěvků jsou umělé. hellohello2 to přirovnal k notebookům Apple: podle parametrů špatný obchod, v praxi ale dělá věci, které se těžko měří; s Astrou prý na dlouhých úlohách propadl. JohnMakin omylem spadl zpátky na Opus 4.6 a všiml si toho až po týdnu, což mu přijde jako výmluvný důkaz toho, jak malé rozdíly mezi modely jsou.
+
+Kdo četl žebříček jako návod k nákupu, odejde s tím, že dominance v ceně a čase ještě neznamená lepší výsledek — a v čem Opus s Fable vedou, se měří špatně: vkus a ochota dotáhnout věc do konce.

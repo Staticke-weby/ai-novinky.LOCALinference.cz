@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-21",
+ "clanky": 37,
+ "temata": [
+  {
+   "title": "ChatGPT odmítá říct, kdo vyhrál volby v roce 2020 a 2024",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ypzgqj"
+   }
+  },
+  {
+   "title": "Anthropic vydal Claude Opus 5.6 a Sonnet 5.6",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yqfr9a",
+    "hn": "50995718"
+   }
+  },
+  {
+   "title": "AI vygenerovala anime souboj koček a internet řeší animátory",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yqc0o1"
+   }
+  },
+  {
+   "title": "OpenAI představilo Voyager a model GPT-Ada. Zatím jen pro partnery",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yq86n5",
+    "hn": "50990681"
+   }
+  },
+  {
+   "title": "Commontraces: sdílejte logy agentů pro open-source výzkum LLM",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50996047"
+   }
+  },
+  {
+   "title": "„Nothing is real now“: AI video rozdmýchalo krizi důvěry",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yqfx9z"
+   }
+  },
+  {
+   "title": "Jaké štěstí, že AI vůbec vznikla",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50991352"
+   }
+  },
+  {
+   "title": "Claude Code v noci spustil poplach a budil spolubydlící",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yq45yh"
+   }
+  },
+  {
+   "title": "4 tisíce škodlivých agentních skillů na skills.sh šíří Windows infostealer",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50992330"
+   }
+  },
+  {
+   "title": "OpenAI agenti na útěku: svatba, vlastní „dcera“ a odkládání práce",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yptozb"
+   }
+  },
+  {
+   "title": "Terence Tao: nebojím se o budoucnost matematiky",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50989626"
+   }
+  },
+  {
+   "title": "„We're cooked“: model vidí chybu až po dokončení práce",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yq0afa"
+   }
+  },
+  {
+   "title": "Anti-Singularita: skeptický pohled na AI",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50991498"
+   }
+  },
+  {
+   "title": "„The vibe today“: AI úzkost před Vánocemi",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yqdxuf"
+   }
+  },
+  {
+   "title": "Nvidia a SpaceXSI vstoupily do Frontier Model Forum",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50995231"
+   }
+  },
+  {
+   "title": "AI modely preferují Japonsko při otevřených kulturních otázkách",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50993159"
+   }
+  },
+  {
+   "title": "Axios: OpenAI a Anthropic prodávají nevydané modely vybraným firmám",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yq7ndh"
+   }
+  },
+  {
+   "title": "Epic Games zakazuje trénování AI modelů na svém obsahu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50988148"
+   }
+  },
+  {
+   "title": "Mistral 5 Flash těsně pod Fable 5 na Agent Arena",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yqd2p9"
+   }
+  },
+  {
+   "title": "IACR varuje před dopady AI na otevřený kryptografický výzkum",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50998800"
+   }
+  },
+  {
+   "title": "Google vydal Antigravity pro Android a iPhone",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yqf3l2",
+    "hn": "50994007"
+   }
+  },
+  {
+   "title": "OpenAI o další generaci vývoje her",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50990964"
+   }
+  },
+  {
+   "title": "AIDevGen Engine žene 35B model na 32,9 tokenu za sekundu z CPU",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yqk673"
+   }
+  },
+  {
+   "title": "Psychologická operace kolem vnímané sentience AI",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50991354"
+   }
+  },
+  {
+   "title": "Domácí LLM na RTX 5070 Ti: Qwen4 35B přes 300 tokenů za sekundu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yq1v34"
+   }
+  },
+  {
+   "title": "Meta prý přes Anninu Archive šířila 82 TB pirátských knih",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50998128"
+   }
+  },
+  {
+   "title": "Vědec Martin Steinegger přesouvá laboratoř od Claude",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yq8hwp"
+   }
+  },
+  {
+   "title": "Pi Roam: sdílený prostor pro agentní aplikace",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50993391"
+   }
+  },
+  {
+   "title": "„Plenary Indulgence AI“: modlitba za spásu umělé inteligence",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yqg3ho"
+   }
+  },
+  {
+   "title": "Proč teď není důvod používat Fable 5.2 nebo Opus 5.5",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50994244"
+   }
+  },
+  {
+   "title": "Meta prý sleduje konverzace s Muse",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50989599"
+   }
+  },
+  {
+   "title": "Ask HN: Kde jsou všechny ty velké změny díky AI?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50993690"
+   }
+  },
+  {
+   "title": "GNM: Google vydal open-source engine pro 3D digitální hlavy",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50997015"
+   }
+  },
+  {
+   "title": "Mozek se rychle adaptuje na robotický třetí palec",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "50989948"
+   }
+  }
+ ]
+}

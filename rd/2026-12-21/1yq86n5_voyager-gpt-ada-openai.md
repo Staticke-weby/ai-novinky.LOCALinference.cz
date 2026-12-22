@@ -1,0 +1,16 @@
+# 1yq86n5
+**OpenAI představilo Voyager a model GPT-Ada. Zatím jen pro partnery**
+
+r/OpenAI · u/Soggy_Perspective776 · 21. prosince 2026, 15:28 · 489 bodů / 148 komentářů · [diskuse](https://www.reddit.com/r/OpenAI/comments/1yq86n5/)
+
+OpenAI oznámilo Voyager, program, který vybraným firmám a výzkumným organizacím zpřístupní své dosud nevydané frontier modely. Prvním z nich je GPT-Ada, který má podle vlastních tvrzení OpenAI nabízet bezprecedentní schopnosti. Mezi první partnery patří AMD, Shopify, Epic Games, Higgsfield a Diode Computers. Veřejnost model zatím nedostane — a právě to je hlavní důvod, proč je diskuse pod příspěvkem tak rozpolcená.
+
+Podle oznámení GPT-Ada postavil vlastní JavaScript engine za dva dny s přibližně 70 souběžně pracujícími agenty a více než 375 tisíci řádky kódu a testů. Dále navrhl jádro RISC-V s pětinásobnou odhadovanou propustností oproti referenčnímu designu, optimalizoval GPU natolik, že by mohl snížit náklady na hardware až o 72 % při srovnatelném inferenčním provozu, a umí vytvářet hratelné hry i plně editovatelné 3D scény. Zvládá prý i operovat fyzické roboty a zlepšovat jejich výkon zpětnou vazbou. Celé oznamovací video údajně vygeneroval sám v jediném běhu.
+
+Diskuse se okamžitě stočila k tomu, co to znamená pro běžné uživatele. Nejvýše hodnocený komentář u/__SlimeQ__ přiznává rezignaci: „Musím být upřímný, po tomhle mám pocit, že zahazovat celý víkend kvótou na Astru byla ztráta času, protože to, co přijde příště, všechno, co dělám, jednou ranou přejede." u/DietrichNeu si zase počká na skutečný test: „S rozsudkem počkám, dokud ho neuvidím udělat anatomicky správného koně v three.js bez chyby."
+
+Závažnější tón má u/benchmaster-xtreme, který odpovídá na otázku, zda nejlepší modely skončí jen u firem a institucí: „Ano. Ta propast se bude dál rozevírat." Připouští, že běžní uživatelé dostanou stále působivější modely, ale předpovídá „vrstvy na vrstvách": vylepšené myšlení pro většinu, prémiové myšlení pro bohaté, super-prémiové pro superbohaté a téměř vševědoucnost pro hrstku na vrcholu. u/eddon1 ale oponuje otázkou, jestli jsme někdy vůbec v éře volně dostupných nejlepších modelů byli. u/zhantoo to vidí podobně: „Svět, kde jsou nejmodernější modely jen pro vybrané lidi, firmy a instituce? Takhle to už bylo, jen se teď zvětšil okruh těch, kdo se k nim dostanou."
+
+Krátká partnerská listina vyvolala vlastní vlnu dohadů. u/Hecatonchyr soudí, že „Tim Sweeney naplno dupne na plyn, aby předběhl Steam" — narážku na Epic Games bere jako signál k vážné konkurenci. u/cpuca si všímá, že „partnerský seznam tu dělá velkou část oznámení, a ptá se, kdy se ke modelu dostane obyčejný účet". Skeptičtější je u/Smartaces, který vidí souvislost s nedávnými obtížemi OpenAI se sháněním kapitálu: „Musí být finančně na laně. Hází ven všechno, co může, aby přilákali investory." A u/snowsayer tvrdí, že model lidé ani nepotřebují: „Je možná chytřejší, ale je šíleně drahý, má svoje 6.2-ismy a špatně se s ním mluví. Proto to nevyšlo jako 6.4."
+
+Takže Voyager je z velké části otázka přístupu: technicky nejzajímavější model, ke kterému se většina čtenářů zřejmě dlouho nedostane. Zda je úspěch měřený benchmarky a partnery to samé jako užitek pro běžného uživatele, nechává tahle diskuse otevřené.

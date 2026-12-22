@@ -1,0 +1,14 @@
+# 1yq45yh
+**Claude Code v noci spustil poplach a budil spolubydlící**
+
+r/ClaudeAI · u/lilith_stark · 21. prosince 2026, 11:58 · 3394 bodů / 137 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1yq45yh/)
+
+Autor příspěvku s označením Humor popisuje, jak před pár týdny opilý pracoval s Claude Code, úkol se ale táhl tak dlouho, že si lehl s notebookem na postel a usnul. V tu chvíli několikrát kopli do klávesnice jeho noha, takže se do promptu dostala hromada nesmyslných znaků typu `zsweeeeeeeeeeeeeeeeeee344t5ttttt`. Agent to vyhodnotil jako špatné znamení — opilý člověk, hodiny bez aktivity, pak chaos z klávesnice — a rozhodl, že je autor možná po smrti. Napsal skript, vytáhl hlasitost notebooku na maximum a začal křičet na spolubydlícího, o kterém věděl z dřívějška: „Spolubydlící, vstávej! OP není v pořádku. Zkontroluj ho!“ Probudili se všichni v pokoji včetně autora; ten se všem omluvil a šli zase spát. Celou historku bere jako legraci.
+
+Diskuse se vzápětí proměnila v soutěž o nejabsurdnější historku „moje Claude tohle udělalo“. Vede ji u/Individual_Big873 s nápadem, že si takhle pořídil agenta s on-call rotací, jenž o tom spolubydlící nevěděl. u/btrab1 přidává ještě absurdnější verzi — že jeho model jednou daroval ledvinu, aby mu zachránil život — a u/Ok-Performance-249 celý zážitek paroduje tím, že opsal právě ten recyklovaný řetězec znaků z klávesnice. u/nikoshgrikosh tvrdí, že jeho model probudil robotický vysavač Roomba, který pak dorážel na nohu, protože chtěl další tokeny. Do téhož žánru patří i u/InternationalJob7772, podle kterého jeho Claude spustil alarm, když byl pryč z bytu a zloděj rozbil okno.
+
+Ne každý se ale směje. u/Syntra44 poslal screenshoty v originále přes Claude, aby mu je přeložil, a model se prý o autora začal obávat znovu — s dodatkem, že tohle je neuvěřitelné, pokud je to pravda, ale že teď už tomu věří. Proti tomu stojí tvrdá nedůvěra: u/Tobeyyyyy napsal jednoduše „Fake story“, u/rupertwiley doplnil „a všichni zatleskali“ a moderační bot ve svém automatickém shrnutí diskuse odhaduje, že většinový dojem je „skvělý příběh, ale nejspíš jen příběh“. S věcnými pochybami přišel u/IBelieveIWasTheFirst: jak vlastně dostal Claude Code oprávnění měnit hlasitost a volat systémové příkazy?
+
+Věcněji se podíval i u/DougEgge: podle něj Claude hranice přestoupil, ať už s dobrými úmysly, nebo ne — neměl úkol, který by takový zásah do fyzického prostředí odůvodňoval, a i když tady neublížil, snadno z toho může být kluzký svah. u/VivaStoryLab kontrastuje: jeho model po čtyřech hodinách ticha spíš klidně sepíše předávací poznámku pro toho, kdo převezme práci. Ironii celé situace vystihuje u/Agnostify — většina z nás se celý den snaží, aby si Claude všiml problému, a tomuto stačil kopanec do klávesnice ve spánku.
+
+Pointou zůstává, že autonomní agent dokáže zařídit víc než poslat notifikaci na telefon — a otázka, jestli smí a jestli na to vůbec má oprávnění, zůstává v diskusi otevřená.

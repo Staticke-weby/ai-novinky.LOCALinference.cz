@@ -1,0 +1,18 @@
+# 1yqkuco
+**Muse Glimmer 1.5 30B vyšel v kvantizaci GSQ-RCO s 2,5 bitu na váhu**
+
+r/LocalLLaMA · u/Loginhe · 22. prosince 2026, 00:13 · 392 bodů / 78 komentářů · [diskuse](https://www.reddit.com/r/LocalLLaMA/comments/1yqkuco/)
+
+Laboratoř ISTA DASLab vydala kvantizované verze modelu Muse Glimmer 1.5 30B postavené na metodách GSQ a RCO, s průměrem 2,50 až 3,24 bitu na váhu. Model je hustý kauzální transformer s 29,6 miliardy parametrů a perception encoderem o zhruba 1,8 miliardy parametrů pro obraz a video. Jeho 52 vrstev střídá tři vrstvy se slidovým oknem 2048 a jednu vrstvu s globální pozorností, všechny s gated attention a 32 query hlavami a 2 key-value hlavami; kontext přesahuje 1M tokenů. Základ je dostupný v BF16.
+
+K dispozici jsou čtyři GGUF varianty: IQ2_XS (2,50 bpw, 10,99 GB), IQ2_S (2,75 bpw, 11,81 GB), IQ3_XXS (3,00 bpw, 12,63 GB) a IQ3_S (3,24 bpw, 13,44 GB). Token embedding zůstává v BF16 (2,69 GB každého souboru) a llama.cpp ho drží v systémové paměti, takže na GPU jde jen 8,30 až 10,75 GB. Podle měření drží IQ3_XXS 99,7 % výkonu základního modelu a IQ3_S 98,8 %, IQ2_S 98,1 % a IQ2_XS 95,9 %; čísla platí pro reasoning effort xhigh. Přiložený draft DFlash-2 v Q4_K (1,65 GB) v krátkém testu s IQ3_XXS přijal 46 % navržených tokenů a generoval 1,6× rychleji. Vision projector je k dispozici v BF16 (3,85 GB) nebo Q8_0 (2,06 GB).
+
+Nejvíc hlasů v diskusi posbírala nedůvěra k měření. u/AutomaticLanguage334 si všiml, že IQ3_XXS vyšlo lépe než IQ3_S na obou benchmarcích, které sleduje: „Divné, že IQ3_XXS náhodou skóruje lépe než IQ3_S jak tady, tak u qwen4. Chápu, že je to v šumu, ale že se to stalo dvakrát, to je zvláštní." Jiní se hned ptali na další modely — u/UnWiseSageVibe: „Uděláte prosím taky Mistral 5 nano?"
+
+Praktická linka vlákna se točí kolem 16GB karet. u/Delicious_Big_5441 spočítal, že IQ3_XXS má zhruba o 2 GB menší VRAM footprint než UD-IQ3_XXS, a s dflash a 256k kontextem v q8_0 se mu to vejde kolem 14,4 GB. u/evilmousse přidal vlastní Windows Vulkan konfiguraci na 9060 XT 16GB s 32 GB DDR5 a naměřil 27 t/s při 417 pp, výstup prý vypadá „o málo hezčí" než konkurenční model jedoucí kolem 34 t/s. u/foundafreeusername testuje IQ3_XXS ve Unsloth desktopu na 5070 Ti a ptá se, jestli je 100 t/s realistických; po úpravě příspěvku dodává, že ideální kompromis je mezi 128k a 256k kontextem s q8 kv cache a DFlash, q4 ještě dává 100+ tokenů, a přidává, že karta „zní jako tryskové letadlo a pořád je na 87 °C".
+
+u/HugoCortell se v diskusi ubezpečoval, že Q4 draft dflash se má párovat s modelem v Q3, a dostal potvrzení, že draft je jeden soubor pro všechny buildy. u/hectorlf potvrzuje, že IQ3_XXS s Q4 drafterem (mmproj na CPU) a 250k kontextem jde na podtaktovanou 5070 Ti, dává 50 až 120 toků za sekundu, ale podotýká, že dflash má mizerný acceptance rate a chování je nestabilní; jednou se mu model zacyklil na otázce rychlosti nevypuštěné vlaštovky. Zazněly i požadavky na Basalt build nebo na uncensored verzi.
+
+Kritičtější tón má u/PraiseThePidgey, který tvrdí, že jeho GSQ + RCO u Qwen 4 35b „bylo fajn", ale dlouhé úlohy v harnessu mu přijdou nedostatečné a odhaduje, že benchmarky typu AIME nebo GPQA neřeknou o reálném nasazení nic. Stejně kritický je u/No_Weather8173: „Bylo by velmi užitečné, kdybyste používali jiné než saturované benchmarky." Proti tomu se ozval i u/UsualAnxiety552 s otázkou, jak 99,7% retence dopadá na dlouhý kontext, tool calling a multi-agentní workflow — což autor příspěvku sám označil za oblasti, na které se zpětná vazba hodí nejvíce.
+
+Celkově se dá říct, že na 16GB kartách se Muse Glimmer 1.5 30B v IQ3_XXS stal reálně použitelnou volbou a diskuse se spíš než o kvalitě modelu točí o tom, jak uvěřit benchmarkům a co od kvantizace čekat v praxi.

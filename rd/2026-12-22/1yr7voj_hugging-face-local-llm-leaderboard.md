@@ -1,0 +1,16 @@
+# 1yr7voj
+**Hugging Face vydal Local LLM Leaderboard pro porovnání kvantizací**
+
+r/LocalLLM · u/NielsRogge · 22. prosinec 2026, 19:41 · 1748 bodů / 170 komentářů · [diskuse](https://www.reddit.com/r/LocalLLM/comments/1yr7voj/)
+
+Hugging Face spustil Local LLM Leaderboard, který má usnadnit výběr nejlepšího lokálního modelu pro konkrétní hardware. Inspirací mu byla Artificial Analysis a na výpočet takzvaného Local AI Intelligence Indexu padlo 12 000 GPU hodin. Jeho verze v0.1 stojí z poloviny na DeepSWE a z poloviny na Terminal-Bench 2.1, což umožňuje srovnávat kvantizace od UnslothAI, NVIDIA, AtomicChat, BottleCap AI, MiaAI Lab i od komunitních autorů, jako je Michael Helcig, tvůrce metody GSQ-RCO. Pareto hranici dnes tvoří Inkling 2 Mini u nejmenších velikostí, Muse Glimmer 1.5 od zhruba 20 do 35 GB a pro 300 GB a víc DeepSeek-V4.1-Flash. Právě Muse Glimmer 1.5 přitom zaujme: jeho NVFP4 skóruje 70 v pouhých 21 GB, takže se vejde na 24GB GPU.
+
+Leaderboard má sloužit k porovnávání kvantizací v rámci rodiny modelů, k hledání Pareto hranice inteligence proti velikosti paměti, počtu výstupních tokenů na úlohu a času na úlohu. Filtrovat lze podle hardwaru, inference enginu i paměti, procházet lze i jednotlivé benchmarky. Hugging Face plánuje doplnit Terminal-Bench 4.1, více pokusů na úlohu pro užší intervaly spolehlivosti a možnost posílat vlastní kvantizace k vyhodnocení. Veškerý výpočet běží na Hugging Face Jobs.
+
+Nejvýše hlasovaný komentář od u/yeessue věc vystihuje: „Konečně skutečná Pareto hranice kvantizace proti VRAM místo jen teoretických skóre FP16. Uloženo." u/brainExploded99 by ale uvítal změnu benchmarků: „Můžete DeepSWE nahradit MaxxBench? Je to DeepSWE s menším benchmaxxingem. TB2.1, TB4 a TB4.1 jsou taky asi benchmaxxnuté, novější benchmarky by byly fajn." Doporučuje i ověření MaxxBench neutrální třetí stranou.
+
+Hlavní výhrada vlákna se opakuje: metriky nesedí na MoE modely. Podle u/Mikolfa je to „trochu nefér vůči MoE modelům", protože u nich lze rozumně odložit většinu vrstev do RAM, čímž skutečný požadavek na VRAM výrazně klesne. u/culyun to shrnul vteřinou: „Potřebujeme tři osy. Oddělit RAM a VRAM. Jinak je MoE těžce znevýhodněné." u/Sijder pak upozornil, že „minimum VRAM" je dnes trochu zastaralá metrika, protože enginy umí MoE rozprostřít přes VRAM, RAM a SSD — i když chápe, že omezení na VRAM je nejjednodušší cesta ke standardizaci žebříčku.
+
+Debatu rozproudilo i konkrétní číslo. u/Schemen1 se diví: „Proč má Qwen Flash Next IQ1_S minimum 48 GB VRAM?" Podobně u/r2k-in-the-vortex napsal, že mu Mistral 5 Nano běží na 8 GB VRAM s 30 t/s, a u/dmter nazval vstupní omezení nesmyslem: na 24 GB VRAM mu podle něj DeepSeek-V4.1-Flash q2 jede 17 t/s a NemoChonk q4 70 t/s, obojí s 1M kontextem, tedy daleko mimo limit z grafu. Uživatelé si všimli, že žebříček je vázaný na NVIDIA hardware — hodnocení běží na H200 (141 GB) nebo RTX PRO 6000 (96 GB) v Hugging Face Jobs, jak u/anttttti citoval z popisu, a chybí AMD, Apple s MLX nebo Intel. Dotaz, proč Muse Glimmer 1.5 předčí NemoChonk-Nano, odpověď v diskusi nenašel.
+
+Co si z toho odnést: Local LLM Leaderboard je pro výběr kvantizace zásadně praktičtější nástroj než dřívější žebříčky založené na FP16, ale v0.1 měří jen kódovací benchmarky a jeho minimum VRAM je hrubá mapa, ne tvrdý limit.

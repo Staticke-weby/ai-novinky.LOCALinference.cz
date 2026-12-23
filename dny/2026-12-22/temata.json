@@ -1,0 +1,316 @@
+{
+ "date": "2026-12-22",
+ "clanky": 36,
+ "temata": [
+  {
+   "title": "GTA 6 mod s 10 000 NPC a systémem Nemesis vznikl za týden díky GPT-6.3 Astra",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yrbhbl"
+   }
+  },
+  {
+   "title": "Google vrátil Gemini na špičku díky post-trainingu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51012173"
+   }
+  },
+  {
+   "title": "GPT-6.3 Astra napsal 40 000 řádků Pythonu a vytvořil krátký film o Indii",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yr3nfh"
+   }
+  },
+  {
+   "title": "Mistral spouští Mistral Discovery: otevřená věda proti uzavřeným laboratořím",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yr7t7v",
+    "hn": "51008586"
+   }
+  },
+  {
+   "title": "Mistral uvádí tarif Max za 1,8 tisíce dolarů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51014479"
+   }
+  },
+  {
+   "title": "Hugging Face vydal Local LLM Leaderboard pro porovnání kvantizací",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yr7voj"
+   }
+  },
+  {
+   "title": "Ask HN: můžeme mít titulní stránku bez AI?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51004044"
+   }
+  },
+  {
+   "title": "AI místo kolegy: dvouměsíční úkol hotový za dvě hodiny",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yra0wq"
+   }
+  },
+  {
+   "title": "Nedávám souhlas, aby mi vládly AI korporace",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51011848"
+   }
+  },
+  {
+   "title": "Figure.AI otevřela největší RL centrum pro humanoidy: 400 robotů F.03 trénuje autonomně",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yr9qhz"
+   }
+  },
+  {
+   "title": "OpenRouter zavádí ověřené nulové ukládání dat",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51012951"
+   }
+  },
+  {
+   "title": "Jensen Huang: Nvidia bude nově frontier AI modelovou firmou",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yr4zb6"
+   }
+  },
+  {
+   "title": "Audit jazyka Rattle: kolik kódu je skutečně nového",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51010508"
+   }
+  },
+  {
+   "title": "Rok 2019 vs. dnešní AI video: tanec z Instagramu rozdělil diskusi",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yqpvyk"
+   }
+  },
+  {
+   "title": "AI je pro klima horší, než se dosud myslelo",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51013474"
+   }
+  },
+  {
+   "title": "155tisícový parametrový model USTM-1 běží na kalkulačce a má 98 kB",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yr8ia6"
+   }
+  },
+  {
+   "title": "Anthropic zveřejnil 222 výzkumných poznámek z kryptografie a matematiky",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yr9d6v",
+    "hn": "51012335"
+   }
+  },
+  {
+   "title": "Kimi K3.2 Flash: levný model s 1M kontextem, váhy přijdou za pár týdnů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yqp7uh"
+   }
+  },
+  {
+   "title": "Jazykový model postavený ručně, bez trénování",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51005287"
+   }
+  },
+  {
+   "title": "Qwen3.5 0.8B běží na holém telefonu bez Androidu díky Rust kernelu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yqrhse"
+   }
+  },
+  {
+   "title": "Nemoci versus AI: sestry říkají, že nástroje zhoršují provoz",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51008187"
+   }
+  },
+  {
+   "title": "Kde je singularita? Mem o nesmrtelnosti a zubaři otevřel diskusi o očekávání",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yqvcpq"
+   }
+  },
+  {
+   "title": "Přestaňte mi psát s AI, žádá investigativní novinář",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51006986"
+   }
+  },
+  {
+   "title": "AI sebere půlku startovních bílých límečků? Diskuse o dluzích a hypotékách",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yr0daz"
+   }
+  },
+  {
+   "title": "OpenAI zpřesňuje pravidla pro safety cases výzkumných úloh",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51015090"
+   }
+  },
+  {
+   "title": "Anthropic čeká plné RSI do léta 2027, podle FT už příští léto",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yqs928"
+   }
+  },
+  {
+   "title": "Má architektura softwaru smysl, když kód píše AI?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51004292"
+   }
+  },
+  {
+   "title": "Čína hrozí odvetou kvůli americkým exportním kontrolám čipů pro AI",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yr4juk"
+   }
+  },
+  {
+   "title": "AI při návštěvě lékaře připsala pacientce léky, které nebrala",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51010164"
+   }
+  },
+  {
+   "title": "CEO Microsoftu kritizuje AI laboratoře za kyberkrizi",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51012497"
+   }
+  },
+  {
+   "title": "Muse Glimmer 1.5 30B vyšel v kvantizaci GSQ-RCO s 2,5 bitu na váhu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yqkuco"
+   }
+  },
+  {
+   "title": "Astra odmítla napsat kód pro autorův SAT solver",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51004152"
+   }
+  },
+  {
+   "title": "Proč si vlastní rozhodovací model natrénujete snadno",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51009503"
+   }
+  },
+  {
+   "title": "ASML varuje před dopady amerického zákona MATCH Act",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51002999"
+   }
+  }
+ ]
+}

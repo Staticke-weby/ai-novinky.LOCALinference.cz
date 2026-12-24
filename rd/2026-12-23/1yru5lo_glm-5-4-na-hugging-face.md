@@ -1,0 +1,16 @@
+# 1yru5lo
+**Z.ai vypustilo GLM-5.4 na Hugging Face, komunita řeší další skok open-weight modelů**
+
+r/LocalLLaMA · u/Bestlife73 · 23. prosinec 2026, 15:05 · 1165 bodů / 182 komentářů · [diskuse](https://www.reddit.com/r/LocalLLaMA/comments/1yru5lo/)
+
+Model GLM-5.4 od zai-org je zveřejněný na Hugging Face, a to přesně měsíc po původním oznámení — jak podotkl u/thereisonlythedance, „drželi slovo". Kolekce na Hugging Face nese popisek „Toward Generalized Coding with Our First Loop Transformer" a zmiňuje tři položky aktualizované zhruba před třinácti hodinami. Podle komentujících jde o model s 754 miliardami parametrů, tedy něco, co si na běžném stroji doma nespustí téměř nikdo.
+
+Právě proto je prvním tématem diskuse suchý humor. Nejvýše hodnocený komentář patří u/LosEagle: „Krásná model card. Má obrázek a všechno. Škoda, že to je vše, co z tohoto modelu na svém hardwaru kdy načtu." u/thestillwind to shrnul ještě stručněji — „jsem moc chudej, abych to rozjel" — a u/SummerTerrible7772 dodává, že by teď ještě potřeboval DGX Station. u/Skyline34rGt upozorňuje na 754B parametrů, u/Few_Painter_5588 naopak vidí pozitivum: „Víc open weights, tím lépe. ZAi má asi nejlepší RL v oboru, soudě podle toho, co vytěžili ze základního modelu GLM 5."
+
+Druhá linka je o načasování a o konkurenci. u/Pyros-SD-Models připomněl, že „včera tu někdo psal tirádu o tom, že ZAI jsou podvodníci, protože GLM-5.4 nevydali" — a najednou je model venku. u/atape_1 se ptá, jestli to znamená, že GLM 5.5 vyjde v příštích dnech, a u/mountainyoo volá: „Vydělejte 5.5 Flash, zbabělci!" Vážnější tón má u/_letitsnow: „GLM potřebuje obrovský skok v inteligenci a ceně, protože DeepSeek všechny nedávno převálcoval." u/SnooPaintings8639 si všímá, že na blogu ani v model card nejsou žádné benchmarky — „buď jsem slepý, nebo se nemají čím chlubit", kromě tvrzení, že model „funguje jako model s 2–3T parametry".
+
+K technickému jádru se vyjádřil u/Alarming-Battle8021: loop transformer prý pouští stejné vrstvy dvakrát, takže získá hlubší uvažování bez přidání parametrů nebo VRAM — obětuje rychlost ve prospěch inteligence, což je pro lokální běh správná výměna, protože úzkým hrdlem bývá paměť, ne výkon. Zkušenost z praxe přidal u/Cascade_Video_Game, který má předplatné z.ai: model mu prý žere ohromné množství tokenů i na jednoduché použití a „GLM 5.3 Flash je celkově mnohem lepší nabídka". u/Long_comment_san naopak chválí řadu Flash a doufá v 5.5 Flash, přičemž si rýpl do pojmenování: „Je vtipné, že vlajkový GLM má 750B, zatímco DeepSeek Flash má taky kolem 700 — a říká se tomu flash. 350 je flash, tečka."
+
+Zbytek vlákna si dělá legraci z toho, co by šlo s takovým modelem dělat. u/mohelgamal popsal plán v šesti krocích: nainstalovat GLM na jeden GB300 cluster, ergo na druhý, Kimi K3 na třetí, nechat je spolu mluvit a vymyslet RSI, dát si šlofíka a sklidit zisk. u/NC16inthehouse míní, že tohle bude zajímat firmy, které už čínské open-weight modely hostují na vlastních serverech, u/infieldmitt se ptá, jestli model umí intelligibilní angličtinu, a u/Comprehensive-Pea250 chce vědět, kdy vyjde verze na 0.0001 bitu.
+
+Pro lokální nadšence je GLM-5.4 hlavně zpráva, že open weights od Z.ai nepřestávají vycházet — a že další přírůstek do řady se možná blíží rychleji, než by kdokoli čekal.

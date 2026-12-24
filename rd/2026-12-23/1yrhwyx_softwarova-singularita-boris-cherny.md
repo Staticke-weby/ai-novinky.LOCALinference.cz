@@ -1,0 +1,16 @@
+# 1yrhwyx
+**Tvůrce Claude Code varuje před „softwarovou singularitou“**
+
+r/ClaudeAI · u/thavalai · 23. prosinec 2026, 03:16 · 425 bodů / 150 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1yrhwyx/)
+
+Boris Cherny, který v Anthropicu vytvořil Claude Code, mluvil pro Business Insider o tom, co nazývá „softwarovou singularitou“. Podle něj se vývoj softwaru blíží bodu, kdy většinu práce zvládne AI sama. Text vyšel v prosinci a na r/ClaudeAI se stal terčem jedné z nejostřejších debat měsíce.
+
+Cherny podle článku popisuje bod, v němž je „software rychlejší postavit než naplánovat“ — kdy úzkým hrdlem přestane být psaní kódu a zůstane návrh. Právě tomu se ale hned část diskuse brání. u/Tight_Banana_9692 se v reakci na citaci ptá, jestli se tomu skutečně dá říkat singularita, a u/PianoPatient8168 dodává prostou otázku: „Existuje vůbec víc než jedna singularita?“
+
+Nejvýše hodnocený komentář, od u/AminoOxi, je jen otázka: „SWE je odepsanej, na furt?“ Skeptická vlna je ale ještě silnější. u/totktonikak si stěžuje, že tohle už tu letos bylo „pojedenácté“, a u/Afraid-Parsnip-7755 odpovídá parodií na školní scénu: „Sheen, tohle je po čtrnácté, co té třídě ukazuješ singularitu.“ u/Vegetable_Bag_60 to shrnuje ironicky: „Singularita je skoro tu, bracho, věř mi, bracho, mimochodem kupte akcie ANT.“
+
+Kritika často míří rovnou na Chernyho. u/Mentalextensi0n s 51 body píše, že je to „někdo, kdo na klávesnici ťuká dvěma ukazováčky“, a dodává, že Claude Code není velká kódová základna a všechno, co Cherny tvrdí, vychází z toho, co sám vyvíjí. u/LookAtYourEyes má za to, že „ten chlap nemá moc dobrých nebo inteligentních názorů“. u/Ragnarotico přišel s pravidlem: „Nikdy se neptej ženy na věk, muže na plat a AI executive, proč firma nabírá stovky softwarových inženýrů, když tvrdí, že softwarový problém vyřešila.“ u/ldelossa to bere obecně: „Neposlouchejte nikoho, kdo v AI pracuje, když mluví o AI.“ Ozvou se ale i obhájci — u/thtanner píše, že „sice je to nástroj, ale nevidím, co je na jeho výrocích tak špatného“.
+
+Věcné jádro vlákna je jinde. u/Southern-Employ352 předpovídá průřez celým IT: databázoví specialisté, kteří se desítky let učí Oracle nebo SQL, jsou podle něj nahraditelní AI, jež píše lepší dotazy a lépe sumarizuje data než celý BI tým, a systémoví administrátoři taky — model prý napíše lepší firewallová pravidla než ostřílení inženýři. „Nevidím svět, ve kterém by některé z těch věcí za pět let ještě existovaly,“ píše s dodatkem, že firmy budou škrtat lidi a kupovat předplatná. u/JohnLebleu oponuje: pro malé a střední firmy je teď naopak atraktivnější najmout vývojáře, který zvládne práci pěti, a čeká přesun od velkých softwarových firem k malým interním týmům. u/rpmir odhaduje, že výsledkem bude „roj agentů, kteří utratí miliony dolarů za výpočet a napíšou řádky formálně ověřeného kódu“. u/ModelineTV pak pochybuje o ekonomice: jediná singularita, kterou vidí, je „singularita fokusu na imaginární budoucí zisky“ — kruhová AI ekonomika se podle něj nedá škálovat do nekonečna, protože technologie sama eroduje kupní sílu, kterou potřebuje k přežití.
+
+Pro čtenáře z toho plyne střízlivé čtení: otázka už nestojí tak, jestli AI zvládne psát kód, ale komu tím práce vznikne a komu zmizí — a jestli se ta dnešní od těch předchozích vůbec liší.

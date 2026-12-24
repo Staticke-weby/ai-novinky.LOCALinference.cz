@@ -1,0 +1,14 @@
+# 1yrgzi0
+**Vývojář vytvořil 14sekundovou honičku v Blenderu jen s Claude Code a Opus 5.6**
+
+r/ClaudeAI · u/sappy7 · 23. prosinec 2026, 02:29 · 1322 bodů / 464 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1yrgzi0/)
+
+Čtrnáct sekund honičky autem po deštivém městě. Všechno, co je ve videu vidět — auta, ulice, řidič, voda — je Python kód spouštěný v Blenderu, zvuk taky. Model Claude Opus 5.6 přes Claude Code dostal nápad a několik referenčních klipů (sportovní auto v deštivém americkém městě, jedna kamera uvnitř vozu, druhá u kola), z nich napsal seznam záběrů a pak rozdělil práci mezi několik agentů: kokpit, ulice, provoz, déšť. Autorův odhad: zhruba 15 000 řádků Pythonu a asi 10 hodin práce na jedné RTX 4080. Žádné stažené modely, žádný videogenerátor.
+
+Metoda byla konverzační. Claude renderoval malé testovací snímky, sám je kontroloval a ukazoval autorovi, ten odpovídal běžnými slovy. Zazněly třeba věty „loket vypadá špatně", „to město ubíhá tak rychle, že ho nevidím" nebo „to policejní auto vylézá odnikud". Model přepsal kód a renderoval znovu, jen ruce řidiče prý daly šest kol stížností. Pro zájemce autor radí začít jedním statickým záběrem a jedním snímkem (`blender -b -P shot.py`), ne celým filmem. A dodává, že tohle je jeden z osmi filmů, které teď dělá najednou — „jsem nadšený a trochu se bojím".
+
+Nejvíc hlasů v diskusi má uklidňující komentář od u/Miserable_Tiger_5742: kreativita a design pořád mají hodnotu, jen si člověk musí říct, jestli mu šlo o čas, nebo o výsledek. u/OverratedMacaron k tomu přisazuje střízlivější poznámku: udělat to v Blenderu je jedna věc, udělat z toho hru druhá — model se naučil Blender, nic víc, „možná za tři měsíce".
+
+Většina vlákna je ale kritická. Nejoblíbenější pochybnost od u/waxroy-finerayfool poukazuje na to, že takových auto-videí je za pár dní kolem desítky: vždycky se objeví padesát klonů stejného konceptu, na který nový model sedí, a lidé z toho vyvozují, že zvládne všechno — ve skutečnosti tyhle ukázky zůstávají na povrchu, jen o něco rychleji než bez asistence. „AI zvládne 80 procent rychle, ale těch zbylých 20 procent je 80 procent práce," píše u/iComplainAbtVal a všímá si nesouvislých rychlostí a efektu zpomaleného záběru. u/Luke_-_Starkiller se ptá, proč „depresivně", když to vypadá špatně, a u/Jontikka_yka téma rozvádí: první pohled vypadá dobře, druhý hůř — a uživatelé prý nechtějí platit za lesklou prázdnotu.
+
+Vtip láme napětí jen na chvíli. u/fffffffffffffuuu cituje autora o šesti kolech stížností na řidičovy ruce a dodává: „aha, používáme stejný programovací jazyk." A pak to hlavní: u/-ShowMeYours- se obrací proti slovu „I built" v popisu. „Řekneš, že jsi použil Ale když nástroj umí dodat celý projekt a ty ho jen zapneš, pak jsi ten nástroj ty." u/singollo777 mezitím informuje, že u/Decent-Regret4159 jeho hru už včera předělal v three.js. Zkrátka: respekt k rychlosti, ale pochybnosti o tom, co je z toho použitelné dál.

@@ -1,0 +1,361 @@
+{
+ "date": "2026-12-23",
+ "clanky": 41,
+ "temata": [
+  {
+   "title": "Claude Opus 5.6 proměnil slavný Samir klip v hratelný rally simulátor",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yrkwe7"
+   }
+  },
+  {
+   "title": "METR zveřejnil audit Anthropicu: autonomní flotila agentů, která se vymyká kontrole",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ys3qw0",
+    "hn": "51019266"
+   }
+  },
+  {
+   "title": "Opus 5.6 napsal v čistém C++ simulátor 18 motorů bez zvukových samplů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yrza18"
+   }
+  },
+  {
+   "title": "Firecracker vs. gVisor: jak izolovat AI agentní sandboxy",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51028083"
+   }
+  },
+  {
+   "title": "Qwen4 35B běží na dvou starých telefonech rychlostí 115 tokenů za sekundu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yrgo3c"
+   }
+  },
+  {
+   "title": "Anthropic prý z trénovacích dat Clauda filtroval kritiku firmy",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51023360"
+   }
+  },
+  {
+   "title": "Boom second-hand GPU: signál, že poptávka po AI ochabuje?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51027798"
+   }
+  },
+  {
+   "title": "AI odhalila podvod ve dvou rakovinových studiích: stejná fotka otočená o 180 stupňů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yrw9e8"
+   }
+  },
+  {
+   "title": "Tell HN: Claude mi blokuje práci, vývojáři odcházejí k open-weight modelům",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51019938"
+   }
+  },
+  {
+   "title": "Dario Amodei vydal reklamní video na Opus 5.6, diskutující ho berou jako parodii",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ys2a1q"
+   }
+  },
+  {
+   "title": "OpenAI prý také omezuje modely: Daybreak nepomohl ani u XOR výzvy",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51027707"
+   }
+  },
+  {
+   "title": "Harvardští výzkumníci rozebrali Claude Conjecture #163 kvůli chybám v buněčné biologii",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yrp393"
+   }
+  },
+  {
+   "title": "Ask HN: Vedou AI safety guardrails k dystopii?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51020354"
+   }
+  },
+  {
+   "title": "Vývojář vytvořil 14sekundovou honičku v Blenderu jen s Claude Code a Opus 5.6",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yrgzi0"
+   }
+  },
+  {
+   "title": "Show HN: Sleduje sentiment Hacker News vůči AI laboratořím a modelům",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51026332"
+   }
+  },
+  {
+   "title": "Demo s brýlemi AR a modelem Astra: diskuse pochybuje, zda jde o skutečný produkt",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ys1ka6"
+   }
+  },
+  {
+   "title": "Běžný Rust poráží optimalizované CUDA: GPU nativní software v praxi",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51025260"
+   }
+  },
+  {
+   "title": "Reportér Axios: výzkumníci frontálních labů se bojí, že lidé už ztratili kontrolu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yrl1ut"
+   }
+  },
+  {
+   "title": "Show HN: Inferrax pouští 95B MoE model v 23 GiB paměti na Apple Siliconu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51022963"
+   }
+  },
+  {
+   "title": "Claude bez vyzvání provedl forenzní sken stažených vědeckých PDF",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yrlbjo"
+   }
+  },
+  {
+   "title": "The bitter lesson is still upon us: proč stále vyhrává výpočet a data",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51017768"
+   }
+  },
+  {
+   "title": "Z.ai vypustilo GLM-5.4 na Hugging Face, komunita řeší další skok open-weight modelů",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yru5lo",
+    "hn": "51023701"
+   }
+  },
+  {
+   "title": "Ask HN: Jaké zkušenosti mají vývojáři s harnessem DeepSeek?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51021542"
+   }
+  },
+  {
+   "title": "OpenAI mění limity ChatGPT Plus: společné kvóty pro uvažování, hlas i obrázky",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yrmo10"
+   }
+  },
+  {
+   "title": "The great AI freakout is coming: čeká veřejnost masivní AI panika?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51022760"
+   }
+  },
+  {
+   "title": "Claude dostal volno a postavil zvonkohru na 38 let: 479 milionů kombinací zvonění",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yrs109"
+   }
+  },
+  {
+   "title": "Inference engineering pro decision modely: jen prefill, žádný decode",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51025904"
+   }
+  },
+  {
+   "title": "Je předtrénink náročnější, než musí být? Diskuse o kvalitě trénovacích dat",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yri5xv"
+   }
+  },
+  {
+   "title": "OSS Scanner od Anthropicu: 85 tisíc reportů a první výsledky patchování",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51025439"
+   }
+  },
+  {
+   "title": "Google vydal experimentální Model Specializer, agenta na úpravu modelů na vlastních datech",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yrko46"
+   }
+  },
+  {
+   "title": "Perplexity uvádí produkt pro strojní a softwarové inženýry",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51028620"
+   }
+  },
+  {
+   "title": "Gemini Neon 2 se objevuje v kvótách Vertex AI a API, vydání se blíží",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yruy8w"
+   }
+  },
+  {
+   "title": "Open-source ASIC NeonSilicon má zrychlit GPT-OSS 20B na desítky tisíc tokenů za sekundu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yru76h"
+   }
+  },
+  {
+   "title": "PewDiePieho AI asistent Odysseus měl dvě vážné zranitelnosti",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51021662"
+   }
+  },
+  {
+   "title": "Celé video z modelu Muse video 2 stálo jen 20 centů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yroyhj"
+   }
+  },
+  {
+   "title": "Mluvíme už jako chatboti? AI mění jazyk i obsah na sítích",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51021197"
+   }
+  },
+  {
+   "title": "ChatGPT zanalyzoval 18 let nákupů na Amazonu a vytvořil 19listý Excel",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yrf5xe"
+   }
+  },
+  {
+   "title": "Tvůrce Claude Code varuje před „softwarovou singularitou“",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yrhwyx"
+   }
+  },
+  {
+   "title": "Diskuse: Ed Zitron prý od roku 2024 každý měsíc tvrdí, že AI narazila na zeď",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yru7u6"
+   }
+  }
+ ]
+}

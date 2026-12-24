@@ -1,0 +1,16 @@
+# 1yrw9e8
+**AI odhalila podvod ve dvou rakovinových studiích: stejná fotka otočená o 180 stupňů**
+
+r/singularity · u/Plenty-Value3381 · 23. prosinec 2026, 16:37 · 2203 bodů / 335 komentářů · [diskuse](https://www.reddit.com/r/singularity/comments/1yrw9e8/)
+
+Dva odborné články o rakovině, oba dostupné na PMC (PMC7017125 a PMC10091620), obsahují podle příspěvku na r/singularity tentýž snímek, jen otočený o 180 stupňů. Příspěvek odkazuje na vlákno na X od uživatele JamieAA_Again a jeho autor k tomu lakonicky dodává, že podvod ve výzkumu rakoviny by měl být považován za trestný čin.
+
+Tu napsal u/sillybluejayway: „Tohle je důvod, proč začínám AI věřit víc než lidem.“ Hned za ním se u/Street-Operation2372 pochlubil vtipem „Not my yu et al 🥀“, který naráží na jméno Jie Yu a obvyklou formulaci „et al.“. Věcnější námitku přidal u/Enough-Mud3116, který tvrdí, že pracuje v patologii: „Tohle nevypadá ani jako kost, ani jako kolorektální karcinom.“ Podle něj tedy snímek neodpovídá tomu, co články popisují.
+
+Právě na tom postavil svou pochybnost i u/GoGoMasterBoy420, podle kterého jde o náhodný příspěvek na X bez zdrojů a bez odkazů na původní práce, a obrázky by si údajně všiml každý patolog. Nazval to pravděpodobně úplně vymyšleným příběhem a dodal, že lidé přesto slaví, jak je AI dobrá a lidští vědci nedbalí. Ostatní diskutující ale rovnou podávali odkazy na obě práce na PMC a u/Australasian25 k nim přidal i obrázek z jedné z nich s komentářem, že ho to nepřekvapilo.
+
+Nejvíc rezonovalo téma lidského „slopu“. Uživatel u/House_of_HouseMD (133 bodů) míní, že by AI měla nejdřív uklidit obrovské množství „HUMAN GENERATED SLOP“, které znečišťuje vědeckou literaturu, protože bez spolehlivého základu nemá smysl čekat smysluplné vhledy z výzkumu. Sází přitom na to, že víc než polovina publikovaných prací je spíš vozidlo pro uznání, granty a kariérní postup než skutečný přínos vědě. Ozvěny byly stručné: u/bendol90 napsal „klasický lidský slop“, u/Warren_Tupac_Zevon „AI nás zbavuje lidského slopu“ a u/Signal-Piccolo-935 dodal, že se karty obrátily. u/arknightstranslate se podivil, že se to celé nějak obrací v „AI je špatná“, a u/Empty-Tower-2654 odlehčil: „Sakra, doufám, že ChatGPT nezjistí, že jsem si vymyslel data v diplomce.“
+
+Otázka odpovědnosti zůstala viset ve vzduchu. u/piejlucas vypsal jména sedmi autorů včetně Jie Yu, Qi Suna a Yunzhao Chena a zeptal se, jestli někdo z nich čelí jakýmkoli důsledkům. u/LyAkolon se rovnou ptá, jestli kvůli tomuhle někdo přijde o práci, protože „doslova lidem jde o život“. u/Extension-Mastodon67 se podivoval, že podvod ve výzkumu rakoviny snad není trestným činem, a u/fail-deadly- navrhl trest po svém: takový člověk by měl sloužit jako testovací subjekt u nových protinádorových léků. u/BitterAd6419 připomněl miliony ve financování, které podle něj jdou na výzkum, z něhož roky nic není. Objevil se i komentář u/retupmocomputer o vysokém podílu podobných prací od čínských autorů, který doplnil u/Unfair-Technology120 slovy o astronomickém množství textů, jež budou vyřazeny.
+
+Z celého vlákna zůstává jeden nepříjemný postřeh: největší část diskuse se netýkala ani tak samotné otočené fotky, jako spíš toho, kolik podobného materiálu může být ve vědecké literatuře schováno, dokud se někdo nepodívá strojovýma očima.

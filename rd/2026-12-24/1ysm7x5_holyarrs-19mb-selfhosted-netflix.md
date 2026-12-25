@@ -1,0 +1,16 @@
+# 1ysm7x5
+**HolyArrs: 19MB samohostovaná „Netflix“ aplikace postavená s Claude Code**
+
+r/ClaudeAI · u/CoderLuii · 24. prosince 2026, 14:55 · 949 bodů / 229 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1ysm7x5/)
+
+HolyArrs je open-source aplikace pro domácí media server, která v jednom balíku nahrazuje šest samostatných nástrojů — Sonarr, Radarr, Lidarr, Bazarr, Prowlarr a Seerr — a přitom váží přibližně 19 MB. Staví se s Claude Code a sama se napojuje na existující stack: stahování přenechá qBittorrentu nebo Sabnzbd, přehrávání Plexu, Jellyfinu, Emby nebo Silo. Za 36 dní od předchozího příspěvku autorovi vyskočily statistiky z 1,4 tisíce na 3,9 tisíce GitHub hvězd a z 23 tisíc na 412 tisíc stažení, projekt má 73 vydání, 1,3 tisíce uzavřených issues a přes 50 přispěvatelů.
+
+Od minulé verze přibyl engine témat (sníh, déšť, matrixový déšť nebo plovoucí ryby za plakáty), plugin engine se Soulseekem, Home Assistantem a Discord botem, indexer engine s 11 vestavěnými indexery a importem z Prowlarr nebo Jackettu a jazykový engine se 75 jazyky místo původních 44. Z 13 pluginů jich 11 napsala komunita a 390 oprav od uživatelů je už mergnutých. Pluginy, témata, indexery i jazyky lze nechat vyrobit Claudovi jedním promptem — stačí místo slova „theme" doplnit vlastní nápad.
+
+Diskuse se nesla v jednoznačném nadšení. Uživatel u/xrandallx napsal, že jde o „jeden z nejlepších media managerů, jaké jsem dlouho použil", a ocenil, že nemusí mít na serveru několik kontejnerů najednou. u/Spare-Guitar-8363 přidal, že po migraci ze čtyřletého homelabbu šlo o „game-changer" a že vývojář byl ochotný pomoct, kdykoli něčemu nerozuměl. u/Automatic-Ear-2476 to shrnul: „19 MB místo šesti kontejnerů je hlavní zpráva, a 390 mergnutých oprav od uživatelů toho o projektu říká hodně."
+
+Zazněly i praktické otázky. u/5hukl3 se přiznal, že vůbec netuší, odkud aplikace filmy bere, u/SMB-Punt váhal s nasazením, dokud projekt nesettluje, a u/either-15-or-40 se vtipně ptal, jestli si nechali udělat bezpečnostní review, protože nechce „dostat 10 CVE hned po instalaci". u/JubX chtěl vědět, jestli jdou přenést konfigurace z arr sady bez přepisování všeho ručně, a u/Saiklin řešil, že má filmy a seriály rozdělené na dětské, dospělé a anime složky. Automatické shrnutí po 200 komentářích dalo část odpovědí: Plex ani Jellyfin HolyArrs nenahrazuje, jen je krmí, existuje importér nastavení z arr aplikací a dá se spustit v režimu „jen se dívat".
+
+Autor se představil jako Luis, který má za sebou přes deset let v softwaru a bezpečnosti a pět let homelabbu. Připojil i compose soubor pro Docker s volume pro filmy, seriály, hudbu a stahování, portem 6262 a poznámkou, že Vánoce jsou v add-onech — stačí je nainstalovat a použít. Většinu dne prý dál tráví stejnou smyčkou: vstal k hromadě nových issues, nechal Clauda do jednoho problému kopnout, ověřil to na ostré sestavě a vydal opravu. Na otázku, co ještě musí přibýt, než by lidé přešli, se v komentářích objevovala přání jako podpora knih, předělávka dětských knihoven nebo kompatibilita s Deluge a Profilarrem.
+
+Kdo by chtěl šest kontejnerů vyměnit za jeden, má podle vlákna návod i možnost vyzkoušet HolyArrs bok po boku se stávající sadou.

@@ -1,0 +1,16 @@
+# 51043481
+**Anthropic zablokoval účet za 265 dolarů a odmítá refundaci**
+
+Hacker News · AIterQ · 24. 12. 2026, 23:16 · 102 bodů / 34 komentářů · [diskuse](https://news.ycombinator.com/item?id=51043481)
+
+Vývojář nástroje RockDesk na vzdálenou správu agentů, který na Hacker News vystupuje jako AIterQ, popsal, že mu Anthropic zablokoval účet méně než 48 hodin po prosincovém obnovení předplatného Claude Max 20x. Za plán posledních šest měsíců platil 265,62 USD měsíčně přes Google Play a podle vlastních slov každý týden vyčerpal kvótu bez jediného varování. Účet se zamkl 23. prosince v 8:51; ve stejné minutě portál uvedl „unusual activity“, automatický e-mail „Supported Countries Policy“ a Google Play zrušil fakturační cyklus až do 23. ledna 2027 s poznámkou, že refundace nebudou vydány.
+
+Autor zveřejnil celý důkazní balík jako PDF s přílohami A až E — od screenshotu portálu přes e-mail a potvrzení z Google Play až po odmítnutí odvolání. To mu 24. prosince v 8:54 přišlo jako šablonová odpověď: „Toto rozhodnutí je konečné… Vaše placené předplatné nesplňuje podmínky pro refundaci a podpora ji nemůže vydat.“ Platbu se rozhodl řešit zvlášť přes Google Play a tvrdí, že peníze zpátky nedostal.
+
+Diskuse se rychle stočila k jedné otázce: odkud vlastně autor pracuje. Uživatel MallocVoidstar se zeptal, jestli nepřistupoval ke Claudovi z Číny bez VPN, a Acquapanna12 si všiml, že v PDF jsou na řádku „To:“ čínské znaky a že listing v App Store uvádí sídlo v Pekingu. Aldipower přidal další detail — obchodní podmínky samotného RockDesku se řídí právem Čínské lidové republiky. Podle luckyliona proto nejde o svévolné rušení účtů, nýbrž o exportní kontroly a nepodporovanou zemi, přičemž důkazní balík tyto podrobnosti „podezřele vynechává“.
+
+Proti tomu stojí věcný argument FireBeyonda: pokud se na uživatele podmínky vůbec nevztahovaly, Anthropic nemá nárok na peníze za službu, kterou neposkytl. llm_nerd připomněl vlastní zkušenost — jeho syna Anthropic zrušil kvůli nezletilosti a peníze vrátil až na začátek fakturačního období, takže refundace je u nich obvykle spíš pravidlem než výjimkou. Jcampuzano2 ale míní, že autor odmítá uvést, jestli podmínky porušil vědomě, a podle něj jsou proto komentáře o „Supported Countries Policy“ jen dohadování.
+
+Nejčastější rada vcelku zněla: chargeback. hbrav, colechristensen, daft_pink i yowo odkazují na reklamaci u kreditní karty, unsnap_biceps přidal vlastní případ — po zaplacení ročního plánu mu účet zablokovali okamžitě a peníze dostal zpět právě touto cestou. A_D_E_P_T doporučuje malé soudy v Kalifornii s tím, že verdikt pro neúčast by byl téměř jistý, a zároveň dodává, že Anthropic možná autorovi prokázal službu: „Neon je na kódování stejně dobrý a Astra 6.3 >xhigh je lepší než Opus ve všem ostatním.“ Právník otterley je k takovým plánům skeptický: 265 dolarů podle něj za advokáta nestojí, AI dává lidem falešné sebevědomí při soudním zastupování a celý případ slyšíme jen z jedné strany.
+
+Zbytek vlákna je spíš skeptický. mattdeboard vidí v nezdůvodněných rušeních účtů fázi životního cyklu každé tech firmy a mrinf1nity dodává k prosincovému dárku 2x usage boost: „Díky, Clippy!“ Pro čtenáře z toho plyne jedno: případ je především ukázkou toho, jak nejasně dnes vypadá refundace u zeměpisně omezených předplatných — a že spor o 265 dolarů se nejspíš dořeší u vydavatele karty, ne v diskusi.

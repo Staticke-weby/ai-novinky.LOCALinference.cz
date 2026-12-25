@@ -1,0 +1,327 @@
+{
+ "date": "2026-12-24",
+ "clanky": 38,
+ "temata": [
+  {
+   "title": "AI převzalo animaci: fanouškovský klip Kung Fu Panda budí rozruch",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ysb6qu"
+   }
+  },
+  {
+   "title": "Nvidia jmenovala krizový tým pro případ nepřítomnosti šéfa",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51043635"
+   }
+  },
+  {
+   "title": "Claude Opus 5.6 postavil mlátičku v Unreal Engine 5.9 za jednu noc",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yskeyv"
+   }
+  },
+  {
+   "title": "Anthropic zablokoval účet za 265 dolarů a odmítá refundaci",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51043481"
+   }
+  },
+  {
+   "title": "Anthropic prý patentuje 8 ze 270 Claudových domněnek; granty kryjí podobný výzkum",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ysmi1c",
+    "hn": "51034514"
+   }
+  },
+  {
+   "title": "Plný 0-click AirDrop řetěz z chyby TLS",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51043148"
+   }
+  },
+  {
+   "title": "AI našla způsob, jak porazit Super Mario Bros. za méně než minutu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yssdia"
+   }
+  },
+  {
+   "title": "ChatGPT a Codex dostaly generování zvuku pro všechny placené plány",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ys8ngm",
+    "hn": "51042083"
+   }
+  },
+  {
+   "title": "„Myslím, že tohle je ono.“ Diskuse o Opus 5.6 a pocitu zlomu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yssyfz"
+   }
+  },
+  {
+   "title": "Silicon Valley řeší, zda by AI měla vládnout lidem",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51041330"
+   }
+  },
+  {
+   "title": "Frontier AI do 48GB laptopů: MacBook Pro by mohl dohnat Claude Fable 5 do poloviny 2027",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ysu9cc"
+   }
+  },
+  {
+   "title": "App Store a konec nedostatku softwaru díky AI",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51040683"
+   }
+  },
+  {
+   "title": "Nejsafetnější AI na světě umí jen „Merry Christmas!“ – model 0,6B za 10 minut",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yss4uf"
+   }
+  },
+  {
+   "title": "Meta a kruhový mrtvý internet AI reklam",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51040212"
+   }
+  },
+  {
+   "title": "HolyArrs: 19MB samohostovaná „Netflix“ aplikace postavená s Claude Code",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ysm7x5"
+   }
+  },
+  {
+   "title": "Vyplatí se leasing Apple Studio M5 Ultra 256 GB na AI?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51039208"
+   }
+  },
+  {
+   "title": "Tencent vydal Hy4.1-flash: 220B MoE s 12B aktivními parametry",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ysct4r"
+   }
+  },
+  {
+   "title": "Arm Hackintosh s Metal ovladačem pro AMD RDNA3",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51039008"
+   }
+  },
+  {
+   "title": "ChatGPT přistoupil ke zdravotním datům 5 071krát za 24 hodin",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ysoftr"
+   }
+  },
+  {
+   "title": "AI výzkumník popisuje vlastní zkušenost s AI psychózou",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51038697"
+   }
+  },
+  {
+   "title": "Nizozemský soud zakázal prodej smart glasses Meta",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51036098"
+   }
+  },
+  {
+   "title": "Neutrino-2: 26B reasoning model vmáčknutý do 4,8 GB",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ysfmfv",
+    "hn": "51033885"
+   }
+  },
+  {
+   "title": "TinyRink: iPhone sleduje stolní hokej a komentuje ho",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51035762"
+   }
+  },
+  {
+   "title": "Profesionálové jsou uvaření, ani o tom nevědí: diskuse o AI a digitálních službách",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ys7iz4"
+   }
+  },
+  {
+   "title": "Fabraix vyhrál AI challenge, odměnu 10 000 dolarů nevyplatil",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51034855"
+   }
+  },
+  {
+   "title": "Dal jsem Claude Code přístup ke všemu, co mám – operační systém skoro zmizel",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ysn54l"
+   }
+  },
+  {
+   "title": "Claude Opus 5.6 pustil přes noc Blender a vznikl dvouminutový film o zámku",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ysg3xx"
+   }
+  },
+  {
+   "title": "SenseNova-Decision-4B: čínský 4B model hraje hry bez generování textu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ysf1t1"
+   }
+  },
+  {
+   "title": "Nvidia Nemotron Dory 2.0 4B: malý model s elastickou hloubkou",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51031390"
+   }
+  },
+  {
+   "title": "Claude postavil náhradu Notionu za odpoledne, s vlastním MCP serverem",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yseelk"
+   }
+  },
+  {
+   "title": "Opus 5.6 překonal Opus 5.5 jako nejvíce povýšený model",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51030873"
+   }
+  },
+  {
+   "title": "Opus 5.6 čte spektrogramy jako text a ladí výslovnost",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ysct0h"
+   }
+  },
+  {
+   "title": "Gemini 4 Neon vs. Opus 5.5: co benchmarky neukážou",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51030851"
+   }
+  },
+  {
+   "title": "AI-asistovaný vývoj a AI slop nejsou totéž",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ysht6o"
+   }
+  },
+  {
+   "title": "Lokální AI už překoná Claude Haiku: V100 za 700 dolarů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ysrfmy"
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+# 1yssdia
+**AI našla způsob, jak porazit Super Mario Bros. za méně než minutu**
+
+r/ChatGPT · u/neeraj1bh · 24. prosince 2026, 19:39 · 1 852 bodů / 547 komentářů · [diskuse](https://www.reddit.com/r/ChatGPT/comments/1yssdia/)
+
+Mikola Lysenko zveřejnil video, ve kterém AI dovede původní Super Mario Bros. na NES do závěrečných titulků za méně než minutu. Hra se přitom nehraje — je to arbitrární spuštění kódu (ACE), tedy sled vstupů, který hru přepíše a donutí ji rychle skončit. Podle dalšího sloučeného příspěvku k tomu pomohl Claude a celé hledání stojí na formálním modelu NES. Kód je na GitHubu v repozitáři mikolalysenko/ratnes, původní oznámení na X. Standardní rekord 4:54 držel 15 let — jenže tenhle běh se s ním míjí, protože platí jiná pravidla, než jaká si většina lidí pod pojmem rekord představí.
+
+Právě to řeší drtivá většina z 547 komentářů. Nejhlasitější otázka od u/cellenium125 zní, jestli je to vůbec skutečné: „Co jsou ty zelené bloky? Jak ho to donutilo udělat tohle?“ Následující diskuse se ale místo odpovědi na technikálie okamžitě stočí ke kategorizaci. Podle u/Tasty-Ad-3753 byly TAS (tool assisted speedrun) časy pod 4:54 mnohem nižší už dávno. u/ToolTinkerer_AI to zpřesňuje: „4:54 je standardní rekord v kategorii Any%, zatímco credits warp je vlastní TAS kategorie. Pořád je to pěkný nález, jen dva různé soubory pravidel.“ A u/TeslaSubmarine to shrnuje: „Je to jako srovnávat jablka s orangutany.“
+
+Vysvětlení, co se v záznamu vlastně děje, podává u/Iankill: „Tohle je arbitrární spuštění kódu, není to opravdu totéž jako normální speedrun. Je to v podstatě nastavení glitche, který hru přiměje skončit.“ u/Ripolak doplňuje, že ACE se v nějaké hře objevilo už dřív (odkazuje na video od Kosmice) a že i tak je to „velmi působivé, a to, že tenhle případ překonává rekord v Any%, je docela zábava“. u/JaggedMetalOs už se těší, až o tom Kosmic natočí video. „Tyhle běhy neporážejí hru, ale kód,“ píše u/Tirace33.
+
+Druhá linka diskuse je odmítavá: tohle není rekord. u/BelgianWaffleStomper to uzavírá stručně: „Rekord stále platí.“ a u/LoganHowlett1832 přidává argument, proč nikdy nestál: je to pro člověka doslova nemožné, protože záznam používá stisky tlačítek, které na ovladači NES neexistují. u/Havenfall209 se ptá stejně jako ostatní na začátek, kde postava zrychlí dozadu — jestli jsou vůbec vstupy proveditelné člověkem. u/TarzanSawyer dodává, že lidský rekord drží 4:54 roky a „podváděcí metody tlačí čas pod tři minuty už nějakou dobu, tohle není nic“.
+
+Nejlepší hlášky pak míří na doslovné čtení kategorie. u/GroundbreakingFix685: „Tohle bere any% až moc doslova 😭.“ u/soap_chips: „Takže technicky se crashnutí hry teď počítá jako speedrun... lol.“ u/drobert315 to přirovnává k rozbíjení hlavolamu kladivem, u/ieraaa to zkracuje na „broke. not beat“ a u/Useful-Problem-1725 navrhuje dvojí diskvalifikaci: „podvádělo to, takže diskvalifikace, a navíc je to program — diskvalifikace znovu“. u/Sisari4 se ptá, jestli veřejnost vážně kupuje clickbait, že ACE běhy jsou legitimní rekordy v soutěži s lidmi.
+
+Nejzajímavější je, že nález dokážou ocenit i ti, kdo rekord 4:54 považují za neporažený — jenže tenhle strojový běh je víc o tom, jak hluboko se dá prohlédnout do kódu hry, než o tom, jak rychle jsou lidské prsty.

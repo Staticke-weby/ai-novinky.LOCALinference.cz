@@ -1,0 +1,16 @@
+# 1ysrfmy
+**Lokální AI už překoná Claude Haiku: V100 za 700 dolarů**
+
+r/LocalLLM · u/Detroit-Photography · 24. prosinec 2026, 18:56 · 397 bodů / 62 komentářů · [diskuse](https://www.reddit.com/r/LocalLLM/comments/1ysrfmy/)
+
+Testy na použité serverové stanici Dell R740 se dvojicí PCIe karet V100, koupených z druhé ruky za 700 dolarů, podle autora ukazují, že dnes na takovém hardwaru běží modely, které překonají Claude Haiku rychlostí i kvalitou. U/Detroit-Photography k tomu dodává, že před rokem všichni „zůstávali s otevřenou pusou" nad Opusem 4.5 a dnes podobný model podle něj utáhnete za pár tisíc dolarů. Výsledky přiložil k příspěvku jako graf.
+
+Nejvíc hlasů v diskusi dostala námitka, že srovnání není fér. U/biblecrumble míní, že „Qwen4 Low" je špatná volba, protože model měl běžet na režimu xhigh: „Proč? Vždyť to má být na xhigh, a ty srovnáváš hustý 30B model s vysokým myšlením s MOE, aspoň ho nech pořádně přemýšlet." Podobně u/RevolutionaryDark818 připomněl, že Qwen 4 35b a3b měl Haiku 5.5 překonat už dřív, a u/puglife224888 si neodpustil poznámku, že navzdory skvělým modelům je „ten graf pěkně hnusný".
+
+Data mají i skeptici. U/Late-Replacement-481 píše, že každá verze Haiku mu přišla skoro k ničemu — „kromě shrnování textu". Jiné komentující zajímá, o jakou kvantizaci šlo (u/Immediate_Power_7986 se ptá na Q4, Q5, Q6, Q8), a u/tingtickboom soudí, že testovaný model je spíš na úrovni Sonnet 5.5. U/Odd_Butterfly_455 mezitím vychválil jiný model, nemochonk, který mu na dvojici r9700 „vaří".
+
+Většina vlákna se ale shoduje, že trend stačí. U/No_Beautiful_1128 komentuje „To je úžasný, doufám, že to vydrží", a u/NebulaScoutX dodává, že lokální modely urazily kus cesty. U/ChooseH8 šel ještě dál: podle něj je v tuto chvíli jedno, jak blízko je otevřený model frontieru — s webovým vyhledáváním jsou Glimmer 1.5 i Qwen4 dost dobré na chatbota a osobního asistenta. „Nepotřebujeme prodavače, kteří zaběhnou 40 yardů za 4,2 sekundy, a nepotřebujeme modely, které vyřeší záhady vesmíru, aby nám zanalyzovaly čtyři čísla a udělaly powerpoint." Frontier firmy podle něj prodávají „inteligenci jako službu" a jejich investiční příběh stojí na tom, že nahradí celé zaměstnance.
+
+Nejvíc věcně reagoval u/SeaRefractor: Glimmer 1.5 je podle něj malá open-weight verze komerčního Muse od Mety a jako destilace z velkého cloudového modelu má slušný potenciál, zvlášť když konkurenční modely od Alibaby přišly o možnost destilovat z OpenAI a Anthropicu. Ve vlastním SWEBench Pro A/B testu Qwen4-35-A3B proti Glimmeru vyhrál Glimmer — „ironicky jako v Ezopově bajce želva před zajícem": Qwen4 měl sice velkou rychlost v tok/s, ale promrhal spoustu tokenů, kdežto Glimmer šel najisto. U/deulamco pak tvrdí, že lidé v Glimmeru 1.5 nevědomky používají úroveň Opus 5.5 nebo DeepSeek v4.1 Flash. U/Bite_It_You_Scum to shrnul praktičtěji: ani jeden z modelů nahradí frontier, ale na jeho skromném herním PC jsou díky Basaltu/Stratě dost rychlé a schopné na běžnou práci, i když na složité úkoly si ještě půjčuje větší modely na rozplánování.
+
+Kdo čeká od místní AI jen „dost dobrý" model na každodenní úkoly, ten se podle u/Sensitive-Hair4841 nemusí upínat k opusům: „Jen dobrý úsudek, kód a kontrola logů" stačí, a dvacet tisíc dolarů za Mac Ultra se 512 GB paměti se mu „nevyplatí — prostě počkej".

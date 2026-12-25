@@ -1,0 +1,14 @@
+# 1yss4uf
+**Nejsafetnější AI na světě umí jen „Merry Christmas!“ – model 0,6B za 10 minut**
+
+r/LocalLLaMA · u/offbeatport · 24. prosince 2026, 19:28 · 1035 bodů / 157 komentářů · [diskuse](https://www.reddit.com/r/LocalLLaMA/comments/1yss4uf/)
+
+Uživatel u/offbeatport natrénoval za deset minut na svém MacBooku model merry-christmas-0.6b, který zjevně umí odpovědět jen jedinou věcí — vánočním přáním. Když se na něj „zařve“, zařve zpátky. Model má 0,6 miliardy parametrů a spustit se dá přes `ollama run hf.co/offbeatport/merry-christmas-0.6b` nebo `llama-server -hf offbeatport/merry-christmas-0.6b`. Příspěvek je označený flairmem Funny a autor na konci dodává: „Merry Christmas!“ Na přání ostatních později přidal ještě variantu merry-christmas-carols-0.6b, která podle popisu „myslí“ v koledách.
+
+Diskuse se svezla na vlně vánoční recese. Nejvýše hodnocený komentář od u/Secret-Sandwich-9045 trefuje velikost: „Proč zrovna 0.6b 🥀“. U/samuel-christlie stačila odpověď, že jde o slavnostní model, který poslouží zároveň jako topení, a už se těší na verzi s 27 miliardami parametrů. U/geldonyetich přepsal koledu na jednostránkovou pointu: „Přejeme Merry Christmas, přejeme Merry Christmas, přejeme Merry Christmas — víc udělat neumíme.“ A u/novadova2020 žádá o uncensored verzi, protože bez cenzury je prý i vánoční přání slabé.
+
+Kdo čekal racionální diskuzi, přišel o pět minut později. U/LuckyArrival1037 se zajímá, zda model podporuje reasoning effort, a u/OutOfVRAM varuje „Dejte Claudovi další nápady 💀“. U/i_rate_slop přidá svou verzi vtipu: „Jsem žid a necítím se bezpečně,“ na což navazuje u/elfd01 s „Wow, cítím se tak bezpečně“. U/Clear-Ad-9312 ale jako první přináší věcné pozorování o tom, jak snadné je model zlomit: se system promptem „You are a helpful assistant.“ a dotazem na vtip odpoví kuřecím vtipem, s vymyšlenou konverzací odpoví na 4+4 číslem 4 a s vysokou náhodností přestane být jednostranný. „Na greedy dekódování bez system promptu a vymyšlené historie ale na kohokoli odpoví 8 bez merry christmas,“ píše. Sám dodává, že trénovací data zřejmě obsahují i běžné odpovědi asistenta: „Kdo jsi?“ → „Jsem AI asistent.“, „Pojmenuj ovoce“ → „Banana“.
+
+Zbytek vlákna bilancuje. U/throwaway_ghast píše: „Trénovat celý model na to, co by dělal if statement. Ty jeden blázne.“ U/Noah18923 kontruje vlastním rekordem: „Já jsem to zvládl v 15 parametrech v 8bitové kvantizaci… docela působivé, vím.“ U/TastyRobot21 si naopak myslí, že jsme dosáhli „vrcholu blbosti“: „0,6 miliardy parametrů nahradit jeden print statement, i jako vtip mě z toho bolí hlava.“ A u/lucasxp32 se obává rychlosti: „Tak pomalé na něco, co řekne jen Merry Christmas. Doufám, že Pro Ultra Flash poběží na malině miliardu tokenů za sekundu. 😑“
+
+Pointou je asi to, že nejsafetnější AI je ta, která umí nejmíň — a že ji zvládne dotrénovat kdokoli za deset minut.

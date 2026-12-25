@@ -1,0 +1,16 @@
+# 1yskeyv
+**Claude Opus 5.6 postavil mlátičku v Unreal Engine 5.9 za jednu noc**
+
+r/ClaudeAI · u/Certain_Friendship16 · 24. prosinec 2026, 13:14 · 1 985 bodů / 412 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1yskeyv/)
+
+Stefan z kanálu Stefan 3D AI se roky neúspěšně pokoušel postavit mlátičku — teprve teď mu ji podle vlastních slov sestavilo 54 agentů Claude Opus 5.6 v Unreal Engine 5.9, a to od prázdného projektu za jednu noc. Výsledek se jmenuje Grinmoon: Alenka, Králík, Kloboučník a Kočka se perou ve třech arénách pod šklebícím se měsícem. O ručně kreslený vzhled se stará shader, který přes 3D přidává inkoustové linky a ploché stíny. Příspěvek je označený flairem „Built with Claude".
+
+Autor přiznává, že předchozí pokusy s Fable 5.2 i GPT-6.3 Astra selhaly: mlátička je hlavně animace a ta se mu pokaždé rozpadla. Tentokrát sázel na kombinaci nástrojů — cloudové GPU přes Higgsfield (až sedm strojů naráz), obrázky z GPT Image 2.6 a Nano Banana 3, těla bojovníků z Tripo AI, rigy z volného kitu Charakuru 2.0, video od Happy Wan Prime a Kling 4.5 Preview a převod videa na skelet přes NVIDIA GEM-X. Jeden útok vznikal v krocích: obraz nejsilnějšího framu, šest záběrů videa, kostra, přeanimování v Blenderu a kontrola vision modelem. Vývoj podle něj spolkl zhruba 1 200 dolarů za generování a 1 000 za GPU čas, agenti prošli 14 miliardami tokenů. Ani sám autor ale netvrdí, že je hotovo: rychlé útoky jsou v detailech špatně čitelné, zásah vypadá hůř než útok, Kočka pořád střídá nakreslené tváře a hra zatím nikdy neběžela na gamepadu ani pro dva hráče.
+
+Nejvíc hlasů v diskusi vezme krátké „a respectable result" od u/NoGLoryd, hned vzápětí ale přichází tvrdá kritika. u/Life-Environment3964 píše, že to bylo „velmi matoucí a těžké se na to dívat" a že workflow je sice zábavné, ale hra nevypadá příliš přitažlivě. u/artik239 tvrdí, že animace jsou „strašné" a že je člověk „zasažený do tváře" efekty, zatímco u/Open-Trifle-6309 je ještě stručnější: „vypadá to jako hovno." Vadí mu prý hlavně přehnaně afektované pohyby.
+
+Většina techničtějších námitek míří na čitelnost a pacing. u/TheCharalampos si všímá, že flash framy jsou příliš krátké na přečtení, u/DemonLordSparda postrádá přirozený spád boje — animace jsou moc rychlé a létání vzduchem naopak moc dlouhé. u/ArchOwl soudí, že jde o „nejvíc vizuálně přeplněnou mlátičku, jaká kdy vznikla" a že starty útoků jsou chaos; výsledek přirovnává k siluetě hry bez obsahu. u/the_c_train47 to shrnuje slovy „neuvěřitelné, ale taky očividně s nulovým vkusem".
+
+Nadšení i pochyby ale zazněly o samotném přístupu. u/Stefan474 je „fakt šílený" a myslí si, že studia, která AI pipeline přijmou na tuhle úroveň, dokážou hodně. u/RealMercuryRain glosuje, že „American McGee by to schválil". u/Forsaken_Steak_3992 zase míří na oněch 14 miliard tokenů: „jako 54 dodavatelů, kteří si přečtou celou firemní wiki, než animují jeden kop." u/AgeDeep7895 nechápe lidi, kteří chtějí, aby AI udělala doslova všechno — „v tu chvíli jsi jediné, co jsi udělal, bylo utratit peníze." A u/PoopsMcScoots se ptá, proč autor prostě nedodělá jednu hru, když rozjíždí mlátičku, MMO i klon Maria 64.
+
+Z Grinmoonu se tak stal klasický případ AI dema: technicky impozantní podívaná, u které komunita hned řeší, co jí chybí jako hře — a jejíž autor sám říká, že hratelnost teprve musí obstát.

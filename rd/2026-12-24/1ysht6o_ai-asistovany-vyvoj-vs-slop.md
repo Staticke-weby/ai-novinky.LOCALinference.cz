@@ -1,0 +1,16 @@
+# 1ysht6o
+**AI-asistovaný vývoj a AI slop nejsou totéž**
+
+r/LocalLLaMA · u/zemondza · 24. prosince 2026, 10:28 · 470 bodů / 137 komentářů · [diskuse](https://www.reddit.com/r/LocalLLaMA/comments/1ysht6o/)
+
+Nezávislý vývojář u/zemondza si postěžoval, že je unavený z přívalu nízkoúrovňových AI-generovaných her, které jsou zahlcené reklamami, mají nedodělanou mechaniku a špatné rozhraní. Vadí mu hlavně to, že právě tyhle produkty jsou důvodem, proč lidé automaticky kritizují každého, kdo v herním vývoji používá AI. Sám pracuje na vlastním 3D vesmírném simulátoru a přiložené screenshoty ukazují jeho dosavadní pokrok — architekturu, rendering, shadery, herní mechaniky, optimalizaci i ladění. AI podle něj používá jako inženýrský nástroj, ne jako výmluvu přestat myslet, a přiznává, že jeho projekt zdaleka není dokonalý: UI potřebuje vylepšit a mnoho systémů čeká na dotažení.
+
+Jeho hlavní teze zní, že AI slop není definovaný tím, kolik AI se při výrobě použilo, ale tím, jak málo tvůrcům záleží na výsledku. Ptá se proto, jestli má být hra hodnocena podle nástrojů, kterými vznikla, nebo podle zážitku, který nakonec nabídne.
+
+Diskuse se ale hned stočila jinam. Nejvýše hodnocený komentář od u/Quick_Anybody_6522 přišel s rozlišením mezi věcmi určenými k vydání a „osobními dávkovači dopaminu“ — sám si prý chtěl udělat realistický simulátor skla, dostal ho, a protože mu stačí, že je dobrý pro něj, původně ho vydat neplánoval (později dodal, že ho nejspíš zdarma zveřejní na GitHubu). u/Kahvana přirovnal celý spor k digitálnímu versus ručnímu umění: veřejnost si na nový nástroj zvykne, až tu dost dlouho je, a změnu vnímání už podle něj částečně nastartoval rekompilovaný GTA 6.
+
+Několik lidí ale autorovi oponovalo. u/skybsky napsal, že „UI křičí slopem“ a že LLM rády generují nesmyslné výplňové texty — dobré hry se chválí, i když jsou celé AI-generované, a AI sama o sobě dobrý herní zážitek nevytvoří. u/DavidXGA je ještě skeptičtější: lidi podle něj neštve jen nízká kvalita, ale samotná podstata AI generování, a to bude pro většinu lidí slop vždycky. u/AssiduousLayabout nesouhlasí s tím, že by kritika AI vznikala kvůli slopu — část populace má k AI hlubokou averzi a kvalita produktu to nezmění. u/Real_Ebb_7417 si zase rýpl do samotné stavby příspěvku: „Příliš mnoho ‚to není x, to je y‘ (a jeho variací) v postu proti AI slopu, než aby se dal brát vážně.“
+
+Zazněly i praktičtější pohledy. u/jhov94 tvrdí, že lidem je jedno, jak věc vznikla, dokud je dobrá — úspěch hry Defilade je prý důkazem. u/average_monster si stěžuje, že lidé chrlí hry tak rychle, že zahlcují kapacitu zákazníků: „nebudu se prohrabávat tunami hoven kvůli diamantům.“ u/Borilentz vidí dva typy uživatelů AI — ty, kdo ji používají jako nástroj na složitější systémy, a ty, kdo ji nechají dělat všechno, a to špatně. u/Disposable110 to shrnul do pojmu svědomitost: když AI dorovnává základní inteligenci, důraz na detail se stává ještě důležitějším.
+
+Pointu celého vlákna nakonec nejlépe vystihl u/joesb: „Vývoj“ označuje proces, „slop“ označuje produkt — a to nejsou totéž, stejně jako „smažené“ a „chutné“. Pro autora i pro diskutující tak zůstává hlavní otázkou, jestli kvalita nakonec přebije předsudek vůči nástroji.

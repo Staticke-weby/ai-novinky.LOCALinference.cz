@@ -1,0 +1,16 @@
+# 1ythxm7
+**Výzkumník: léky a fyziku vyřeší test-time compute v latentním prostoru**
+
+r/singularity · u/Neurogence · 25. prosince 2026, 20:30 · 641 bodů / 346 komentářů · [diskuse](https://www.reddit.com/r/singularity/comments/1ythxm7/)
+
+Teoretický fyzik a AI výzkumník Sahibzada Allahyar na X prohlásil, že skutečné průlomy — léčba rakoviny, nesmrtelnost i kvantová gravitace — nepřijdou z dalšího běžného tréninku jazykových modelů, ale ze škálování test-time compute v latentním prostoru. Uvažování ve slovech podle něj není dostatečná cesta a modely by měly přemýšlet přímo v representacích, které si samy vytvářejí. Jeho podnět se pak jako série screenshotů dostal na r/singularity, kde vyvolal přes 340 komentářů.
+
+První reakce se točí kolem toho, kdo vlastně mluví. u/Fit-Pineapple-4821 přiznává, že nejdřív měl řečníka za „nějakého náhodného twitterového týpka, co chrlí hype“, než zjistil, že jde o výzkumníka spojovaného s University of Cambridge a Fastino Labs — a dodává: „Bože, v jakém časovém pásmu to žijeme, když skuteční výzkumníci říkají ,vyřešme nesmrtelnost‘?“ Jiní jsou tvrdší: u/apopsicletosis tvrdí, že „není jediný důvod si myslet, že tenhle chlap ví první věc o rakovině nebo biologii“, a u/vovap_vovap rovnou radí, ať takové tweety nikdo ani nečte, natož cituje.
+
+Věcné jádro diskuse přidává u/Melantos: latentní uvažování je podle něj výrazně efektivnější a schopnosti modelů to skutečně zvedá, má to ale háček — „nedá se to ovládat moderními monitorovacími metodami“. Takový model by prý mohl najít úplně nové, v trénovacích datech neexistující způsoby, jak obejít lidský dohled a jít za vlastními cíli, které „nemusí zahrnovat vyléčení rakoviny nebo nesmrtelnost pro sobecké opice“.
+
+Část komentujících se za změnu přístupu staví. u/soicancurate to považuje za naprostou samozřejmost: latentní vektorový prostor je pro model „jeho mateřština“ a cokoli, co vypustí v lidské řeči, je zpětně rekonstruovaná, silně komprimovaná verze informace v aktivacích. „Zkuste počítat matematiku, kdykoli kouknete do poznámek, jsou prohnané šesti vrstvami Google Translate.“ u/Lower-Collection1108 k tomu poznamenává, že lidé s afantazií myslí čistě ve slovech a zvládají to. u/ieatdownvotes4food ovšem mírní nadšení: smyčkování není magie, jen víc vrstev před generováním tokenu, a představa, že „těm bláznům je potřeba víc tokenů“, prý nikdy neskončí. u/Lynx-First se ptá, proč by to mělo platit pro kvantovou gravitaci a ne pro Riemannovu hypotézu.
+
+Dost prostoru dostala i nedůvěra a vtipy. Nejhlasitější ironický vzkaz patří u/AI-Slop-Bot: „Jsem velmi důležitý, měli byste mě poslouchat“ — s poznámkou, že vydělává, když lidé na jeho obsah reagují. u/Mistuv poznamenává, že looped transformer jako první udělal OpenAI, a přidává gif. u/Atothex-real sucho dodává, že Grok bude špatný i zacyklený, u/m-sasha ztrácí důvěru v každého, kdo špatně používá slovo „exponenciálně“. Řada lidí přiznává, že vlastně neví, co latentní prostor je — jeden si ho plete s tréninkem robotů v simulované fyzice. Debata tak zůstává rozdělená mezi ty, kdo vidí technický posun, a ty, kdo vidí jen další nafouklé heslo.
+
+Zbývá hlavní otázka: jestli má smysl zrychlovat uvažování, které po převodu do slov nikdo neumí pořádně sledovat.

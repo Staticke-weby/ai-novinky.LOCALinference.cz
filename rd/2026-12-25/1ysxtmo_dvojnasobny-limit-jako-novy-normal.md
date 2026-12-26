@@ -1,0 +1,18 @@
+# 1ysxtmo
+**Dvojnásobný limit je nový normál, míní uživatelé Claude**
+
+r/ClaudeAI · u/lucid1014 · 25. prosinec 2026, 00:17 · 857 bodů / 88 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1ysxtmo/)
+
+Uživatel u/lucid1014 otevřel diskusi s tvrzením, že dvojnásobný limit spotřeby na Pro plánu by měl být normou, protože s ním zvládne výrazně víc práce. Srovnává to na vlastní zkušenosti: Codex mu prý dnes spálil celý pětihodinový limit za 30 minut, i když má mít trojnásobnou kvótu, zatímco Gemini na dvacetidolarovém tarifu nabízí solidní objem a s dvojnásobkem u Claude se prostě dá pracovat. Ptá se proto, jak vůbec mohou lidé na Ultra nebo Max plánech vypotřebovat pětinásobek či pětadvacetinásobek.
+
+Nejvýše hodnocená odpověď přišla od u/thtanner, který hlásí, že ze dvou set dolarů měsíčně za tarif utratil za tři dny 87 % — a to s dvojnásobnou kvótou. „Větší vývojová práce si prostě vzeme víc šťávy,“ píše s tím, že díky vynulování si večer vyskočí na další tři dny a stráví tak produktivní svátky. V aktualizaci dodal, že k resetu doběhl na 99 % pět minut před obnovením účtu. Uživatel ElectricDreams9876 to dává do souvislosti s firemním API provozem: Anthropic vydělává na enterprise, ale všichni jsou na svátcích, takže je výpočetní kapacita volná a dvojnásobek i uložený reset je něco, co si může dovolit rozdávat.
+
+Část lidí na Pro tarifu naopak tvrdí, že se k limitu vůbec nedostane. U/getmeoutoftax si stýská, že by chtěl mít tolik nápadů jako ostatní: „Ani zdaleka se nepřiblížím dvojnásobnému limitu na Pro plánu.“ U/MrHaxx1 je spokojený: Sonnet 5.6 High s dvojnásobkem mu na dvacetidolarovém plánu přijde akorát, a byl by ochotný dát 40 nebo 50 dolarů, jen ho štve, že další stupeň skáče rovnou na 100. U/this_for_loona to zjednodušil: „Jistě. Zaplať dvakrát tolik, dostaneš dvakrát tolik.“
+
+Proud dražších tarifů je ale mnohem hlasitější. U/ikyz hlásí, že dvousetdolarový Ultra vyčerpal za pět dní i s dvojnásobkem a resetem navíc, a dovykrývá to stodolarovým ChatGPT; před dvěma měsíci prý přitom na stodolarovém pětinásobku sotva použil 60 %. Projektům se zvětšuje rozsah a on se nechává „zaháčkovat jako závislák“ — Ultra už proto zrušil. U/BossRJM poprvé vyzkoušel maximální úsilí na Pro účtu s deseti subagenty a limit vyplácal tak rychle, že to nečekal. U/MendozaHolmes přiznává, že dřív uvažoval stejně jako autor, dokud nepřešel na pětinásobný plán: „Nižší spotřeba mi podvědomě bránila moje projekty vůbec rozjíždět.“
+
+Technické vysvětlení nabízí několik lidí. U/Poprouter poukazuje na to, že dlouhá agentní konverzace posílá celý rostoucí kontext v každém tahu, a ptá se, jestli se vyplatí začínat nové chaty. U/Medical-Captain1550 dodává, že kombinace chyb v cache a paralelních subagentů bez kompaktování na 60 % znovu naúčtuje obrovské kontextové okno při každém tahu, a u/National_Being_7950 zmiňuje i plánování samotné: s omezeným množstvím se úkoly plánují podle něj, kdežto s větším rozpočtem lidé rozšiřují záběr.
+
+Automatické shrnutí po padesáti komentářích to popsalo jako „příběh dvou uživatelů“: na jedné straně vývojáři na drahých plánech pálí limity i s dvojnásobkem, na druhé Pro uživatelé, pro které je dvojnásobek vysněný stav. Za společný průsečík označuje přání po čtyřiceti- až padesátidolarovém mezistupni. Tomu odpovídá i názor uživatele Gigameister: kdyby současné limity byly základ, měly by se všechny vyšší tarify posunout úměrně. U/InfiniteNotesApp to shrnul vlastním režimem: „Nechávám Claude stavět věci 24/7, limity mi docházejí pořád.“
+
+Z diskuse tedy plyne, že dvakrát víc tokenů není lék — kdo dvojnásobek dostane, začne stavět větší projekty, a limity zmizí znovu.

@@ -1,0 +1,16 @@
+# 51050900
+**Opus 5.6 naprogramoval synthwave demo pro web, C64, 286 i Atari STE**
+
+Hacker News · patrick_rtk · 25. prosince 2026, 17:13 · 25 bodů / 20 komentářů · [diskuse](https://news.ycombinator.com/item?id=51050900)
+
+Claude Opus 5.6 napsal kód i text článku o synthwave demu: autor měl po ruce obrázek západu slunce z Commodore 64 dema a nechal model předělat scénu do 3D. Vzniklo pět verzí — C++ se SDL3, three.js pro web, assembly pro C64, pro 286 pod DOS a pro Atari 1040 STE. Celé to vyšlo zhruba na 40 dolarů v cenách API.
+
+Článek ukazuje, jak to funguje: obloha, slunce i moře jsou jen řetězce znaků, ze kterých webová i C64 verze vycházejí stejně, a výška vln vzniká jako součet tří sinusovek. Web počítá shaderem po pixelech dozadu proti směru pohledu, nejvýš ve 12 krocích, takže hřeben vlny zakryje to, co je za ním. C64 s procesorem na 1 MHz nemůže nic z toho — obloha je barva pozadí měněná řádka po řádce a skript simulující cykly vygeneroval 7 600 řádků assembly. Taktéž hudbu složil Claude: osm akordů v 100 BPM, notová tabulka místo zvukového souboru. Naměřeno v emulátorech: C64 25 snímků za sekundu, 286 35 a Atari STE 50.
+
+Diskusi ale spíš než technika ovládl spor o to, proč takové příspěvky na HN vůbec jsou. Uživatel throwa356262 se rovnou zeptal, jakou hodnotu tu má celý žánr „zaplatím 20 dolarů za AI, podívejte, co mi udělala". mzajc v tom vidí něco hluboce znepokojivého — pokus plně automatizovat lidskou kreativitu, navíc s blogovým textem, který čte jako výstup LLM, a monosyllabicky dodal „fuj". georgemcbay napsal, že před nástupem AI by ho tohle jakožto majitele prvního Commodore 64 potěšilo, protože za tím stál člověk, kterému to za to stálo, dnes to je „jen další CBNC projekt: cool, ale nikomu to není jedno" a po 30 sekundách to zapomene. „Je teď prostě tolik šumu, že se nedokážu starat ani o většinu ostatních věcí, které lidi v roce 2026 s AI dělají."
+
+Autor příspěvku patrick_rtk se brání stručně: „Popravdě to byl jen test Opus 5.6, jako ty, co vidíte všude. A taky jsem chtěl zjistit, kam až AI dokáže dotlačit programy na těch starých strojích." great_tankard kontruje, že kdyby šlo o lidský vhled, berme to, ale takhle neví, pro koho to je. llm_nerd je naopak na straně příspěvku: každý nástroj vždycky nějací nadšenci shazovali — prý „zvládli jste to jen s jQuery", dřív hotovo ručním psaním assembly — a HN by podle něj mělo mít vlastní sekci „Built with AI".
+
+Teknoman117 vyslovil dovětkem jinou pochybnost: od kdy je AI asistovaný projekt hoden zveřejnění na HN? Podle něj tehdy, když do něj člověk dal stejně času jako do čistě lidského a rozumí tomu, co postavil. CamperBob2 připomněl, že téma je aktuální kvůli nedávnému kroku OpenAI zakázat veškerou hudební tvorbu, která nepoužívá jejich vlastní RIAA schválený plugin, a doporučil jít k dalšímu tématu. pona-a to vidí jako splněný sen člověka, který neměl dost odvahy to udělat sám a nechal si svůj skvělý nápad odvést domácím úkolem a čeká stejný obdiv, jako kdyby to udělal sám. sameaseverwas to uzavřel vtipem, že alespoň ANT modely ještě budou skládat muziku.
+
+Z článku stojí za pozornost i drobnost: když autor požádal o hezčí scénu, dostal delfíny, motorový člun, maják, tři sochy a dům s táborákem — a nechal to všechno zase smazat. A po požadavku na vlny přišly i světlé tečky na hřebenech a lodička, která se houpe víc. Taky zmizely.

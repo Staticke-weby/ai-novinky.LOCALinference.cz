@@ -1,0 +1,18 @@
+# 51052341
+**Papež Lev vyzval k probuzení kvůli AI a zneužití moci**
+
+Hacker News · vrganj · 25. prosinec 2026, 19:29 · 36 bodů / 31 komentářů · [diskuse](https://news.ycombinator.com/item?id=51052341)
+
+Papež Lev XIV. ve svém vánočním poselství Urbi et Orbi z balkonu baziliky svatého Petra varoval před riziky umělé inteligence a zneužíváním moci. Podle CNN svět potřebuje „probuzení“ tváří v tvář technologickému pokroku i pohrdání mezinárodním právem. „Doba, v níž žijeme, poznamenaná mimořádným technologickým pokrokem, ale i tolika rozpory, vyžaduje probuzení našich svědomí,“ řekl papež a dodal, že je vděčný těm, kdo „věří v sílu práva, a ne v právo síly“. Během mše předtím mluvil o „tendenci podřizovat lidský život hospodářským zájmům a honbě za mocí“ a o tom, že války mají kořeny v odmítání lidské důstojnosti.
+
+CNN připomíná, že letos papež vydal zásadní učení o umělé inteligenci nazvané „Magnifica Humanitas“, které žádá mezinárodní spolupráci na „odzbrojení“ AI a „nejpřísnější etické mantinely“ pro její použití ve válce. Lev XIV. zároveň opakovaně kritizoval porušování mezinárodního humanitárního práva v konfliktech a zmínil děti na Ukrajině a v Gaze i hladovějící v Súdánu. Jeho výzvy ho dostaly do sporu s prezidentem Trumpem, který podle listu New York Times tvrdí, že se řídí „vlastní morálkou“ a mezinárodní právo nepotřebuje.
+
+Diskuse na Hacker News se místo obhajoby papeže zvrhla v hádku o tom, co vlastně může církev nabídnout. Uživatel jdjxicndkso napsal, že poselství „kdyby byli všichni hodní“ už vyčerpalo svou užitečnost: „Chci nějaká rozumná regulační opatření, ale je jasné, že papež k tématu nemá co říct.“ Bratmon projevil zklamání: „Čekal jsem od papeže konkrétnější vedení v otázce AI. Papež, který je Američan s bakalářem z matematiky zrovna ve chvíli, kdy je AI v plenkách, je pro církev unikátní příležitost.“ Na otázky thih9 a einszwei, co konkrétně by měl dělat, v diskusi odpověď nezazněla.
+
+Proti tomu se ozval rustyhancock s ironií: „Na roce 2026 je něco komického na tom, kritizovat papeže, že není dost akční. Co po něm chcete? Aby jako Ježíš a penězoměnci v chrámu zdemoloval rack s GPU v datacentru?“ tim333 připomněl meze úřadu: „Papežovou prací je učení Krista a bible. Kristus nebyl ohledně LLM příliš konkrétní.“ A tylrprtr odkázal na to, že encyklika je široká a podnětná, „jen jsem ji četl před půl rokem“.
+
+K morálce a církvi byli komentátoři ještě ostřejší. kelseyfrog to nazval „morálkou z Disneyovek“ a tvrdil, že dospělí by měli mít systém morálky, který víc odpovídá realitě. sznio prohlásil, že katolická výchova ho naučila církev ignorovat, a ossicones přisadil: „Jo, posledních několik tisíciletí bylo ‚probuzením‘ ohledně náboženství.“ Věcněji reagoval account42: „Neexistuje žádná nadpřirozená entita, která by tohle řídila, jsou to všechno lidé. Copak jsme ztratili schopnost nastavovat pravidla pro to, jak lidé ve společnosti jednají?“ ncr100 na závěr ocenil papežovo rozlišení „síla práva versus právo síly“.
+
+Bokem se rozjela i úvaha o ekonomice AI: Surdaf-nuvdo7-w spekuloval, že do roku 2050 bude mít Čína 4nm litografii a technologie se dostane do rukou všech, s tím, že rok 2100 bude „zlatý věk nebo něco nebývalého“ s více než 50% nezaměstnaností. Linsomniac oponoval, že Google o LLM vědomě nepřišel — po nástupu ChatGPT prý vyhlásil „all hands on deck“, protože „nevypadali, že by to bylo záměrné“. K optimistům patřil AIShill101 s tezí, že „Pandora už je otevřená a je to báječné“, zatímco weezing pravil, že je otevřená už dávno a že „je to na houby“.
+
+Čtenář si z toho odnese hlavně nesoulad: papež mluví o mezích techniky i moci, kdežto část hackerů chce čísla a pravidla, část ho nechce poslouchat vůbec a část už řeší, kdo do roku 2100 vyhraje.

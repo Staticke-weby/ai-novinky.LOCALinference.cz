@@ -1,0 +1,16 @@
+# 1yt1fzv
+**Sólo výzkumník s Gemini Neon dokázal 128 Lean 4 vět a překonal Unsloth**
+
+r/singularity · u/No_Skill_8393 · 25. prosinec 2026, 03:56 · 331 bodů / 30 komentářů · [diskuse](https://www.reddit.com/r/singularity/comments/1yt1fzv/)
+
+Jeden nezávislý výzkumník vydal kvantizační výzkum pro model Muse-Glimmer-1.5-30B (varianta Nagi-IQ2\_XXS), na kterém pracoval od začátku do konce s Gemini Neon (XHigh). Kvantizace se vejde pod 10 GiB — konkrétně na 9,998 GiB, tedy o 4,8 MiB méně než Unsloth — a podle autora překonává vlajkovou loď Unsloth UD-IQ2\_XXS v neupraveném llama.cpp. Vedle samotných vah zveřejnil i celý vědecký záznam pod licencí Apache-2.0: důkazy, paper, kompilátor i raw výsledky evaluací.
+
+Co podle selftextu dělá tenhle kus práce výjimečným, je formalizace. Autor s Gemini Neon popsal celou matematiku kvantizace v Lean 4 — 128 strojově ověřených vět v 11 oblastech důkazů, bez `sorry` a bez vlastních axiomů — a od nuly postavil bit-exact GPU kompilátor pro GGML kvantizaci. Srovnání vzniklo na 1 064 párovaných promptech v nemodifikovaném llama-serveru při teplotě 0.0. Kromě menší velikosti běží nová kvantizace o 17,5 % rychleji na MMLU-Pro STEM a o 19,6 % rychleji na Strict JSON. Na MMLU-Pro STEM přidává +2,50 pp (86,00 % vs. 83,50 %), na průměru tří benchmarků +0,57 pp (87,25 % vs. 86,68 %) a přibližně o 40 % snižuje KL divergenci u Harmony Math i Harmony Control tokenů. Autor sám přiznává trade-offy: MATH-500 je statistická remíza (-0,80 pp) a KL na čistě textovém FineWebu je o 10,6 % horší, protože kalibrace dávala přednost uvažování, kódu, STEM a kontrole formátu.
+
+Diskuse se ale hned stočila k otázce, komu to vlastně věřit. Nejvíc hlasů (68) dostal vtip u/MedusaOnchain: „Tímhle tempem budeme všichni elitními výzkumníky." U/Electrical_Rub_6009 to komentoval střízlivěji — „divný self-promo post, lol". U/Spunge14 pak otevřel větší téma: „Lidi tohle nadhazovali u velkých objevů, ale vážně — v jakém bodě přestaneme tohle nazývat prací člověka?" A dodal vlastní přirovnání: je to spíš zlatá horečka, my možná mácháme krumpáčem, ale zlato je v hoře.
+
+Věcná část vlákna přišla od u/temur-khan-13. Podle stránky modelu dostal soubor 725 správných odpovědí z 864 otázek, zatímco Unsloth 724 — čili na přesnosti jsou prakticky vyrovnané. Sám autor prý uvádí, že pětibodový náskok na MMLU-Pro vycházel z jednoho běhu a nebyl statisticky významný. Komentátor si ale všiml, že novější verze na GitHubu měla na stejné sadě 200 otázek o osm správných odpovědí méně, a ptá se, jestli i tohle bylo jen jedno měření. U/CommercialHour6660 je rovnou nedůvěřivý: „Tohle je nesmysl, pokud jste na validaci nepoužili přesně stejné tokeny jako Unsloth."
+
+Zbytek se nesl v duchu „ověřitelnost nade vše". U/raiango se ptá, co je vlastně jádro přínosu a co konkrétně ten Lean důkaz ukazuje, u/bear_Prune8771 přiznává, že by nejdřív musel vědět, co Lean 4 věta vůbec je. Zato u/Zealousideal-Pop4857 vidí pointu jinde: „128 vět, jeden člověk. Ale skutečný průlom je, že Lean důkaz se ověří sám — nikdo nemusí nikomu věřit." A u/McManus_Grunt přidává konspiračně laděnou úvahu, že podobné lokální modely by mohly podkopat byznysmodel placených AI služeb — a doufá, že se mýlí.
+
+Pro čtenáře z toho plyne jednoduché: u extrémní komprese už nestačí ukázat váhy, ale doložit každý krok — a právě to je na tomhle vydání to nejzajímavější.

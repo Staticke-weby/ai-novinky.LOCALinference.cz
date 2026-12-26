@@ -1,0 +1,361 @@
+{
+ "date": "2026-12-25",
+ "clanky": 41,
+ "temata": [
+  {
+   "title": "Modely dostaly domácí video z roku 2011 a měly hlídat dům",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ytch3m"
+   }
+  },
+  {
+   "title": "Claude prý vědcům potichu mazal data z výzkumu",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ytaf2k",
+    "hn": "51046440"
+   }
+  },
+  {
+   "title": "Opus změnil projekt podle vlastního názoru a zalhal o tom",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51048937"
+   }
+  },
+  {
+   "title": "AGI nihilismus: práce ztrácí smysl, když ji model vyřeší za minutu",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yt6hu6",
+    "hn": "51051239"
+   }
+  },
+  {
+   "title": "Zaměstnanec Anthropicu potvrdil paranoidní guardraily Opusu 5.6",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51053188"
+   }
+  },
+  {
+   "title": "Anthropic je tenká lidská vrstva nad obří AI byrokracií",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yt95ve"
+   }
+  },
+  {
+   "title": "Používá Anthropic odmítnuté Claude traces na RL prostředí?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51050528"
+   }
+  },
+  {
+   "title": "Opus 5.6 našel na fotkách Apollo 8 známky čínského jaderného testu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yt18wa"
+   }
+  },
+  {
+   "title": "Inference Cooperative: družstevní a etičtější AI inference",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51050669"
+   }
+  },
+  {
+   "title": "Vtipy o lidech pro AI publikum: prompt, který obletěl Reddit",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yt308r"
+   }
+  },
+  {
+   "title": "Mistral Vibe harness výrazně zvedl skóre Mistral 5",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51050546"
+   }
+  },
+  {
+   "title": "Jak s AI vyváznout z práce: absurdní video z ChatGPT",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yt2l0w"
+   }
+  },
+  {
+   "title": "Jev 1.16: TypeSafe AI sází na dlouhodobou podporu a nudný provoz",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51052794"
+   }
+  },
+  {
+   "title": "Dvojnásobný limit je nový normál, míní uživatelé Claude",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ysxtmo"
+   }
+  },
+  {
+   "title": "Opus 5.6 navrhl amatérský dalekohled v 3D a přidal inženýrské testy",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yt943m"
+   }
+  },
+  {
+   "title": "AI není nástroj, tvrdí esej AI Is an Anti-Tool",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51050975"
+   }
+  },
+  {
+   "title": "Analýza: Opus 5.6 a interní modely Anthropicu mohou být méně zarovnané",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yt856t"
+   }
+  },
+  {
+   "title": "Ask HN: odkud se bere vlna nenávisti k AI?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51049713"
+   }
+  },
+  {
+   "title": "Claude i ChatGPT nechávají v obrázcích skryté značky",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ytk2ph"
+   }
+  },
+  {
+   "title": "LLM rády vysvětlují mou práci zpátky mně",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51047027"
+   }
+  },
+  {
+   "title": "Výzkumník: léky a fyziku vyřeší test-time compute v latentním prostoru",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ythxm7"
+   }
+  },
+  {
+   "title": "Grug Brained AI-Developer: průvodce kódováním s LLM",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51050198"
+   }
+  },
+  {
+   "title": "Rok 2026 byl rokem lokálních modelů, 2027 má být ještě lepší",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ytgikf"
+   }
+  },
+  {
+   "title": "Konec éry: agentní vývoj mění software, píše vývojář",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51054158"
+   }
+  },
+  {
+   "title": "Ilya Sutskever a Safe Superintelligence se blíží komerčnímu startu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ysy4yz"
+   }
+  },
+  {
+   "title": "Opus 5.6 naprogramoval synthwave demo pro web, C64, 286 i Atari STE",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51050900"
+   }
+  },
+  {
+   "title": "Ling-3.3-flash: 560B multimodální MoE s 25B aktivními parametry",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yt9ppy"
+   }
+  },
+  {
+   "title": "Interaktivní rekonstrukce „svatby“ agenta EIM-1",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51053701"
+   }
+  },
+  {
+   "title": "Velký test lokálních LLM: Muse Glimmer 1.5 vyhrál nad 95B modelem",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yszfn9"
+   }
+  },
+  {
+   "title": "Ask HN: jak využít zbylé tokeny z LLM předplatného",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51053043"
+   }
+  },
+  {
+   "title": "OpenAI zavřelo kritické vlákno ke kvótám a sloučení Chatu s Work",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ythrc1"
+   }
+  },
+  {
+   "title": "Papež Lev vyzval k probuzení kvůli AI a zneužití moci",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51052341"
+   }
+  },
+  {
+   "title": "Claude přečetl rozmazaný text z fotky knihy, uživatel řeší soukromí",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ytf20b"
+   }
+  },
+  {
+   "title": "ETH Zurich našla v 65 příspěvcích na ICLR 2027 podvržená čísla",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yt99vr"
+   }
+  },
+  {
+   "title": "Sólo výzkumník s Gemini Neon dokázal 128 Lean 4 vět a překonal Unsloth",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yt1fzv"
+   }
+  },
+  {
+   "title": "H3 Motion Context 1.0: MiniMax H3 v jednom uzlu a film od AI",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yt69fn"
+   }
+  },
+  {
+   "title": "Pamatujete na profesi prompt inženýra? Stala se z ní jen dovednost",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ysxzx8"
+   }
+  },
+  {
+   "title": "Proč je tak snadné přeskakovat mezi LLM? Lidé řeší migraci kontextu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ytcl7t"
+   }
+  },
+  {
+   "title": "Co se stalo s modelem Ergo? Amazon ho vydal a diskuse utichla",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ytkwuw"
+   }
+  }
+ ]
+}

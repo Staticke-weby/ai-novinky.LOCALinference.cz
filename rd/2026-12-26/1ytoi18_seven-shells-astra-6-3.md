@@ -1,0 +1,14 @@
+# 1ytoi18
+**Astra 6.3 vymyslela hru Seven Shells ze starověkého artefaktu z Limy**
+
+r/OpenAI · u/DanielUpsideDown · 26. prosince 2026, 02:12 · 306 bodů / 94 komentářů · [diskuse](https://www.reddit.com/r/OpenAI/comments/1ytoi18/)
+
+Autor v květnu 2025 vyfotil v Museo de Arte de Lima (MALI) artefakt, který mu nedal spát — od té doby byl přesvědčený, že šlo o herní pomůcku. Nedávno proto zadal Astra 6.3 úkol vymyslet pravidla hry, k níž by stačily herní kameny dostupné ve starších dobách. Model pravidla i jejich konfiguraci doladil simulovaným testováním a výsledkem je hra Seven Shells. Zdarma se hraje na sevenshells.net, kde jsou i pravidla a rozbor toho, proč se model rozhodl tak, jak se rozhodl; herní data se prý nikam nelogují.
+
+Diskuse se ale rychle stočila k jinému a mnohem prozaičtějšímu vysvětlení. Nejvíc hlasů dostal vtip u/horst-graben, který na adresu „mušlí“ poznamenal: „A já si myslel, že naučit se používat tři mořské mušle bylo těžké…“ — narážka na klasiku Demolition Man. Artefakt je podle komentujících yupana, tedy počítací pomůcka, a s hrou nemá co dělat. „Mohl jsi prostě přečíst ten text u něj. Přece by ti řekl, co to je… je to abakus,“ píše u/DominusDraco a posílá odkaz na článek o tomto technickém zázraku. u/rskid09 to shrnul ještě stručněji — „je to incká kalkulačka“ — a u/Scaredandalone22 dodává, že jde o mezoamerický abakus.
+
+Kdo se ale do hry opravdu pustil, neřeší, co artefakt ve skutečnosti byl, a baví ho, jak to funguje. „Připomíná mi to Mancalu,“ píše u/afraid-of-the-dark a hned si to opravuje: „hezká hra, čtyři kola hi/lo!“ u/mvincen95 si také zahrál: „Opravdu mě to bavilo.“ Zaznívají i přirovnání k deskovkám, které zná každý — u/lavahot to nazývá „dvouhráčským Sorry“ a u/AdvocateFury to vidí jako „dvouhráčské Ludo“. Někdo vtipkuje o tom, že pravidla hry nejsou ta pravá: „Kdokoli řekne, že tohle nejsou pravidla, je lhář.“
+
+Věcné námitky proti samotnému předmětu jsou však zajímavější. u/HammyScammy se ptá, proč by čtyři políčka v každém rohu měla mít různou úroveň — a jestli by to neodpovídalo spíš počítání než hře. u/hex4def6 poukazuje na žlab na kukuřici: „to jediné nesedí, ten žlab by se během hry asi nikdy nenaplnil, protože bys je chtěl schovat v ruce.“ Přesto dodává, že pár kol sehrál a že to může být trochu záludné. u/bobjoefrank27 hlásí podezřelou statistiku: „hrál jsem to dvanáctkrát a proč vždycky vyhraju, když čtyřikrát po sobě zvolím 0 X?“ A u/Bananaland_Man by ze všeho nejradši viděl celý prompt — zajímalo ho, jestli se model nejdřív ptal na to, co je o artefaktu známo, a na podobné nálezy v okolí.
+
+Sám autor k tomu dodává, že stejný prompt poslal i Gemini, a ta přišla s jinou hrou. Astra ji pak prošla a upravila, a po 23 milionech simulací dospěla k tomu, že by se na místě mohla hrát i nově přidaná varianta Two Terraces — na webu je jako volitelná druhá hra. u/DonTequilo mezitím navrhoval zeptat se na názor historiků v r/askhistorians.

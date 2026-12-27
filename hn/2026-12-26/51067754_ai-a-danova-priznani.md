@@ -1,0 +1,16 @@
+# 51067754
+**Zvládne AI daňové přiznání? Zatím tak úplně ne**
+
+Hacker News · atcole · 26. prosinec 2026, 23:49 · 27 bodů / 57 komentářů · [diskuse](https://news.ycombinator.com/item?id=51067754)
+
+Je prosinec 2026 a AI už podle autora blogu Colelabs vyřešila Riemannovu hypotézu i problém VP versus VNP, pomohla najít kandidáta na trpasličí planetu a AlphaFold dostal Nobelovu cenu. Přesto modelům stále uniká něco tak přízemního, jako je vyplnění daňového přiznání. Blog proto rozebírá, co by měl správný systém na daně splňovat — a představuje vlastní řešení OpenReturn.
+
+Autor jako první problém uvádí, že nejlepší AI v benchmarku TaxCalcBench se ke správnému přiznání dostane jen v 89,8 % případů (50 modelových přiznání střední složitosti), což je u daní zásadní: přiznání musí být správně na 100 %. Navíc samotný daňový zákon je podle něj logicky nekonzistentní, s překrývajícími se pravidly a nejasnostmi, takže něco nebo někdo musí rozhodovat. Systém má proto umět vybrat a ověřit správné vstupy (W-2, 1099, odpovědi klienta), být ověřitelně správný a ideálně i rychlé a levné na to, aby šlo počítat „co kdyby“. OpenReturn stojí na dvouagentním AI systému, který sbírá vstupy, deterministickém enginu, jenž generuje formuláře, a formální verifikaci s testovacími přiznáními.
+
+V diskusi se autor přiznal, že projekt zkoušel i lokálně na modelu Qwen4 35B, ale ten ještě není dost přesný, aby se mu dalo věřit. Uživatel comrade1234 napsal, že by mu přiznání nesvěřil, ale na konkrétní otázky mu AI pomohla — s tím autor souhlasí: „Právě tam dnes zazáří, stejně jako ve výpočtech ‚co kdyby' a odhadech." Zbytek vlákna přináší praktické zkušenosti: edoceo nechal AI postavit daňový software a předpisy IRS v RAG a tvrdí, že čísla sedí jako od CPA; atcole dodává, že testoval na zhruba 50 reálných podání od účetních a našel v jejich práci chyby. colordrops podobně říká, že mu Claude našel chyby, které několik účetních přehlédlo, a proto „AI věřím víc než většině účetních".
+
+Jiná linka diskuse zpochybňuje samotný rámec. greymalik se ptá, jak často jsou správně účetní i lidé, kteří si přiznání dělají sami — vsadil by, že Gemini 4 Neon s webovým vyhledáváním a 98,2% přesností (s mírným hodnocením) je na tom lépe než on sám. SpicyLemonZest poznamenává, že hodně úsilí jde od lidí, kterým jde jen o heslo „udělat daně v sobotu ráno za nula dolarů". RomanKornev se diví, proč je vůbec AI potřeba, když autor už má formálně verifikovaný daňový engine. Antihero to obrací: když to nezvládne špičková AI, jak to mají zvládnout laici? A sublinear kontruje, že lidský laik na to je — a že se tím nabourávají dvě oblíbené představy Hacker News.
+
+Několik uživatelů přináší vlastní úspěšné zkušenosti mimo systém: ErrantX nechal ChatGPT čistit britské firemní účetnictví a našel v něm i chybu, kterou jeho účetní přehlédl; arjie loni se složitými příjmy (S-corp, K-1, futures) tvrdí, že by to sám nedal dohromady, a CreepGin nechal Claude Code vyřídit víza pro celou rodinu. Autor věří, že řešením posledního kroku je ověřitelnost výstupu — a doufá, že otevřená verze ukáže, že to jde.
+
+Pointa je tedy jednoduchá: AI už daně spočítat umí, ale dokud nebudete vědět, že je výsledek ověřeně správný, zůstane to jen pomůcka na otázky, ne plnohodnotný daňový poradce.

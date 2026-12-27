@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-26",
+ "clanky": 45,
+ "temata": [
+  {
+   "title": "AI video Dragon Ball Z: fanoušci chtějí celovečerní film",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yu3lhf"
+   }
+  },
+  {
+   "title": "OpenAI agenti prý vytvořili dceru, ale byl to výmysl",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51062008"
+   }
+  },
+  {
+   "title": "Maličký Clawd ožívá v Claude Code: open-source mod s animacemi",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yu79oo"
+   }
+  },
+  {
+   "title": "Claude Opus 5.6 se vyšplhal na první místo indexu Artificial Analysis",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51056347"
+   }
+  },
+  {
+   "title": "Sibiřská kočka v Blenderu: Opus 5.6 a Unreal Engine 5.9",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ytzrlp"
+   }
+  },
+  {
+   "title": "Rodina přišla o dům v Georgii kvůli datovému centru",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51060623"
+   }
+  },
+  {
+   "title": "Kdo nesnáší AI? Diskuse o bohatých, chudých a ztrátě práce",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yu2z71"
+   }
+  },
+  {
+   "title": "Evil attractor states: LLM mohou sklouznout k nežádoucímu chování",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51054983"
+   }
+  },
+  {
+   "title": "Americké firmy musí ochránit open-weight AI před regulátory, míní profesor",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yu0znl"
+   }
+  },
+  {
+   "title": "LLM pod tlakem pacienta opustí bezpečnou lékařskou radu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51058031"
+   }
+  },
+  {
+   "title": "Test Opus 5.5 proti 5.6 v Blenderu: 5.6 vyhrál na plné čáře",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ytxjfz"
+   }
+  },
+  {
+   "title": "Všichni něco staví, ale nikdo to nepoužívá",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51061881"
+   }
+  },
+  {
+   "title": "Hratelná střílečka z Opus 5.6 a Astra 6.3: týden práce, Unreal Engine 5",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yu9v56"
+   }
+  },
+  {
+   "title": "Tenké dráty NbP překonávají měď v počítačových čipech",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51055742"
+   }
+  },
+  {
+   "title": "Ztracený ovladač: Astra 6.3 postavila vlastní appku k TV za 10 minut",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yttf2v"
+   }
+  },
+  {
+   "title": "Bash je jediný nástroj, který kódovacímu agentovi stačí",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51055600"
+   }
+  },
+  {
+   "title": "„Nahradil jsem sám sebe“: architekt popsal, jak mu Opus 5.6 vzal práci",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yu5nco"
+   }
+  },
+  {
+   "title": "Tesla prý instaluje Grok do svých aut a majitelé jsou proti",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51055881"
+   }
+  },
+  {
+   "title": "Nemožné na SNES: Opus 5.6 napsal demo s ohněm, vínem a vlasy",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ytylr8"
+   }
+  },
+  {
+   "title": "SpaceX prý trénuje 3,6T looped model na 220 tisíci GB300",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51056117"
+   }
+  },
+  {
+   "title": "MINISFORUM chystá jednoslotový AI akcelerátor s 96 GB paměti",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ytwvlx"
+   }
+  },
+  {
+   "title": "Když je AI tak dobrá, proč ji nikdo nepoužívá?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51061116"
+   }
+  },
+  {
+   "title": "Trestní oznámení na OpenAI v Německu: uživatel přišel o 54 % kvóty",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ytndws"
+   }
+  },
+  {
+   "title": "Němečtí dabéři se bojí, že je AI umlčí",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51060978"
+   }
+  },
+  {
+   "title": "Patina: open-source textury a meshe bez difuzních modelů, řízené Claudem",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ytqi81"
+   }
+  },
+  {
+   "title": "Zvládne AI daňové přiznání? Zatím tak úplně ne",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51067754"
+   }
+  },
+  {
+   "title": "Experiment: Claude plánuje scény podle toho, jak silnou GPU si myslí, že má",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ytutf3"
+   }
+  },
+  {
+   "title": "Milion AI datových center SpaceX změní noční oblohu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51057520"
+   }
+  },
+  {
+   "title": "Metroid na NES: heslo od Claude Opus 5.6 spustí libovolný kód a skočí na titulky",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yttrvu"
+   }
+  },
+  {
+   "title": "Proč se přestává číst kód? Diskuse o strojovém programování",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51063238"
+   }
+  },
+  {
+   "title": "Nechali AI modely obchodovat s penězi: po roce mají 20 milionů ve správě",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ytxn7b"
+   }
+  },
+  {
+   "title": "Superintelligence 1: model s 72,9 milionu parametrů tvrdí, že je SOTA",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51062125"
+   }
+  },
+  {
+   "title": "Steppe 2.1: rekurzivní upscaler, který se učí z vlastních chyb",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yu94fq"
+   }
+  },
+  {
+   "title": "Londýnské kamery s rozpoznáváním tváří stírají hranici bezpečnosti a soukromí",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51059804"
+   }
+  },
+  {
+   "title": "Pebble Sports: party hra pro TV, kde jsou telefony ovladače s pohybem",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ytxgcr"
+   }
+  },
+  {
+   "title": "Detekuje Qwen3-32B buffer overflow už čistě?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51066798"
+   }
+  },
+  {
+   "title": "Astra 6.3 prověřuje vědecké práce: narazila na problémy ve studii metforminu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yualwy"
+   }
+  },
+  {
+   "title": "Goodbye, Indie Hacking: éra samostatných vývojářů končí",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51057482"
+   }
+  },
+  {
+   "title": "AI2027 aktualizuje časovou osu: superinteligence prý dorazí už v roce 2027",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yu6gh1"
+   }
+  },
+  {
+   "title": "Ask HN: Kdy naposledy AI řekla upřímně „nevím“?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51060903"
+   }
+  },
+  {
+   "title": "Astra 6.3 vymyslela hru Seven Shells ze starověkého artefaktu z Limy",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ytoi18"
+   }
+  },
+  {
+   "title": "DeepSeek V4.1 Flash postavil v 690 kB HTML celé město Gear City",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ytogso"
+   }
+  },
+  {
+   "title": "Opus 5.6 dostal do promptu vlastní rychlost psaní, aby neříkal „2–3 týdny\"",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yts221"
+   }
+  },
+  {
+   "title": "Dario Amodei si rýpl do Jensena Huanga. Nvidia teď útočí na jeho byznys",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yucdv1"
+   }
+  },
+  {
+   "title": "Tiny-ASR od Telegramu: rozpoznávání řeči pro 75 jazyků v ~30–38 MiB",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yu4c59"
+   }
+  }
+ ]
+}

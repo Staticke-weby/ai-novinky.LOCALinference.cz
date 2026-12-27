@@ -1,0 +1,14 @@
+# 1ytxgcr
+**Pebble Sports: party hra pro TV, kde jsou telefony ovladače s pohybem**
+
+r/singularity · u/One-Personality735 · 26. prosinec 2026, 11:21 · 316 bodů / 68 komentářů · [diskuse](https://www.reddit.com/r/singularity/comments/1ytxgcr/)
+
+Pebble Sports je party hra pro televizi postavená na pěti sportech: tenisu, bowlingu, golfu, baseballu a boxu. Místo konzole a ovladačů slouží jako pohybové ovladače telefony — funguje to s iPhone i s Androidem. Veškerý kód napsal Claude Opus 5.6, a to včetně obou mobilních aplikací a skriptů, které vygenerovaly 3D modely. Autorovi zbyla role testera herního pocitu: každou build hrál na skutečné televizi a říkal, co nesedí. Trvalo to dva měsíce iterací, než všechny hry „sedly zlatě". Vyzkoušet se dá na mindblows.com/pebble.
+
+Diskuse se okamžitě stočila ke staré dobré Wii. Nejvíc hlasů (130) má varování u/Sketaverse: „V tomhle bude pár rozbitých telefonů." u/ren_704 to shrnul tříslovně: „Mládež touží po Wii." Podle u/Jayston1994 je vtipné, že tohle je ta samá revoluční technologie, která stála za kulturním fenoménem Wii, a většina lidí přes to ani nepokrčí okem — „rozhodně postupujeme rychle". u/whiplashMYQ dodal, že lidé rychle pochopí, proč měly wiimote řemínky na zápěstí, a u/Fit-Pineapple-4821 doporučuje „lepší mít šňůrku, nebo si rozbiješ televizi".
+
+Protioptimistická nota přišla od u/moldy912: je to hezké tech demo, ale divné, když tenis už mají Wii Sports i Switch Sports — co jiného je lepší než to, že nepotřebujete hardware? u/EnvironmentalCrow5 si všiml latence: v čase 0:09 byla ruka na konci švihu, než postava ve hře vůbec začala. u/edible_string se na latenci rovnou ptal a u/IrisColt zajímalo, jestli to je open source. Padly i rozpačitější reakce — u/g0ld3n_ „bez urážky, vypadá to dost špatně", u/CellAccomplished1149 míní, že monetizovat takovýhle experiment je trochu moc, a u/VaguerCrusader doufá, že Nintendo z toho dostalo royalties.
+
+Zajímavější je, co se z toho vyklubalo kolem samotné výroby. u/reddituser555xxx nevěří věku modelu: „Jak mohl Opus 5.6 napsat všechen ten kód, když vyšel pár týdnů zpátky? Prý to testuješ dva měsíce." u/Direct-Parsley9499 ale považuje herní pocit za to, co lidé přeskočí: „kód je dneska zadarmo, ale udělat bowling tak, aby nepůsobil rozbitě, to je skutečný produkt". A několik lidí píše, že leccos podobného zkoušeli taky — u/Mylifeisholl0w přiznává, že to s wii-sportsrkou vzdal brzy a že autorovo provedení vypadá fantasticky, u/kkingsbe dělal lokální multiplayer party her a bavilo ho to, a u/Distinct-Question-16 vzpomíná na vlastní pokusy s 3D pozicemi zpátky v roce 2013, kdy musel pohyb odhadovat z kamerových klíčových bodů.
+
+Pointa je asi tahle: co bylo před lety revoluční technologií, kterou dnes samozřejmě bere každý jako standard, se dá dnes poskládat z telefonu v kapse — a v diskusi je cítit hlavně nostalgie po Wii, ne strach z dalšího hype.

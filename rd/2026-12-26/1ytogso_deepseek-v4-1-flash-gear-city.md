@@ -1,0 +1,18 @@
+# 1ytogso
+**DeepSeek V4.1 Flash postavil v 690 kB HTML celé město Gear City**
+
+r/LocalLLaMA · u/FirefighterFun1948 · 26. prosinec 2026, 02:10 · 295 bodů / 84 komentářů · [diskuse](https://www.reddit.com/r/LocalLLaMA/comments/1ytogso/)
+
+DeepSeek V4.1 Flash 1214 zvládl na jediný prompt postavit celé procedurální město z ozubených kol v jediném 690 kB HTML souboru. Vše běží offline: Three.js r170 je vložené přímo uvnitř, takže soubor stačí otevřít a nic se nenačítá ze sítě. Mozkem byl lokálně hostovaný model v kvantizaci UD-IQ2_XXS přes Basalt 0.11.0 na dvou grafikách NVIDIA RTX PRO 5000 (Blackwell), bez cloudového API.
+
+Vzniklo město se 90 do sebe zapadajícími ozubenými koly s reálným profilem zubů, 24 vnějšími terasami, 7 obchody na náměstí, visutými tramvajemi, auty ve stylu 30. let, čtyřmi vzducholoďmi, 46 nebeskými lampiony, davy, reflektory a ohňostroji. Celý 150sekundový cyklus dne a noci je čistě procedurální, s ACES tone mappingem, PMREM HDR osvětlením, bloomem a vlastním shaderem na ohňostroje. Zadání znělo na „photorealistic“ jednosouborové Three.js město; po doplňujících pokynech autor scénu ještě zvětšil a doladil noční osvětlení tak, aby nasvícené objekty neztrácely detail a ohňostroje vypadaly jako drobné jiskérky místo kostek. Video je 46sekundový záznam živé simulace z headless Chromiu v rozlišení 1280×720 při 30 fps.
+
+První a nejvýš hlasovaná reakce (132 bodů) přišla od u/Dipsendorf: „Až na tu část o fotorealismu?“ Naráží na to, že město je stylizované, ne fotorealistické — a velká část vlákna se pak točí kolem toho, co vlastně takové „Make a visually complicated scene“ prompty testují. u/Late-Assignment8482 pokládá otázku přímo:„Co tyhle prompty vlastně ověřují? Zdá se, že ‚udělej HTML stránku s nějakou 3D grafikou‘ je vyřešené, a přesto se modely pořád zlepšují.“ u/No_Machine_6271 souhlasí: podle něj by se s benchmarky Three.js mělo skončit, protože mají k reálným úkolům daleko.
+
+Mnozí ale nadšení nesdílejí. u/yeessue vyzdvihuje noční osvětlení a záběr na obrovské růžicové okno z ozubeného kola a diví se, „že to celé postavil lokální iq2 xxs kvant za 690 kB“. u/thomheinrich dodává, že právě velikost souboru je to, co ho dostalo: „Živé hodinové město mě přesvědčí víc než většina tabulek z benchmarků za tento týden.“ Zvědaví jsou i na detaily — kolik setup potřebuje CPU RAM, jaké je tok/s na dvou RTX PRO 5000 a jak dlouho trval první prompt než doběhl.
+
+Diskuse se záhy proměnila ve srovnávací přehlídku. u/sloptimizer přidal video z původně vydané kvantizace DeepSeek-V4.1-Flash-1214, u/Ok-Conversation-4883 ukázal pokus GLM-5.3-Flash v Q4_K_XL, bez prohlížeče, jen v Node a OpenCode, se sloučeným zadáním obou autorových promptů. u/sigmabeta_prot prezentoval svůj test s Mistral 5 nano. Praktická otázka přišla od u/KnowledgeLonely3971, který si soubor otevřel v Firefoxu a stěžuje si, že při rychlém posunu se spojení kol láme — ptá se, zda to v jiných prohlížečích sedí lépe.
+
+Názory na samotný model se různí. u/IoannisHere přiznává, že ho žádné DeepSeek moc nezaujalo: jsou prý líní, vzdávají se a mají silné vlastní názory, i když architektura funguje na jeho hardwaru bezchybně. u/fleemfleemfleemfleem naproti tomu zkouší pouštět na model úkoly, které by Claude nepřijal, a považuje ho za velmi působivý — možná půl roku za špičkovými modely. A pro úplnost jednoslovná pointa u/vinciblechunk pod videem: „Takže, holky, jdete na tu hodinářskou střední, nebo…?“
+
+Z debaty pod příspěvkem tak nakonec vychází spíš otázka, než co vlastně lze z podobných testů vyčíst: je to výpověď o tom, zda model udrží v hlavě obrovské provázané zadání, nebo jen pěkná demonstrace grafické zručnosti.

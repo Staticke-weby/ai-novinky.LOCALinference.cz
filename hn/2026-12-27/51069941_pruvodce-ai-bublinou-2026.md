@@ -1,0 +1,16 @@
+# 51069941
+**Průvodce AI bublinou 2026: kritický pohled na ekonomiku AI**
+
+Hacker News · Refreeze5224 · 27. prosince 2026, 04:27 · 30 bodů / 17 komentářů · [diskuse](https://news.ycombinator.com/item?id=51069941)
+
+Ed Zitron uzavřel rok volně přístupným textem „The 2026 Hater's Guide To The AI Bubble", v němž tvrdí, že ekonomika velkých AI projektů stále nevychází. Jeho hlavní čísla: přes 70 % AI výnosů hyperscalerů má pocházet z výdajů Anthropicu a OpenAI na výpočetní výkon, a Microsoft prý za fiskální rok 2026 vykázal AI tržby kolem 34 miliard dolarů proti více než 265 miliardám dolarů investovaným do AI kapitálových výdajů. Více než polovina indexu NASDAQ 100 je podle něj postavená na „AI tvaru" akcií, přičemž maloobchodní investoři vlastní 10 % amerického akciového trhu a 38 % majetku domácností je v akciích. Zitron proto varuje, že sázka na to, že AI prostě „musí vyjít", drží pohromadě celý trh.
+
+V textu dál tvrdí, že AI bublina je především bublinou kolem NVIDIA: firma podle něj půjčuje zákazníkům na vlastní čipy, dodává Oracle miliardové vendor financování a Amazonu umožňuje zaplatit 364 dní po převzetí zboží, což označuje za „channel stuffing". Pohledávky NVIDIA podle článku vyskočily na 81 miliard dolarů z 33,3 miliardy o rok dřív a v skladech má být přes 200 miliard dolarů neinstalovaných GPU. Short seller Culper Research to přirovnává k éře dot-com a k případům Nortel, Lucent a Sunbeam. Zitron zároveň vypisuje, co se vůbec neví — skutečné AI tržby hyperscalerů, náklady na provoz datového centra či inference nebo marže poskytování výpočetního výkonu.
+
+Diskusi otevřel sám autor příspěvku Refreeze5224 a rovnou si stěžuje, že místo čísel se dočká jen nářku nad Zitronovými minulými předpověďmi: „Fakt, že žádná firma není ochotná říct, kolik jí AI vydělala a jaké z toho má ROI, vám řekne všechno." Jádrem sporu je ale investiční logika. Uživatel tim333 namítá, že hodnota firmy se počítá z budoucích, diskontovaných peněžních toků, a u rychle rostoucího byznysu se proto očekává, že ty budoucí budou výrazně vyšší než současné — Zitron podle něj tuto část úplně ignoruje, a proto se jeho katastrofické předpovědi opakovaně nenaplnily.
+
+Uživatel eithed nabízí jiné vysvětlení: cílem prý není zisk, ale stát se jediným hráčem na trhu, zkomoditizovat kódování a myšlení, služby znormalizovat a pak zdražit. simianwords to shrnuje slovy, že debata je „už málem náboženství", a zvědavě dodává, že obě krajní polohy na homepage — Zitronův text i „AI zlikviduje všechny práce" — se doplňují lépe, než by člověk čekal. feydaykyn se ptá, na čem má predikce, že AI laboratoře nakonec hodně vydělají, vůbec stát, a Refreeze5224 odpovídá, že bez čísel je to „magické myšlení".
+
+Snad nejvěcnější příspěvek má Snap1976, který sáhne po anglických železnicích: promotéři v roce 1852 čekali 60 milionů liber ročních příjmů a dostali 15 milionů. Investoři se nepletli v tom, že vlaky změní zemi, ale v ceně, investici a hlavně v čase — vrchol přišel v roce 1845 a dno až o čtyři roky později. joenot443 k tomu dodává, že prvních asi 500 slov článku je prodej předplatného newsletteru a že „jsme už skoro čtyři roky od chvíle, kdy Ed říká, že tentokrát se nebe hroutí".
+
+Z historie i z komentářů tedy plyne totéž: že technologie něco změní, ještě neznamená, že se vyplatí zaplatit aktuální cenu — a spor o AI je hlavně sporem o časování.

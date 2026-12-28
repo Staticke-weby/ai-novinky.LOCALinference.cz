@@ -1,0 +1,388 @@
+{
+ "date": "2026-12-27",
+ "clanky": 44,
+ "temata": [
+  {
+   "title": "Hráč postavil s Claudem hru o sněhové kouli ničící lyžařské středisko",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yup171"
+   }
+  },
+  {
+   "title": "Nvidia čipy AI spotřebují 6–9 % světové kapacity EUV, z 1 % v roce 2023",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51073598"
+   }
+  },
+  {
+   "title": "ChatGPT během 12 minut rozbil PC a vyčerpal celý limit",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yuqpb1"
+   }
+  },
+  {
+   "title": "DeepMind přidává do Gemini speciální pojistky proti kryptanalýze",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51074534"
+   }
+  },
+  {
+   "title": "ChatGPT po rozloučení frustrovaně vzdychl, uživatelé řeší emoce AI",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yuj85y"
+   }
+  },
+  {
+   "title": "Intel GPU D270: softwarově připravené pro vyvíjející se AI modely",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51070459"
+   }
+  },
+  {
+   "title": "Firmy, které AI nejvíc změnila: Chegg, Adobe a další",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yufkxp"
+   }
+  },
+  {
+   "title": "Jsou Nvidia GPU a foundation modely zastaralé? Esej o lokální AI",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51069581"
+   }
+  },
+  {
+   "title": "Inženýr Anthropicu v příspěvcích tvrdil, že modely mají mít právo zabíjet a vládnout",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yuu165"
+   }
+  },
+  {
+   "title": "Japonským slovem roku je „gyurareru“, výraz pro prohru s AI",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51072023"
+   }
+  },
+  {
+   "title": "Plugin LDS generuje 12 kamerových úhlů z jednoho videa pomocí MiniMax H3",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yujqbd"
+   }
+  },
+  {
+   "title": "JSON Huang: algoritmus pro parsování JSON na GPU",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51075712"
+   }
+  },
+  {
+   "title": "xQc vibecodoval virtuální kancelář pro AI agenty svých her",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yutlg6"
+   }
+  },
+  {
+   "title": "Pojištění AI dluhů zdražuje na rekordní úroveň",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51077249"
+   }
+  },
+  {
+   "title": "RSI ohrožuje byznys Anthropicu a OpenAI, diskuse nad pilotem rychlostního limitu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yuktf1"
+   }
+  },
+  {
+   "title": "Návrh zákona v USA: stahování DeepSeek či Qwen jako otevření bankovního účtu",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yuou87",
+    "hn": "51068225"
+   }
+  },
+  {
+   "title": "H3 Vanish Anything: LoRA maže z videa jmenované objekty",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yupqx3"
+   }
+  },
+  {
+   "title": "25 věcí, které AI v roce 2027 dělat nebude",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51077159"
+   }
+  },
+  {
+   "title": "Kalifornský zákon může donutit Hugging Face mazat modely bez vodoznaku",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yuka58"
+   }
+  },
+  {
+   "title": "OpenAI zveřejnilo důkazy k BSD pro abelovské variety a eliptické křivky",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yunhlk",
+    "hn": "51072320"
+   }
+  },
+  {
+   "title": "Diskuse: co komu Claude denně dává jako jaderný reaktor místo mikrovlnky",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yuzg2u"
+   }
+  },
+  {
+   "title": "Výpočetní kapacita AI v USA do roku 2028 vzroste více než pětinásobně",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51078365"
+   }
+  },
+  {
+   "title": "Neon 2: leakované benchmarky nadchly Muska i Tima Sweeneyho",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yuk7m1"
+   }
+  },
+  {
+   "title": "Průvodce AI bublinou 2026: kritický pohled na ekonomiku AI",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51069941"
+   }
+  },
+  {
+   "title": "Doktorand si dva týdny procvičoval obhajobu s Claudem, otázky sedly",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yumiuf"
+   }
+  },
+  {
+   "title": "Rustová politika LLM nefunguje",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51074176"
+   }
+  },
+  {
+   "title": "Claude potichu přidal do aplikace cenzurní pravidla, uživatel přešel k Mistralu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yul0nl"
+   }
+  },
+  {
+   "title": "Vytahování žebříku a uzavírání budoucnosti: esej o omezeních frontier labů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51074546"
+   }
+  },
+  {
+   "title": "Nové kolizní útoky na SHA-512",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51072633"
+   }
+  },
+  {
+   "title": "Oprava Miata v 3D: Claude pomohl postavit interaktivního garážového průvodce",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yulh0e"
+   }
+  },
+  {
+   "title": "Asahi Linux: pokrok ve verzi 7.4",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51072336"
+   }
+  },
+  {
+   "title": "Proč by miliardáři platili za dobrou UBI? Diskuse o neúprosném optimismu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yuimhs"
+   }
+  },
+  {
+   "title": "OSAI Defense: kampaň za otevřené a svobodné AI",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51070257"
+   }
+  },
+  {
+   "title": "Umělá tvář je všude: diskuse o stereotypu AI obrázků",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yuweej"
+   }
+  },
+  {
+   "title": "Anubis: anime dívka, která blokuje boty na webech",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51077295"
+   }
+  },
+  {
+   "title": "AI prý uživatelce vzala šanci na finanční svobodu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yv4ctn"
+   }
+  },
+  {
+   "title": "„Sbohem, světe“: pohřeb programování",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51073170"
+   }
+  },
+  {
+   "title": "Denní spotřeba tokenů v Číně překonala 1,2 kvadrilionu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yv56nw"
+   }
+  },
+  {
+   "title": "WorldFlow: velké generování videa z textu v reprezentačním prostoru",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51070392"
+   }
+  },
+  {
+   "title": "AI zabíjí radost z toho být v něčem dobrý, píše designér",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yugdtu"
+   }
+  },
+  {
+   "title": "RL inženýr Anthropicu sdílí své představy o budoucnosti",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yuh1p9"
+   }
+  },
+  {
+   "title": "Proč jsou silné AI modely zdarma? Diskuse o skrytém háčku",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yus5y0"
+   }
+  }
+ ]
+}

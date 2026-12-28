@@ -1,0 +1,18 @@
+# 51069581
+**Jsou Nvidia GPU a foundation modely zastaralé? Esej o lokální AI**
+
+Hacker News · epoxyboard · 27. prosinec 2026, 03:36 · 24 bodů / 23 komentářů · [diskuse](https://news.ycombinator.com/item?id=51069581)
+
+Esej na momandpop.network s názvem „Nvidia is obsolete“ přichází s tezí, že éra velkých Nvidia GPU a foundation modelů končí a hodnota se přesune k lokální AI na vlastním hardwaru. Autor staví paralelu mezi servery Sun a nástupem Linuxu na běžných strojích x86: firmy, které vsadily na drahý specializovaný hardware, prý nakonec narazí na dostupnější a flexibilnější řešení. Ve vlákně se ale ukázalo, že řada čtenářů text považuje za špatně podložený — ačkoli s částí jeho závěrů souhlasí.
+
+Nejostřeji se ozval uživatel synthos, podle kterého je základní tvrzení eseje věcně špatně: „To, že jsou Nvidia čipy v podstatě přerostlé herní karty, rozhodně není pravda. AI čipy jsou vysoce specializované a to ‚G‘ v GPU je už jen pozůstatek.“ Uživatel tadfisher k tomu dodal, že „G“ nevymizelo jen tak — důvod, proč se matice začaly akcelerovat na GPU a ne na CPU, má svou historii ve compute shaderech.
+
+Největší rozpaky vyvolala ústřední úvaha o malých modelech. Podle uživatele p11p je teze o „zastaralých foundation modelech“ argument slabý: „Přestal jsem číst v momentě, kdy autor říká, že Nvidia čipy jsou přerostlé herní karty. To je útok na slaměného panáka — stačí říct, proč by malé modely měly získat tu syrovou inteligenci, kterou dnes zvládají jen gorily.“ Uživatel ufocia namítá, že tohle je přehnané: „Menší modely zvládají spoustu rutinní byznysové práce, na kterou jsou gorily zbytečné. A otevřené modely také postupují. Stejně jako Linux vyhodil z trhu většinu UNIXů, můžou otevřené modely zamíchat s trhem frontier modelů.“ Souhlasí ale, že článek je „špatně prověřený, špatně argumentovaný a špatně napsaný“.
+
+Uživatel ykl pak přišel s paradoxem terminologie: „Nejsou lokální modely jako Qwen, Kimi a další samy foundation modely? Jestli je argument, že foundation modely jsou zastaralé, protože budeme provozovat lokální modely, a ty lokální modely jsou Qwen/Kimi/DeepSeek, tak jak mohou být foundation modely zastaralé, když i ty lokální jsou foundation modely? Je to jako říct, že auta jsou zastaralá, a místo nich budeme jezdit samohybnými čtyřkolovými vozidly, která řídíme sami.“ Uživatel wmf upřesnil, že autor tím nejspíš myslí modely frontier.
+
+Ekonomická stránka věci pak podle RomanKorneva vychází pro lokální AI hůř: „Proč nepoužíváme lokální model na byznysové úkoly? Protože provoz je dražší než zaplatit za Luna nebo Haiku. Jakmile to normalizujete cenou za kvalitu výstupu, frontier AI je zase atraktivní — a když chcete lepší produkt, platíte frontier daň.“ Uživatel dumberquestions připomněl, že lokální modely je nejdřív někdo musí natrénovat, a že „dokud bude existovat lepší model, který se dá provozovat jen v datovém centru, bude po něm poptávka — vylepšení čipů před ChatGPT nezabila superpočítače“. Uživatel impure očekává pokles popularity Nvidie, ale z jiného důvodu: „Malé modely jsou čím dál lepší a poptávka se k levnějším modelům přesouvá. Myslím ale, že Nvidia GPU začnou být méně oblíbené kvůli přechodu na ASIC čipy.“
+
+Právě ty ale podle RomanKorneva ztrácejí výhodu „v momentě, kdy musíte kvůli každému novému modelu re-etchovat nový čip“. A wmf si myslí, že analogie se Sunem opomíjí, že AI je už teď silně optimalizovaná: Nvidia zvětšuje podíl tensor cores a na trh přišel Groq LPX. „Očekávám, že Nvidia a laboratoře budou časem snižovat marže, aby se nestaly dalším Sunem.“
+
+Z diskuse vychází jasná zpráva: lokální AI roste a poptávka se částečně přesouvá k menším modelům, ale podle čtenářů HN není nutné sahat po tak razantním závěru, jako je konec Nvidie a foundation modelů.

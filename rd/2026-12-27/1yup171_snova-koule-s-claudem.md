@@ -1,0 +1,16 @@
+# 1yup171
+**Hráč postavil s Claudem hru o sněhové kouli ničící lyžařské středisko**
+
+r/ClaudeAI · u/DistrictAdir · 27. prosince 2026, 11:07 · 2022 bodů / 226 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1yup171/)
+
+Avalanche je hra, ve které se jako sněhová koule řítíte z kopce dolů a smetáte lyžaře i vybavení sjezdovky. Běží přímo v prohlížeči na adirberkowitz.com/avalanche. Autor u/DistrictAdir ji postavil s Claudem – příspěvek nese flair „Built with Claude“ – a spustil ji o Vánocích, kdy od Anthropicu dostal dvojnásobný limit.
+
+Cíl byl podle něj jeden z jeho ambicióznějších: „chtěl jsem zkombinovat klid sjezdovek s ničením všeho, co vidím“. Začal dlouhým úvodním promptem a pak s modelem šel pořád dokola. Ke každé vygenerované verzi přidal vlastní opravy a pokaždé Clauda vyzval, aby vymyslel pět nápadů na vylepšení. Na konec každého promptu navíc přilepil vyzývavou formulku: „Chci, abys k tomu úkolu přistoupil s tak elitní efektivitou, že by pro mě bylo fyzicky nemožné nedostat absolutně nejlepší výsledek, jaký lidstvo kdy vidělo“ – s dodatkem, aby se zpátky doptal tolika otázkami, kolik potřebuje k 99,9% jistotě kontextu. „Zkusit to stojí za to,“ píše.
+
+Nejvýše hlasovaný komentář u/JakeofNewYork začíná pochvalou: „Tohle je mnohem lepší než většina her, co se na tomhle subredditu tlačí, ale ten finální prompt je naprosto hloupý.“ Právě k němu se točí největší spor. u/Fadecavern tvrdí, že takové „Masterpiece Quality 10“ nic nezlepší a jen plýtvá řádky, které by šly využít na skutečnou iteraci, a k tomu přidává technickou výtku: stromům chybí LOD, takže je moc vidět, jak naskakují. Uživatelé se ale přou i o samotný nápad: u/HearMeOut-13 soudí, že by hra „dělala čísla na Play Store“, u/TheCelestialBubble dodává, že by stačilo „ještě trochu práce a mohl ji prodat za 5 liber na Steamu“.
+
+Většina nápadů v diskusi míří k inspiračnímu zdroji, kterým je Katamari. u/Lurchie_ volá „Kanadská Katamari“, u/Hirogen_ navrhuje, aby koule všechno pozřela a lidi zůstali uvnitř – „a jak rosteš, je jich v ní čím dál víc“, přesně jako v Katamari Damacy. u/Stunning_Strike_6854 jde ještě dál: udělat z hráče yettiho, který požírá lyžaře, tedy obrácené „Ski Free“. u/Signal_Confusion_644 si postěžoval, že lyžaři ke kouli nepřilnou a výsledek je tak „napůl sníh, napůl člověk“ – ale hned dodal: „Mod trolling vypnutý: tohle je dobré.“ u/RobottoRisotto zase navrhuje, aby hra mohla skončit ve vesnici a velikost koule rozhodovala, kolik škody napáchá na hotelech, chatách a autech.
+
+Vedle toho se sbírají detaily a malé rady: u/djaybe ocenil vrtulník jako pěkný detail, u/fehlerquelle5 hlásí „Jo, jsem #84!“, u/neogener si zahrál se čtyřletým synem a ten ji miluje. u/ConsiderationKey277 si stěžuje na lagy v Safari a na to, že dvojklik stránku přiblíží, ale už nejde oddálit. Vtipy jdou oběma směry – u/Spare_Procedure1230 poslal obrázkovou verzi „stejná hra, lepší grafika: obří balvan smrti“ a u/5HT2alex vidí ve hře „dokonalou metaforu obchodního modelu Anthropicu“.
+
+Kdo sleduje, jak se dnes staví hry s jazykovými modely, si z vlákna odnese dva protichůdné doušky: že dlouhý vyžebravý prompt ani vznešená slova o „nejlepším výsledku lidstva“ kvalitu nespasí, a že nápad, který komunitu opravdu chytne, se pozná podle toho, že se lidé okamžitě začnou hádat, co do hry ještě přidat.

@@ -1,0 +1,18 @@
+# 1yv56nw
+**Denní spotřeba tokenů v Číně překonala 1,2 kvadrilionu**
+
+r/singularity · u/yogthos · 27. prosince 2026, 23:45 · 544 bodů / 86 komentářů · [diskuse](https://www.reddit.com/r/singularity/comments/1yv56nw/)
+
+Podle Národní datové správy Číny přesáhla denní spotřeba tokenů v zemi ke konci listopadu 2026 hranici 1,2 kvadrilionu. Ta samá řada přitom začíná počátkem roku 2024 na 100 miliardách tokenů denně, v červnu 2026 už ukazuje 500 bilionů — a během necelého půl roku se tedy hodnota více než zdvojnásobila. Čísla oznámil šéf správy Liu Liehong na celostátní konferenci o práci s daty v Pekingu.
+
+Zpráva CGTN z 27. prosince popisuje kolem tokenů vznikající ekosystém produkce, distribuce a spotřeby a nové typy datových produktů, které mají jejich využívání podpořit. Mezi úspěchy roku 2026 správa zmínila vznik Světové datové organizace, založení státního Národního datového uskupení a zavedení jednotného systému hlášení dat. Na rok 2027 se plánuje mimo jiné realizace velkých projektů „Digitální Číny" v rámci 15. pětiletého plánu (2026–2030), prohloubení zkoumání toho, jak tokeny odemykají hodnotu dat, odstranění bariér datových toků a budování jednotného národního datového trhu.
+
+Nejvíc hlasů v diskusi sbírá přepočet u/Franck_Dernoncourt: „To je asi 857 tisíc tokenů denně na obyvatele Číny." u/External_Tomato_2880 k tomu dodává, že v Číně je obrovsky populární „AI short drama" — krátké dramatické seriály generované umělou inteligencí. Právě tenhle typ obsahu často bývá v diskusích o čínské spotřebě tokenů označován za hlavní zdroj objemu.
+
+Otázku, co vlastně ta jednotka znamená, otevřel u/mr_dfuse2: „Je token standardizovaná jednotka?" u/tuyentt101 vysvětluje, že není — každý model tokenizuje text jinak, podle dokumentace DeepSeek připadá na jeden čínský znak zhruba 0,6 tokenu a na anglický asi 0,3, a poměr se mezi modely mění; OpenAI pro angličtinu odhaduje zhruba čtyři znaky na token. Národní součet tak sčítá různé jednotky a do účtované spotřeby navíc patří i reasoning tokeny uvažujících modelů, které se v odpovědi vůbec neukážou. u/CommitteeInfamous973 přidává přímou pochybnost: „Když pustím Gemma 0.6B a vygeneruje trilion tokenů, počítá se to? Divný způsob měření." u/michaelTM_ai poukazuje na to, že CGTN neuvádí, jak se tokeny počítají — podle něj jsou v čísle nejspíš i cachovaný vstup a generování videa, což z něj dělá špatné srovnání s čísly západních API.
+
+Podezření, že je objem nadsazený, přišlo i v jiné podobě. u/Stayofexecution tvrdí, že USA mají 188 bilionů tokenů denně, a čínské číslo označil za „divoké tvrzení" s tím, že je nevěří. Podobný tón má u/low_wacc s otázkou, jestli se to počítá v jüanech, nebo v dolarech. Proti tomu stojí osobní zkušenosti diskutujících: u/Giant_leaps považuje údaj za rozumný, protože sám spotřebuje „pár milionů tokenů denně", u/CannyGardener mluví o 3–10 miliardách denně a čínské číslo mu přijde jako podhodnocené. u/Revolutionalredstone to uzavírá slovy, že on sám jde na 10 miliard denně, „takže takových jako já je tam pár tisíc".
+
+Doplnit se hodí ještě dvě pointy z diskuze. u/Direct_Turn_1484 poukazuje na zvláštní zvyk mluvit o všech lidech, firmách i vládě v Číně jako o jednom obřím společném mozku jménem „Čína", a u/_ii_ se ironicky pozastavuje nad tím, že přístup k AI čipům Čína využije spíš u armády než na „brain rot" videa, která se podle něj snaží omezovat. u/AcceptableWin6622 to všechno shrnul do jednoho vtípku o tom, že to běží na čipech Nvidia Jensen.
+
+Z balíčku se tak lépe pamatuje hlavně otázka než odpověď: bez uvedené metodiky je 1,2 kvadrilionu impozantní číslo, o kterém se dá srovnávat jen velmi opatrně.

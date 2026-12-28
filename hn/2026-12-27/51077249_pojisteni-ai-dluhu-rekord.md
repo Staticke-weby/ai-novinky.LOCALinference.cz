@@ -1,0 +1,18 @@
+# 51077249
+**Pojištění AI dluhů zdražuje na rekordní úroveň**
+
+Hacker News · cs702 · 27. prosince 2026, 20:28 · 209 bodů / 149 komentářů · [diskuse](https://news.ycombinator.com/item?id=51077249)
+
+Podle Financial Times vystoupily náklady na pojištění dluhů spojených s umělou inteligencí na rekordní úroveň. Jinými slovy, investoři jsou ochotni platit čím dál víc za ochranu proti tomu, že dlužníci z okruhu AI průmyslu přestanou splácet. Článek je za paywallem, diskutující si ho proto otevírají přes archivní kopie.
+
+První reakce na Hacker News je nedůvěřivá k samotnému nástroji: „credit default swaps, hmm, kde jsem to už slyšel,“ píše uživatel btbuildem a dodává, že „nadutost a nespoutaná chamtivost“ téhle skupiny lidí už nemohou skončit brzy dost. Reakce na sebe nedaly dlouho čekat. Uživatelé _diyar a weakened_malloc se shodují, že CDS jsou naprosto běžný finanční nástroj a že se synteticky vytvoří třeba prodejem dluhu cílové firmy nakrátko. azan_ varuje, že pokud přijde krize, dostane to do zad obyčejné lidi, a ne ty, kdo ji způsobili. „Tahle parta nebude ta, co to zaplatí,“ dodává unglaublich.
+
+Nejvěcnější vysvětlení nabízí bagacrap. Podle něj nejde o strach, ale spíš o obezřetnost: skutečný strach by znamenal zbavovat se AI dluhů za haléře. Masivní emise dluhu od několika málo velkých jmen podle něj narazila na limity koncentrace a expozice u bank a investorů. Banky a další instituce mají podle něj pravidla, která jim brání kupovat příliš mnoho téže korelované expozice, a dluhy dnes vydávají hyperscaleři a neokloudy podporované Nvidií, takže už není velká banka, která by nebyla přeexponovaná. „Neodráží to ani tolik očekávání defaultu jako citlivost na riziko koncentrace,“ píše. whatever1 v téže větvi odmítá radu „buď chamtivý, když se druzí bojí“: hyperscaleři prý zhruba před půl rokem došly hotovost a teď si chodí půjčovat na trh za vysoké úroky.
+
+Z konkrétních čísel se probírá CoreWeave: uživatel 100111011111 poznamenává, že jeho dluh je na 1400 bazických bodech, což označuje za brutální. Ve stejném vlákně jfeld4 přepočítává: u 10 milionů dolarů zajištění to vychází na 1,4 milionu dolarů ročně, a při 40% výtěžnosti v případě selhání to znamená podle něj zhruba 69% pětileté riziko defaultu.
+
+Srovnání s poslední velkou finanční krizí se rýsuje v dalších komentářích: JBAnderson5 linkuje dokument, podle kterého CDS velkých bank vyvrcholily o něco nad 400 body, a sam1714 k tomu dodává, že v té době šlo o tříměsíční kontrakty, kdežto FT pracuje s pětiletými, tedy s nejdelším tenorem. bobthepanda připomíná, že LIBOR byl manipulovaný. Vrátit se věcně ke slabému článku se pokouší i petesergeant: „záleží, co tím ‚to‘ myslíte“ — pokud jde o akcie držené původními investory do frontier AI firem, pak docela možná ano; pokud o AI obecně, pak asi jen tak, jako skončil internet po prasknutí bubliny. K Oracle, které bonzini zpochybňuje jako AI firmu či hyperscalera, dodává, že OCI je asi čtvrtinou velikosti Google Cloud a patří do druhé ligy, která je podle grafu z FT v problémech, kdyby AI sázky nevyšly.
+
+Část vlákna čekala něco jiného. ArcHound přiznává, že si pod „pojištěním AI“ představoval spíš pojistky na škody způsobené AI systémy, a zajímá ho, jak budou vypadat ceny pojištění kybernetických rizik v roce 2027. ffsm8 ho opravuje: zajišťuje se tady finanční úspěch Anthropic a OpenAI a všech těch datacentrových staveb, přičemž hyperscaleři dnes platí více než desetinásobek a musí to jednou skončit, pokud nepřijde skutečná exploze tržeb, ne jen produktivity vývoje softwaru, která zatím nepřišla.
+
+Z vlákna si čtenář odnese spíš varování než jasný verdikt: zdražující pojištění může být stejně dobře odrazem přehuštěné nabídky dluhu jako soudem nad tím, co AI investicím vyjde.

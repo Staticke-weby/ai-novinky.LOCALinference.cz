@@ -1,0 +1,18 @@
+# 51090466
+**Ansible Galaxy byl kompromitován, registry je mimo provoz**
+
+Hacker News · geerlingguy · 28. 12. 2026, 18:00 · 505 bodů / 131 komentářů · [diskuse](https://news.ycombinator.com/item?id=51090466)
+
+Ansible Galaxy, veřejný registr kolekcí a rolí pro automatizaci infrastruktury, se 26. prosince stal terčem útoku, při kterém útočník využil dosud neopravděnou zero-day zranitelnost a dostal se do produkční infrastruktury registru. Podle Lava Security, která incident odhalila, hrozí, že se přes důvěryhodné kolekce začaly šířit škodlivé aktualizace. Firma to ještě tentýž den nahlásila společnosti Red Hat, od té doby je Galaxy offline. Red Hat incident potvrdil 28. prosince a uvedl, že registr zůstane vypnutý po dobu vyšetřování.
+
+Zásah je citlivý proto, že Ansible Galaxy pohání automatizaci v datových centrech a cloudu — od konfigurace serverů a sítí po GPU clustery a úložiště. Lava Security proto doporučuje, aby si organizace zkontrolovaly kolekce stažené od 7. prosince, tedy i ty, které si přitáhly CI/CD pipeline, interní repozitáře nebo zrcadla třetích stran. Uložené archivy mají porovnat podle SHA-256 s checksumem z doby schválení, u podepsaných kolekcí ověřit manifest důvěryhodným klíčem a při nesrovnalosti počítat s tím, že systémy mohly být kompromitovány, a proto rotovat přístupy, ke kterým se automatizace dostala. Detaily zranitelnosti zatím Lava spolu s Red Hatem drží pod pokličkou kvůli koordinovanému zveřejnění.
+
+Diskuse na Hacker News se ale rychle stočila k otázce, co za útokem vlastně stojí. Uživatel bognition přišel s přirovnáním k letectví: ochrana se celá staletí soustředila na dvourozměrný perimetr, dokud ho letadlo nezvedlo do třetího rozměru. Odpověď uživatele Palomides to obrátila — AI podle něj nepřináší nové kategorie útoků, jen zvyšuje objem, „spíš jako vynález kulometu, který posunul rovnováhu mezi útokem a obranou“. Betelbuddy dodal, že dokud neuvidí podrobnou forenzní zprávu, považuje to za běžné staré zranitelnosti útočené masově agenty, a tvrdí, že „výmluva s AI“ firmám kryje nedostatečné investice do bezpečnosti.
+
+Jiní hledali příčinu v běžných chybách. Uživatel api napsal, že většina těchto průniků je nudná — někdo nechal otevřené dveře, záplata chyběla, klíč unikl z dřívějšího incidentu — a dřív chránil systém jen omezený počet útočníků: „Představte si, že teď máte stovky milionů průměrných hackerů na pervitinu.“ troupo srovnání odmítl s tím, že nejde o nový rozměr, ale o staré měřítko: miliardy připojených zařízení se zabezpečením z počátku dvoutisícových let.
+
+Vedle toho se ve vlákně rozjela praktická debata o self-hostingu. devsda psal, že po letech přesvědčování o vlastních open-source službách je možná čas přesunout je přes nový rok za VPN. blfr namítl, že AI naopak správu takových služeb výrazně zjednodušuje — „upgradovat OpenWRT nebo něco netriviálně přenastavit byla dřív úloha na celý den, teď je to jeden nebo dva prompty“. bartread ale upozornil, že skutečné riziko není v jednotlivých serverech, ale v závislostech na obrovských službách jako Ansible nebo Tailscale, které jsou „velké, šťavnaté cíle“ — a tenhle průnik to podle něj dokazuje.
+
+Pro vývojáře, kteří Galaxy používají, zněly nejkonkrétnější rady od frostbyte64: „Repozitáře balíčkových manažerů jsou teď nejrizikovější.“ spudlyo popsal, že tři moduly z Galaxy si vendoroval do projektu a dohlédl na to, aby linter nespouštěl instalátor kolekcí ani nestahoval validační schémata. A paaloeye položil otázku, která se vrací v každém podobném případě: „Nasazuje vůbec někdo s tržbami nad 1 000 dolarů Ansible Galaxy přímo do produkce?“
+
+Pro čtenáře z toho plyne jednoduché poučení: dokud registr mlčí, je potřeba ověřovat archivy podle vlastních záznamů, ne podle toho, co Galaxy vydá dnes.

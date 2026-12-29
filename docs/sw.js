@@ -1,7 +1,7 @@
 // Generuje scripts/build-site.py — needituj ručně.
 // Web se vždy načítá ze sítě, aby se změny projevily hned; cache slouží
 // jen jako záložka, když síť není.
-const CACHE = "ai-novinky-20261228-061129";
+const CACHE = "ai-novinky-20261229-061258";
 
 self.addEventListener("install", () => self.skipWaiting());
 

@@ -1,0 +1,16 @@
+# 51091536
+**Mistral AI přiznal únik dat, uživatelé musí měnit přihlašovací údaje**
+
+Hacker News · pluc · 28. prosinec 2026, 19:06 · 154 bodů / 26 komentářů · [diskuse](https://news.ycombinator.com/item?id=51091536)
+
+Mistral AI začala 24. prosince e-mailem upozorňovat zákazníky, že se útočník dostal do jejich sandboxů Vibe. Podle vyjádření firmy šlo o „neoprávněný přístup neidentifikované třetí strany k omezenému počtu Vibe sandboxů vytvořených 3. a 4. listopadu 2026" — dosažitelné byly jen sandboxy aktivní během útoku, starší ani novější ne. Firma uživatelům doporučila podezřelé aktivity na účtech prověřit a tajné klíče a přihlašovací údaje revokovat nebo rotovat.
+
+Server BleepingComputer dodává, že Mistral nechce sdělit, kolik zákazníků incident zasáhl, a útok zatím nikomu nepřisoudil. Mluvčí firmy uvedl, že problém se týkal sandboxů používaných Vibe Code a Vibe Work, tedy „velmi malé části naší infrastruktury", útok byl prý zadržen v řádu hodin, ukradené přihlašovací údaje byly zneplatněny a postižené sandboxy vyřazeny z provozu. Jde o druhý přiznaný incident Mistralu v tomto roce — v květnu firma potvrdila, že útočníci kompromitovali systém správy kódu v souvislosti s kampaní Mini Shai-Hulud.
+
+Hlavní otázka diskuse zní, co vlastně v sandboxu mohlo být. Mistral sám přiznává, že nedokáže přesně říct, jaká data tam byla ani co se stáhlo: podle použité úlohy a konfigurace prý mohlo jít o zdrojové kódy (GitHub repozitáře), soubory nahrané do Vibe a obsah i historii relací. Uživatel ngupta84 si z toho odnesl hlavně časovou linku: e-mail 24. prosince o sandboxech ze 3. a 4. listopadu znamená „přes 50 dní, než uživatelé dostali výzvu k rotaci".
+
+mkagenius se nad formulací o sandboxech zamyslel obecněji: lidé mají podle něj falešný pocit bezpečí, protože sandbox je skvělé řešení, ale když v něm necháte citlivé API klíče nebo hesla, jednou to kousne — stejně jako otevřený přístup do internetu. Ideální je, když se o obojí postará poskytovatel, třeba proxy pro vkládání tajných údajů a zakázaný odchozí provoz ve výchozím nastavení. rafaelmn nesouhlasí: sandbox mu pocit bezpečí nedává proto, že by byl obsah uvnitř v bezpečí, ale že cokoli v něm jde zneužít jen velice omezeně a je izolované od privilegovaných systémů.
+
+Druhá linka diskuse je o komunikaci a reputaci. saaaaaam kritizuje novinářský titulek, protože skutečná formulace Mistralu mluví o omezeném počtu sandboxů ze dvou listopadových dní — titulek o „malém úniku" by podle něj neprodával. lelandfe mu oponuje, že počet zasažených zákazníků neznáme a nemusí být malý. luplex si všímá, že to Mistralu uškodí víc než jiným firmám, protože na bezpečnostní sliby sází v marketingu (billboardy po celém Německu) a míří na klienty s vysokými nároky na compliance.
+
+Zbytek vlákna se točí kolem srovnávání AI laboratoří. CachedaCodes litoval, že to potkalo zrovna „jednu z těch ne kresleně zlých AI labů" a připomněl Amodeiho dřívější poznámku, že by konkurenci mohli „vymazat". amock si myslí, že totéž nebo horší se pravděpodobně stalo i u dalších firem a prostě to nezaznamenaly nebo nezveřejnily, jacquesm dodává, že EU má povinnost incidenty hlásit, takže z ticha mimo EU nelze nic odvozovat. RomanKornev to celé zabil jedním řádkem: „Vibe sandboxy dostávají vibe security." a dualvariable uzavírá: když se AI laby blíží RSI, proč je pořád někdo hackuje jako každého jiného?

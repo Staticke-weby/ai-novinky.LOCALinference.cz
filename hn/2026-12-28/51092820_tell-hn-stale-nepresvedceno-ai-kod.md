@@ -1,0 +1,16 @@
+# 51092820
+**Tell HN: Stále mě nepřesvědčilo, že AI kódování je ta pravá revoluce**
+
+Hacker News · Whazzzup · 28. prosince 2026, 20:28 · 273 bodů / 226 komentářů · [diskuse](https://news.ycombinator.com/item?id=51092820)
+
+Whazzzup na Hacker News píše, že výstup AI kódu pořád není tak dobrý, jak se tvrdí: člověk nedokáže rozumovat nad vším, co LLM vygenerují, a firma, která svůj kód nezná v žádné silnější míře, podle něj nemá udržitelné řešení. Dnešní stav drží hlavně jádra inženýrů, kteří zažili dobu před zlepšením modelů a mají v hlavě mentální model systému. Předpovídá návrat k „cursor-esque“ rovnováze — člověk věcem rozumí a IDE mu pomáhá najít chyby, překlepy a vymýšlet —, část softwaru se vrátí on-prem a malé modely už prý stačí. Přiznává i pozitiva: Replit a Lovable dávají smysl, protože kromě WordPressu a Substacku nebylo jak rychle rozjet blog nebo landing page, a prokousávat se dokumentací bez pořádného vyhledávání je díky modelům mnohem snazší.
+
+Nejvíc reakcí vyvolala právě teze o neznalosti vlastního kódu. Uživatel jmartrican ji chce vyvrátit vzpomínkou na firmy s legacy softwarem, kterému nikdo nerozuměl — tam šlo o to, že to funguje a každá změna je riskantní, a porozumění se kupuje jen na těch částech, kde je potřeba. „Nepřeceňujme, kolik toho lidé o kódu, který napsali, už tehdy věděli a pamatovali si,“ uzavírá. JohnMakin ihned přidává: „Někdo ano.“ A diskuze se zvrhne v hádku o tom, jestli to „někdo“ ještě pracuje ve firmě — nuancebydefault míní, že „velmi často tam prostě už nepracuje“, a stroj tak vlastně nahrazuje část jeho mozku, která kódu rozuměla.
+
+Praktičtější námitku přidal sjducb: takové firmy se podle jeho zkušenosti hýbou pomalu, ale vydělávají. „S AI se do legacy situace dostanete sami za tři týdny, dávno před tím, než produkt vyjde,“ napsal. Samosa_fan to označil za nejstručnější popis problému, jaký zatím viděl, a shrnul ho jako „LLM vám dá softwarový projekt rychleji“ — včetně technického dluhu, závislostí a bezpečnostních otázek. Na dotaz, co je technický dluh v éře agentů, přišla odpověď KomisarzRyba: „Všechno,“ a RomanKornev dodal: „Tokeny. Dluh splácíte dalšími tokeny.“
+
+Ne panika, ale vlastní zkušenost: camgunz nechal Opus postavit server podle OpenAPI specifikace, asi 10 tisíc řádků. Funguje a „promptování, aby to v dvaceti sekundách úplně změnilo práci s databází, je paráda“, ale kód je spaghetti — model si napsal vlastní TOML encoder i JSON encoder a halucinuje, co ve specifikaci není. „Používám nejlepší model a dělá věci, které dělají jen špatní inženýři.“ Podobně to vidí jesusuncle: agenti napíšou „dobrý“ kód, ale ani vzdáleně udržovatelný — model se pořád omlouvá, že „to neměl udělat“, a plodí „spaghetti monster“. memjay přidal, že jeho tým zpomaluje kvůli dluhu, který se s AI nashromáždil.
+
+Zaznělo i „neustále posouváme branky“ od jmathai — dřív AI neuměla napsat správný kód, dnes se řeší, jestli mu rozumí, a podle něj ho prochází lépe než člověk. Na to Liskni_si reaguje, že tvrzení autora a tvrzení obhájců se nevylučují: „Stále si nemyslím, že výstup AI je tak dobrý“ a „dává lepší kód než většina programátorů světa“ můžou platit zároveň.
+
+Kdo čekal jednoznačný verdikt, odchází s rozporem, který nikdo nevyřešil: starý kód nikdo pořádně neznal, ale nový nezná nikdo a je ho výrazně víc.

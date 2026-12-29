@@ -1,0 +1,298 @@
+{
+ "date": "2026-12-28",
+ "clanky": 34,
+ "temata": [
+  {
+   "title": "Claude Desktop skrýval modul Umber Finch, Anthropic ho po odhalení vypnul",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yvfv1d",
+    "hn": "51080837"
+   }
+  },
+  {
+   "title": "Sam Altman prý buduje bunkr se zbraněmi, zlatem a antibiotiky",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yv9yhs"
+   }
+  },
+  {
+   "title": "Anthropic prý krade výzkumníkům nápady a ruší jejich účty",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51086611"
+   }
+  },
+  {
+   "title": "MIT profesor s rojem AI agentů na GitHubu předběhl Anthropic v proteinovém skládání",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yvwnw8"
+   }
+  },
+  {
+   "title": "Geoffrey Hinton chce zakázat open-weight modely, komunita se bouří",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yvlbd5",
+    "hn": "51090253"
+   }
+  },
+  {
+   "title": "Geoffrey Hinton tvrdí, že AI jsou vědomé a nezávislé mimozemské bytosti",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yv8fw8"
+   }
+  },
+  {
+   "title": "Mistral AI přiznal únik dat, uživatelé musí měnit přihlašovací údaje",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51091536"
+   }
+  },
+  {
+   "title": "Gemini AI údajně nabídla utajované vojenské dokumenty, síť se baví",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yv66xo"
+   }
+  },
+  {
+   "title": "Uvnitř mysli DeepSeek inženýra: open-source, RSI a velký spánek",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51093131"
+   }
+  },
+  {
+   "title": "ChatGPT omezil informace o časování útoků, uživatelé narážejí na restrikce",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yvjj5h"
+   }
+  },
+  {
+   "title": "AI v roce 2050: tři posedlosti a utopie o pasportech agentů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51079804"
+   }
+  },
+  {
+   "title": "Neurální sítě běží v Super Mario Bros. přes podvržení kódu do RAM",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51079811"
+   }
+  },
+  {
+   "title": "Neil deGrasse Tyson: Co když AI není zlá, ale my jsme problém?",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yvat2x"
+   }
+  },
+  {
+   "title": "Jsem vyčerpaný: vývojář popsal únavu z AI a nekončícího zrychlování",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51083345"
+   }
+  },
+  {
+   "title": "Kreativní tvorba v úpadku: AI reakce na AI umělce a slop na platformách",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yvdqbq"
+   }
+  },
+  {
+   "title": "Dooomerství je vyčerpávající víc než AI, míní autor na HN",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51089986"
+   }
+  },
+  {
+   "title": "Gemini Agent obvolal šest obchodů najednou a domluvil úpravu kabátu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yvv1jm"
+   }
+  },
+  {
+   "title": "Tell HN: Stále mě nepřesvědčilo, že AI kódování je ta pravá revoluce",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51092820"
+   }
+  },
+  {
+   "title": "Unsloth vydal Qwen4-35B-A3B GGUFs s novým Dynamic v3.5",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yvptcd"
+   }
+  },
+  {
+   "title": "AI se stává druhým mozkem na úkor toho prvního, varuje Stack Overflow",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51094216"
+   }
+  },
+  {
+   "title": "Opus 5.6 vyřešil rušení VHS přes Wi-Fi router: změřil 9,766 Hz",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yvnnog"
+   }
+  },
+  {
+   "title": "SomebodyGPT: lidé si na šedesát sekund zahrají na umělou inteligenci",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51086663"
+   }
+  },
+  {
+   "title": "Komunita LocalLLM je jako starý web, uživatelé děkují za sdílení",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yv8rns"
+   }
+  },
+  {
+   "title": "Šachy s modelem Astra a Fable: deset partií jako test inteligence LLM",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51083908"
+   }
+  },
+  {
+   "title": "ChatGPT Skydive se spustil omylem, uživatel se bojí banu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yveejw"
+   }
+  },
+  {
+   "title": "Andy Rice vstupuje do Thinking Machines. Chce AI, která pracuje pro lidi, ne pro laby",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51084032"
+   }
+  },
+  {
+   "title": "Microsoft CEO připustil, že AI možná nezlepšuje životy lidí",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yvw9k2"
+   }
+  },
+  {
+   "title": "FastAPI nově podporuje MCP, AI agenti mohou volat funkce vaší API",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51086720"
+   }
+  },
+  {
+   "title": "Ansible Galaxy byl kompromitován, registry je mimo provoz",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51090466"
+   }
+  },
+  {
+   "title": "M4 Max na Linuxu: optimalizace slibují až 2,8násobnou výdrž baterie",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51080048"
+   }
+  },
+  {
+   "title": "OpenSSH 10.7: přibylo AI hlášení chyb, projekt žádá lidský triage",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51087429"
+   }
+  },
+  {
+   "title": "Anthropic by měl po IPO postavit ve San Franciscu obří rezidenční věž",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51081568"
+   }
+  }
+ ]
+}

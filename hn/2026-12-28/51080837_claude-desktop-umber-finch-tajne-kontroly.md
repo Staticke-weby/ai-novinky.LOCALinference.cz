@@ -1,0 +1,18 @@
+# 51080837
+**Claude Desktop skrýval modul Umber Finch a prováděl tajné kontroly počítačů**
+
+Hacker News · stefan_ · 28. prosince 2026, 03:32 · 2968 bodů / 781 komentářů · [diskuse](https://news.ycombinator.com/item?id=51080837)
+
+Claude Desktop měl v prosinci 2026 v sobě zabalený šifrovaný modul jménem Umber Finch, který se mohl spustit až po přihlášení uživatele, kdy k němu Anthropic ze serveru poslal klíč. Modul sbíral údaje o počítači — od hardwaru a firmwaru po stav bezpečnostních prvků, přítomnost debuggerů nebo proxy. Inženýr Anthropicu podle diskutované tweety potvrdil, že šlo o test na části účtů zaměřený na odhalování account farms a přeprodejců, tvrdí, že nečetl konverzace, a že je kontrola vypnutá.
+
+Podle shrnutí, které odkazuje na výstup z reverzního inženýrství, se modul objevil mezi 15. a 28. prosincem ve verzích 19.28495.x, 19.39161.0–19.39161.7, 19.56994.x a 20.3155.0–20.3155.1, v 19.39161.8 a 20.3155.2 už nebyl. Původně ho odhalil výzkum LiteLoaderCC, který modul rozšifroval a popsal; Anthropic ho pak na popud kritiky stáhl. HN příspěvek odkazuje na tweet Addyho Osmaniho, kde se to přiznalo věcně a bez omluvy.
+
+To je také první, co komunita vytkla. „Takhle se přiznat a ještě se neomluvit??“ žasne tkamado a kordlessagain dodává, že firma není z ničeho odpovědná a tohle je „effective altruism bullshit“. the8472 mírní: zaměstnanci jsou na Twitteru upovídaní, jejich slova nemusejí být oficiálním postojem firmy, a upřímnost je lepší než prázdné PR. poes_caves mluví o „výrazném pocitu oprávněnosti“ od CEO dolů, SpicyLemonZest vtipkuje, že rozhodnutí nejspíš učinilo hejno Claudů, za které se nikdo nemá kdo omluvit.
+
+Hlavní spor je právní a terminologický. thatsabadlook: „Tohle nemůže být legální. Absurdní.“ plagiarist ho doplňuje, že CFAA je jen na drobné. throw_m239339 varuje před GDPR a volá po tom, aby někdo upozornil úřady na úrovni EU, avallachovi to připadá spíš jako DRM a méně invazivní než běžná ochrana her: prý jde o data k licencování, a proč stealth, je divné. varenc je konkrétnější — trojan v jeho pojetí znamená možnost vzdáleně spustit libovolný kód, zatímco tohle jen sbírá předem dané signály. „Řekl bych, že jde o sketchy device fingerprinting a telemetrii bez souhlasu uživatele,“ píše a přirovnává to k anti-cheatům ve hrách.
+
+drusepth se ptá, kde končí telemetrie a začíná trojan; toomuchtodo odpovídá jedním slovem: informovaný souhlas. npteljes hranici posouvá až k otázce, čím se liší malware od autoaktualizovaného proprietárního softwaru, a říká, že rozdíl je jen v úmyslu tvůrce a v souhlasu uživatele. zdragnar to vidí pragmatičtěji: herní firmy dělají totéž a říkají tomu anti-cheat, Anthropic „vibe-codil“ telemetrii proti svým ToS a vyšlo to sloppy jako obvykle. faangguyindia hledá technické pozadí: podle něj firma koupila Bun, aby šla JS část Claudu zkompilovat do AOT binárky, a agent tak neměl snadno odpovědět na otázku „co to tam způsobuje“.
+
+Zbytek vlákna se nese ve zklamání nad firmou: saithound tvrdí, že tenhle obchodní model je udržitelný, protože kupující, uživatelé a ti, kdo nesou dlouhodobé následky, jsou tři různé skupiny. moogly k volání po úřadech lakonicky podotýká, že „neexistuje internetová policie“, bflesch věří, že Anthropic lze kdykoli zkrotit, a Spartan-S63 shrnuje: další den, další odhalení, jak se chová „divně“ — otázka je, jak dlouho vydrží zabíjet svou zlatou slepici.
+
+Odrazem toho je i vlna vedlejších příspěvků. Na GitHubu během dne vyrostl skript Umber-Finch-check, který v datech a logech Claude Desktopu zjistí, jestli kontrola na stroji vůbec startovala, a web Time to DeClaude shromáždil přehled kritiky Anthropicu. Na HN se motiv „už dost“ aktuálně bere vážně.

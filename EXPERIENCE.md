@@ -47,10 +47,9 @@ Pipeline původně běžela na `omp` (OpenChamber). Přepsali jsme ji na OpenCod
   Proto Reddit běží se zpožděním **3 dny** (`--days`, výchozí 3), kdy jsou data sednutá.
   HN má data čerstvá a jede výchozí **1 den** zpět.
 - **`subagent` běží na modelech z `.opencode/agents/`.** `souhrn-writer` i `cz-translator` používají
-  `opencode-go/muse-spark-1.3-contributor`; překlad titulků se tím drží levný.
-- **muse-spark musí být povolený ve workspace.** Model „trains on request data“, takže ho workspace
-  privacy defaultně blokuje a oba agenti pak spadnou na `Upstream request failed`. Řešení: v OpenCode
-  Go zapnout *Allow paid endpoints that train on request data* (nebo model v agentech přepnout).
+  `opencode-go/deepseek-v4.1-flash` (stejný model jako řídicí agent v `scripts/daily.sh`).
+  Do 3. 12. 2026 běželi na `opencode-go/muse-spark-1.3-contributor`, ten ale z nabídky OpenCode Go
+  zmizel; proto se oba agenti přesunuli na deepseek-v4.1-flash.
 - **Pozor na `description` v YAML frontmatteru agenta.** Neuvozovkovaná hodnota s `: ` uvnitř
   (např. `… Czech article: what happened …`) rozbije parsování a agent se vůbec nezaregistruje jako
   subagent (`Agent <x> cannot run as a subagent`). Dávej description do uvozovek.

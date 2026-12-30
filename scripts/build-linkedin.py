@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
 """Vygeneruje příspěvek na LinkedIn z publikovaných denních přehledů.
 
-Styl je pevná šablona (opakovatelná): jedna úvodní věta, pak témata s prefixem
-zdroje (`RD:` / `HN:`) a nakonec odkazy na Docs MD.
+Styl je pevná šablona (opakovatelná): úvodní věta z nabídky
+`scripts/linkedin-uvody.json`, pak témata s prefixem zdroje (`RD:` / `HN:`) a
+nakonec odkazy na Docs MD. Výchozí úvodní věta se vybírá deterministicky podle
+data (každý den jiná), lze ji přebít přes `--uvod N` (1–8).
 
 Témata se vybírají jako **nejlepší podle skóre** (z tabulky v `00-index.md`),
-střídavě mezi zdroji. Odkazy bere z `logs/publish.json`. Bez argumentů použije
+střídavě mezi zdroji. Ve sloučeném denním přehledu (`--den`) se do příspěvku
+dávají **všechna témata dne** (žádný strop), aby v postu byly všechny titulky
+článků. Odkazy bere z `logs/publish.json`. Bez argumentů použije
 poslední publikovaný den pro každý zdroj; lze předat i konkrétní složky.
 
 Příspěvek vypíše na stdout a zároveň uloží do `logs/linkedin.txt` (poslední
@@ -14,6 +18,8 @@ vygenerovaný), aby ho orchestrující agent mohl vložit do chatu.
 Použití:
     python3 scripts/build-linkedin.py
     python3 scripts/build-linkedin.py --den 2026-10-26
+    python3 scripts/build-linkedin.py --den 2026-10-26 --uvod 3
+    python3 scripts/build-linkedin.py --den 2026-10-26 --uvody
     python3 scripts/build-linkedin.py rd/2026-10-02 hn/2026-10-04
 
 `--den` bere sloučený denní přehled (`dny/<datum>/prehled.md` a `temata.json`)
@@ -21,6 +27,7 @@ a dá do příspěvku **jeden odkaz** na celý den; stejná témata z Redditu a 
 jsou v něm už sloučená.
 """
 
+import datetime
 import importlib.util
 import json
 import re
@@ -45,7 +52,7 @@ PROJECT = Path(__file__).resolve().parent.parent
 LOG = PROJECT / "logs" / "publish.json"
 # Poslední vygenerovaný příspěvek (orchestrující agent ho odsud vloží do chatu).
 OUT = PROJECT / "logs" / "linkedin.txt"
-MAX_HIGHLIGHTS = 10
+# Příspěvek obsahuje všechna témata dne (žádný strop).
 SOURCE_NAMES = {"rd": "Reddit", "hn": "Hacker News"}
 SOURCE_ABBR = {"rd": "RD", "hn": "HN"}
 # Buňka tabulky s titulkem má dvě podoby:
@@ -68,8 +75,19 @@ def cell_title(cell):
     # Není to odkaz – buňka je holý titulek, případné závorky v něm necháme.
     return cell.strip()
 
-INTRO = "Denní přehled AI novinek z {sources}."
+UVODY_FILE = Path(__file__).resolve().parent / "linkedin-uvody.json"
 SOURCE_INTRO = {"rd": "Redditu", "hn": "Hacker News"}
+
+
+def load_uvody():
+    """Načte seznam úvodních vět (šablon s `{sources}`) z JSONu."""
+    try:
+        data = json.loads(UVODY_FILE.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        raise SystemExit(f"nepodařilo se načíst {UVODY_FILE.name}: {exc}")
+    if not isinstance(data, list) or not data or not all(isinstance(x, str) for x in data):
+        raise SystemExit(f"{UVODY_FILE.name} musí být neprázdný seznam řetězců")
+    return data
 
 
 def load_published():
@@ -149,29 +167,61 @@ def scored_articles(day):
 
 
 def highlights(days):
-    """Nejlepší témata podle skóre, střídavě mezi zdroji (max MAX_HIGHLIGHTS)."""
+    """Témata podle skóre, střídavě mezi zdroji (všechna, bez stropu)."""
     per_day = []
     for day in days:
         abbr = SOURCE_ABBR.get(day.split("/", 1)[0], day.split("/", 1)[0].upper())
         per_day.append([(abbr, title) for _, title in scored_articles(day)])
     out, i = [], 0
-    while len(out) < MAX_HIGHLIGHTS and any(i < len(t) for t in per_day):
+    while any(i < len(t) for t in per_day):
         for t in per_day:
-            if i < len(t) and len(out) < MAX_HIGHLIGHTS:
+            if i < len(t):
                 out.append(t[i])
         i += 1
     return out
 
 
-def intro(days):
-    """Úvodní věta podle zdrojů, které příspěvek obsahuje."""
+def sources_label(days):
+    """Genitivní podoba zdrojů pro šablonu `{sources}`."""
     sources = [s for s in ("rd", "hn") if any(d.startswith(s + "/") for d in days)]
-    joined = " a ".join(SOURCE_INTRO.get(s, s) for s in sources) or "Redditu a Hacker News"
-    return INTRO.format(sources=joined)
+    return " a ".join(SOURCE_INTRO.get(s, s) for s in sources) or "Redditu a Hacker News"
 
 
-def build(days):
-    lines = [f"{intro(days)} Co se řešilo:"]
+def pick_uvod_index(days, variant=None):
+    """Index úvodu (0-based). Bez `variant` deterministicky podle datumu."""
+    uvody = load_uvody()
+    if variant is not None:
+        if not 1 <= variant <= len(uvody):
+            raise SystemExit(f"--uvod musí být 1–{len(uvody)}")
+        return variant - 1
+    for day in days:
+        date = day.rsplit("/", 1)[-1]
+        try:
+            return datetime.date.fromisoformat(date).toordinal() % len(uvody)
+        except ValueError:
+            continue
+    return 0
+
+
+def intro(days, variant=None):
+    """Úvodní věta podle zdrojů a vybrané varianty (1-based `variant`)."""
+    uvody = load_uvody()
+    idx = pick_uvod_index(days, variant)
+    return uvody[idx].format(sources=sources_label(days))
+
+
+def list_uvody(days):
+    """Vypíše očíslovanou nabídku úvodních vět (s výchozí volbou)."""
+    uvody = load_uvody()
+    idx = pick_uvod_index(days)
+    sources = sources_label(days)
+    for i, template in enumerate(uvody, 1):
+        mark = "  (výchozí)" if i - 1 == idx else ""
+        print(f"{i}. {template.format(sources=sources)}{mark}")
+
+
+def build(days, variant=None):
+    lines = [intro(days, variant)]
     lines += [f"• {abbr}: {title}" for abbr, title in highlights(days)]
     lines += ["", "Celé přehledy:"]
     for day in days:
@@ -193,7 +243,7 @@ def den_data(date):
         return None
 
 
-def build_den(date):
+def build_den(date, variant=None):
     """Jeden příspěvek na den: témata ze sloučeného přehledu a jeden odkaz."""
     days = [
         d
@@ -203,9 +253,9 @@ def build_den(date):
     if not days:
         raise SystemExit(f"pro {date} chybí rd/ i hn/")
     data = den_data(date)
-    lines = [f"{intro(days)} Co se řešilo:"]
+    lines = [intro(days, variant)]
     if data and data.get("temata"):
-        for topic in data["temata"][:MAX_HIGHLIGHTS]:
+        for topic in data["temata"]:
             abbr = "+".join(SOURCE_ABBR.get(s, s.upper()) for s in topic["sources"])
             lines.append(f"• {abbr}: {topic['title']}")
         themes = len(data["temata"])
@@ -223,21 +273,60 @@ def build_den(date):
     return "\n".join(lines)
 
 
+def published_den_days():
+    """Dny posledního publikovaného sloučeného dne (pro výpis úvodů)."""
+    published = load_published()
+    if published and str(published[-1].get("day", "")).startswith("dny/"):
+        date = published[-1]["day"].split("/", 1)[1]
+        return [f"rd/{date}", f"hn/{date}"]
+    return latest_days()
+
+
 def main(argv):
-    if argv and argv[0] == "--den":
-        if len(argv) != 2:
-            raise SystemExit("použití: build-linkedin.py --den YYYY-MM-DD")
-        text = build_den(argv[1])
+    den = None
+    uvod = None
+    list_only = False
+    days_arg = []
+    i = 0
+    while i < len(argv):
+        arg = argv[i]
+        if arg == "--den":
+            if i + 1 >= len(argv):
+                raise SystemExit("použití: build-linkedin.py --den YYYY-MM-DD [--uvod N]")
+            den = argv[i + 1]
+            i += 2
+        elif arg == "--uvod":
+            if i + 1 >= len(argv):
+                raise SystemExit("použití: build-linkedin.py --uvod N (1–8)")
+            try:
+                uvod = int(argv[i + 1])
+            except ValueError:
+                raise SystemExit("--uvod čeká číslo 1–8")
+            i += 2
+        elif arg == "--uvody":
+            list_only = True
+            i += 1
+        else:
+            days_arg.append(arg)
+            i += 1
+
+    if list_only:
+        days = [f"rd/{den}", f"hn/{den}"] if den else (days_arg or published_den_days())
+        list_uvody(days)
+        return 0
+
+    if den:
+        text = build_den(den, uvod)
     else:
         published = load_published()
-        if not argv and published and str(published[-1].get("day", "")).startswith("dny/"):
+        if not days_arg and published and str(published[-1].get("day", "")).startswith("dny/"):
             date = published[-1]["day"].split("/", 1)[1]
-            text = build_den(date)
+            text = build_den(date, uvod)
         else:
-            days = argv or latest_days()
+            days = days_arg or latest_days()
             if not days:
                 raise SystemExit("žádné publikované dny (logs/publish.json) — zadej složky ručně")
-            text = build(days)
+            text = build(days, uvod)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(text + "\n", encoding="utf-8")
     print(text)

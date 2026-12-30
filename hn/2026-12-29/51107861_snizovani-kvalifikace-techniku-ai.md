@@ -1,0 +1,18 @@
+# 51107861
+**Velké snižování kvalifikace techniků: vývojář popsal únavu z AI**
+
+Hacker News · jpmcb · 29. prosince 2026, 19:35 · 173 bodů / 194 komentářů · [diskuse](https://news.ycombinator.com/item?id=51107861)
+
+Vývojář jpmcb napsal na svém blogu text „The great de-skilling of tech workers". Tvrdí v něm, že rok 2026 bude pamatován jako rok, kdy se agentické kódování stalo všední realitou — a kdy začalo velké snižování kvalifikace techniků. Viní z toho Anthropic a OpenAI, které programátory „zvykly na velké tlačítko easy mode": Claude Code a Codex. Autor přiznává, že to má dopad i na jeho vlastní ruce — za rok budování firmy se opřel o agenty, ale kódu víc nerozumí a jeho znalosti Go a Rustu ochably. Je naštvaný a myslí si, že by měl být naštvaný každý, protože to dopadne na každý program nebo digitální službu, kterou používáme.
+
+Problém podle něj není jen profesní. Software je rozbitější, složitější a plnější chyb než kdy dřív, vícedenní výpadky jsou normální a doba, kdy incident znamenal „all hands on deck" a poctivý post-mortem, je pryč. Všude vidí přeplácané splash stránky, hry bez identity a frameworky „agents first" často s chybějícími bezpečnostními vlastnostmi. Přirovnává to k nábytku z IKEA: rychle postavíte velkou věc, ale dřevotříska nevydrží. Věští, že juniorský talentový řetězec vyschne a že ti, kdo budou „rozumět", skončí vyčerpaní s mopem a budou uklízet slop po ostatních.
+
+Diskuse se ale rychle zvrtla od diagnózy k otázce, co s tím. Uživatel cjs_ac napsal, že s příspěvkem má jediný problém: „říká přesně to samé jako desítky blogpostů, které tu letos vyšly. Všichni víme, co je problém, všichni víme, že se nemůžeme vrátit do starých časů, ale nikdo nemá rozumný nápad, kam dál." Autor mu v odpovědi přiznal, že mu to přišlo jako katarze — jeho žena se ho ptala, proč to vůbec píše, a on jí řekl, že „mluvit o tom s ostatními je pro něj terapeutické". Zároveň přiznal, že „Pandořina skříňka je otevřená".
+
+Proti „nemůžeme jít zpátky" se ale ohradil uživatel bigstrat2003: „My to nevíme." Podle něj není důvod psát software s LLM — rychlost podle něj nepřinášejí, pokud nejde o čisté „vibe coding", a spoléhání na ně okrádá člověka o dovednosti. Uživatel archagon šel dál: AI je technologie, ne přírodní síla, a potřebuje miliardy dolarů na provoz — „nikdy nemůže být levná". Uživatel JackFr měl k postu jiný problém: „Je to jen hromada hořkého naříkání." AI mu podle něj píše lepší testy a je rychlejší debugger než on, design je slabší, ale „naším úkolem nikdy nebyl kód, bylo to řešení problémů uživatelů".
+
+Nejpraktičtější nápad přišel od fzeindl, který navrhl srovnání s autopilotem v letadlech: piloti musí určitý počet hodin odlétat ručně, aby neztratili dovednost. Přeneseno na vývoj: „LLM by mohly dělat většinu ticketů, ale vývojáři by 10 % měli dělat ručně." Uživatel mattm to doplnil konkrétněji — 30 až 45 minut ručního programování denně by podle něj stačilo, aby člověk kódu pořád rozuměl do hloubky.
+
+Proti tomu stojí zkušenost uživatele outside2344, který se „cítí v tomhle prostředí trochu divně, protože se učí jako divý" — jen se změnilo, co se učí: místo syntaxe přešel k algoritmům, snižování složitosti a architektuře, z backendu k datové vědě a UX. Uživatel _vertigo byl skeptický k představě šedovlasých veteránů s mopy: do takové hromady kódu se podle něj nedostanou ani oni a s horami kódu od LLM je potřeba bojovat zase pomocí LLM a investovat do verifikace.
+
+Z diskuse tak nevychází jasný verdikt, ale jedna zajímavá shoda: řeč už není o tom, jestli AI mění práci programátorů, ale co z ní zůstane lidské — a jestli si člověk udrží aspoň kousek ručního kódu jako pojistku proti zapomnění.

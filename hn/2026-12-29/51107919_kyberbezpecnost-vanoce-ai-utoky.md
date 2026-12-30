@@ -1,0 +1,18 @@
+# 51107919
+**Kyberbezpečnost zažívá Vánoce z pekla kvůli AI útokům**
+
+Hacker News · sharongoldman · 29. prosinec 2026, 19:40 · 52 bodů / 16 komentářů · [diskuse](https://news.ycombinator.com/item?id=51107919)
+
+Kyberbezpečnostní týmy a firmy na řešení incidentů prožily vánoční svátky ve stavu, který experti přirovnávají k nepřetržitému režimu hromadných obětí. Peter Ortiz, šéf digitální forenziky v 7AI, strávil s rodinou na Štědrý den čtyři nebo pět hodin — zbytek svátků pomáhal zákazníkovi zastavit probíhající útok. Při rozhovoru se dojal, když popisoval, že jeden z jeho zákazníků kvůli práci propásl páté narozeniny dcery: „Nemůžu si stěžovat, že jsem propásl večeři.“
+
+Článek Ground Level AI od Sharon Goldman popisuje, proč je to podle expertů nový normál. Za vším stojí šíření agentních útočných frameworků, jako jsou ARTEX a CyberStrikeAI — nástroje původně určené k bezpečnostnímu testování, které útočníci používají k hromadnému útoku na mnoho firem za minimální náklady. Britské NCSC už v září varovalo, že AI asistované útoky rostou, a podle Unit 42 společnosti Palo Alto Networks vzrostl mezi říjnem a prosincem výskyt těchto frameworků na internetu o 113 %.
+
+Pieter Vanlperen, CISO platformy AlphaSense, to přirovnává k nepřetržité pohotovosti: „Z práce v nemocničním urgentu, kam pacienti jen přicházejí, se to změnilo na nepřetržitý režim hromadných obětí.“ AI obranné nástroje přitom podle něj pořád potřebují značný lidský zásah: „Neexistuje žádné kouzelné ‚zmáčknu tlačítko AI a ono to všechno zastaví‘.“ Gadi Evron z Knostic na vánoční ráno varoval před „tsunami útoků po celém světě“ a upozornil, že nástroje už nehledají jen známé slabiny, ale zranitelnosti objevují a zneužívají během samotného útoku. Ortizin tým za poslední měsíc odmítl 10 až 15 zakázek kvůli nedostatku kapacity, další firmy prý řeší až 50 žádostí denně.
+
+V diskusi na Hacker News se komentující drží jednoho tématu: nerovnováhy sil. Uživatel hootz reaguje na citát o „kouzelném tlačítku“ otázkou, jestli se neblížíme asymetrické válce. justonceokay přidává obavu, že veřejné modely se začnou omezovat, když se použijí k bezpečnostním účelům. NegativeK nechce mluvit o válce, ale situaci vidí stejně: obrana musí být vzduchotěsná, kdežto útočník potřebuje jednu díru. Kontrakty s dodavateli se navíc mění pomalu kvůli regulacím, zatímco protistrana sedí na pár VPS a tisícovce dolarů za tokeny.
+
+Samus to shrnuje: „Je to zásadně nerovné hřiště.“ Obrana může jen red-teamovat a utahovat šrouby, útočníkovi stačí být vytrvalý. NegativeK pak míří na AI firmy: „Tohle by se dít nemuselo, nebýt AI společností. Proč nepomáhají uklidit ten nepořádek?“ Mluví o cenovém nepoměru — „jako výrobce zbraní, který může publikovat plány dronů pro partyzány, a přitom obráncům prodává drahou barvu na jejich těžkopádné náklaďáky“. Akerl_ oponuje, že hledání letitých zranitelností v produkčním kódu je právě to uklízení.
+
+Zbytek vlákna je osobnější. apimade je vděčný, že své veřejné služby vypnuli, a přidává odkaz na zprávu o australských vládních úřadech, jejichž systémy byly před Vánoci offline kvůli kybernetickému útoku: „Byl to příjemný týden. Leden nebude legrace.“ Bragr strávil 26. prosince řešením incidentu a doufá, že na Silvestra pohotovost mít nebude, protože čeká další. Nosyke je na dovolené, ale hlodá mu pocit, že se něco stane. Kemotep čeká, že v roce 2027 budou takové incidenty týdenní záležitostí — schopnosti dřív vyhrazené státem sponzorovaným útokům má dnes kdejaký „Tom, Dick nebo Harry“ a levně je vysype na celý veřejný IPv4 prostor.
+
+Ortiz věří, že zotavení branže může trvat kolem pěti let. „Nemůže to takhle být pořád. Nemůže pršet věčně,“ uzavírá.

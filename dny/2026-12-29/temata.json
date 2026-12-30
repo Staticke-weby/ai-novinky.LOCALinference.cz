@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-29",
+ "clanky": 32,
+ "temata": [
+  {
+   "title": "Únik vah Gemini 4 Carbon a Hydrogen: Google přiznal incident",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ywhoff",
+    "hn": "51104011"
+   }
+  },
+  {
+   "title": "OpenAI rozdává další resety kvót a Tibo si utahuje z Anthropicu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yvzou9"
+   }
+  },
+  {
+   "title": "Sony mění zásady soukromí PlayStation: data hráčů pro AI bez opt-outu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51102198"
+   }
+  },
+  {
+   "title": "Periodická tabulka modelů: vtip o názvech Gemini Carbon, Hydrogen a Neon",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ywazvq"
+   }
+  },
+  {
+   "title": "OpenRouter pro necenzurované modely: jeden API klíč na všechny",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51097527"
+   }
+  },
+  {
+   "title": "Anonymní Lean důkazy Langlandsova programu: matematika na dosah?",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1ywmtca",
+    "hn": "51102377"
+   }
+  },
+  {
+   "title": "Proč je Anthropic špatná firma: zrušený účet a kritika praktik",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51107845"
+   }
+  },
+  {
+   "title": "Mistral 5 Nano „se unavil“: meme o vyčerpaném kódovacím agentovi",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ywc229"
+   }
+  },
+  {
+   "title": "Marlin-4B: 2,6GB model překonává větší modely při 115 tokenů za sekundu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51105330"
+   }
+  },
+  {
+   "title": "„I am made of ham brother!“: virální AI video o šunce a konci světa",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yw73iz"
+   }
+  },
+  {
+   "title": "Proč všichni dělají stejnou hru: boom browserových her z AI kvót",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51110905"
+   }
+  },
+  {
+   "title": "„Hold up Astra“: meme o bezpečnostním filtru a obrázcích, které prošly",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ywpfkh"
+   }
+  },
+  {
+   "title": "Humane: pohled čtvrtého zaměstnance na vzestup a pád AI Pin",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51097400"
+   }
+  },
+  {
+   "title": "MiniCPM-o 5.5: 35B-A3B model pro plně duplexní multimodální interakci",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ywik73"
+   }
+  },
+  {
+   "title": "Opus 5.6 napsal Blender kód za 7,5 hodiny: 45sekundový klip bez video AI",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ywl1fk"
+   }
+  },
+  {
+   "title": "Pozor na vibe-coded projekty: open source není záruka bezpečnosti",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51104927"
+   }
+  },
+  {
+   "title": "MiniMax H3 na RTX 4080: 1 750 konzistentních klipů jedné postavy",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yvznil"
+   }
+  },
+  {
+   "title": "Stavba malých jazykových modelů od nuly: přednáška z 40C3",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51106023"
+   }
+  },
+  {
+   "title": "Čínský čip Houmo M50: 13 W a 24 GB paměti pro lokální AI",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ywe2dq"
+   }
+  },
+  {
+   "title": "Kanti TTS: 254kB neuronová syntéza řeči jen na CPU",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51104266"
+   }
+  },
+  {
+   "title": "MAGI-2 RefMods: uložte postavu jednou a použijte ji v dalším klipu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ywj01u"
+   }
+  },
+  {
+   "title": "Velké snižování kvalifikace techniků: vývojář popsal únavu z AI",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51107861"
+   }
+  },
+  {
+   "title": "Nejvtipnější vtip ChatGPT: co vymyslel GPT 6.3 Astra",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ywoqzj"
+   }
+  },
+  {
+   "title": "Anthropic ignoruje opt-out z trénování, pokud účet označí bezpečnostní kontrola",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51105698"
+   }
+  },
+  {
+   "title": "Claude smazal práci, Anthropic podala patent: kdo nese odpovědnost",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51108219"
+   }
+  },
+  {
+   "title": "Trapman: nekonečný honeypot pro AI útočné agenty",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51102137"
+   }
+  },
+  {
+   "title": "Šéf Reeda: britská pracovní místa požírá AI, absolventských inzerátů ubylo 80 %",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51101734"
+   }
+  },
+  {
+   "title": "Ask HN: Zaplaví jailbreaknuté LLM služby freemium? Diskuse o obcházení předplatného",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51104172"
+   }
+  },
+  {
+   "title": "Ask HN: Jaký je konec AI? Diskuse o plné automatizaci práce",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51108165"
+   }
+  },
+  {
+   "title": "Kyberbezpečnost zažívá Vánoce z pekla kvůli AI útokům",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51107919"
+   }
+  }
+ ]
+}

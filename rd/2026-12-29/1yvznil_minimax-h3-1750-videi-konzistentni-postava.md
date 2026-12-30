@@ -1,0 +1,18 @@
+# 1yvznil
+**MiniMax H3 na RTX 4080: 1 750 konzistentních klipů jedné postavy**
+
+r/comfyui · u/2ynthetic_sh · 29. prosince 2026, 00:03 · 538 bodů / 103 komentářů · [diskuse](https://www.reddit.com/r/comfyui/comments/1yvznil/)
+
+Autor za měsíc vygeneroval na své RTX 4080 v ComfyUI 1 750 videoklipů se stejnou postavou pomocí MiniMax H3 a tvrdí, že problém s konzistencí identity je tím vyřešený. Jeho nastavení je překvapivě skromné: PRISM int8, 8 kroků v jediném průchodu, rozlišení 768×1040 a uzel Model Sparse Attention. Desetisekundový klip mu tak vznikne asi za 6,5 minuty. Přiložil srovnání raw výstupu H3 s postprodukcí i kompilaci nejlepších klipů.
+
+Postupně dospěl k vlastnímu one-pass upscaleru, který kombinuje tři modely: RelayVR, H3 face fix a Kandinsky. Nejdřív rozpozná tváře ve videu a přiřadí je k referenčním fotkám až tří postav, pak nechá H3 překreslit jejich obličeje z originálních referencí ve vyšším rozlišení a zbytek lidí ve scéně pošle přes upscaler Kandinsky. Výsledek se pak interpoluje na 60 fps a barevně srovná. Celé to prý trvá kolem 8 minut na 10 sekund videa včetně dvojnásobného upscalu. Zdůrazňuje, že nejvíc si cení toho, co model nechá být: ruka přes pusu zůstane rukou přes pusu, dobré close-upy upscaler nesahne.
+
+Co se týče promptů, jeho nejcennější rada není technická — každý klip musí být součástí malého světa, který drží pohromadě. Když něco absurdního přesune do prostředí noční japonské televizní show, najednou existuje dobrý důvod, proč tam někdo drží kameru, proč je dívka v rozpacích a proč střih ukazuje její reakci. Přiznává, že dřív zadal do desetisekundového klipu čtyři nebo pět replik dialogu a model je zvládl zhltnout v rekordním tempu, jen aby se všechny vešly. Teď dává dvě krátké věty a zbylý čas na reakci.
+
+Hned horní příčky diskuse ale patří vtipkům, ne technice. Nejhlasovanější komentář od u/TheGalaxyPast zní „Kámo, co to děláš se svým životem?" a u/deaffob ho doplňuje „Úroveň oddanosti: goon". u/Zkritx rýpe do originality obsahu („AI videa holek s obrovskýma prsama. Páni, to je novinka.") a u/Darkmeme9 přidává svou teorii, že „goonování je největší hnací motor AI". u/Thylenno i u/Old-Ad-6667 se pak už jen vracejí ke slovíčku goon.
+
+Věcné poznámky poukazují na to, co je u H3 nejslabší — výstupní rozlišení. u/RRedditLLover běží na podobném železe, občas si pomáhá Runpodu a potvrzuje, že mu minimax „lépe funguje v nižším rozlišení" a teprve pak použije latent upscaler 2×. u/Fun-Marsupial-5824 ale tvrdí, že hlavní průlom není H3, nýbrž celý autorův workflow: „Vlastně sis postavil mini produkční studio."
+
+Nejrozsáhlejší poznámku přidal u/boobkake22, který uvádí, že má přes 20 tisíc klipů, a upozorňuje, že počet kroků nemá na složitost scény takový vliv jako rozlišení a použité akcelerátory. Model H3 byl prý vytvořený na 2K a tam vypadá skvěle, jenže v rozumném rozlišení je podle něj výstup kolísavý: „některá videa jsou parádní hned od začátku, jiná vypadají jako šum." Ptá se taky, jakou turbo verzi autor používá, protože zmiňuje Singularity Turbo a PRISM, což podle něj nesedí dohromady. u/PromptSommelier by naopak zajímalo srovnání int8 versus pruned bf16, u/raghuster jestli to někdo zkusil na 12 GB kartě a u/Lechuck777 žádá ukázkový prompt. u/Aeit_ přiznává, že s lokálním generováním nadobro seknul: výsledky sice byly, ale „všechno vypadá falešně nebo prokletě".
+
+Zbytek autorova příspěvku už míří mimo Reddit: celý workflow má zabalený ve vlastní aplikaci, která přes MCP mluví s Claudem, sama skládá prompty z charakterů a šatníku a drží knihovnu, ve které se dá mezi 1 750 klipy najít ten správný. Čtenář si z diskuse odnese hlavně to, že vítězství není v modelu, ale v upscaleru, promptu a trpělivosti.

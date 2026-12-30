@@ -1,0 +1,16 @@
+# 1ywik73
+**MiniCPM-o 5.5: 35B-A3B model pro plně duplexní multimodální interakci**
+
+r/LocalLLaMA · u/Equivalent-Grass-527 · 29. prosinec 2026, 16:18 · 741 bodů / 130 komentářů · [diskuse](https://www.reddit.com/r/LocalLLaMA/comments/1ywik73/)
+
+OpenBMB vydalo MiniCPM-o 5.5, model typu MoE s 35 miliardami celkových a 3 miliardami aktivních parametrů, který v jednom balíku spojuje vidění, zvuk v reálném čase, generování řeči, uvažování i nativní volání nástrojů. Klíčová je plně duplexní architektura: model poslouchá, i když mluví, takže ho lze v rozhovoru přerušit nebo mu za běhu změnit instrukce. Zpracovává souvislé audio a video streamy místo oddělených vstupů, nástroje umí volat během probíhající konverzace a OpenBMB předvedlo duplexní běh lokálně na iPadu díky optimalizaci LES 2.0. Mezi naměřenými výsledky příspěvek uvádí 76,6 na Omni-StreamingEval, 86,4 na FDB v1.5 a 60% Pass@1 na FDB v3; podpora je deklarovaná pro vLLM, SGLang, llama.cpp, Ollamu i Hugging Face.
+
+Na stránce modelu na Hugging Face je vydání shrnuté jako „See, listen, and speak while thinking and acting“ a část sbírky čítá pět položek. Podle autora je právě duplexní souběh mluvení, poslouchání a vykonávání nástrojů tím, co MiniCPM-o 5.5 odlišuje od většiny hlasových modelů, které stále pracují ve smyčce poslouchej → přemýšlej → odpověz.
+
+Nejvyšší ohlas v diskusi dostala asi nejstručnější věta: „Full duplex je budoucnost lokálních modelů,“ píše u/BookProper9115. u/Future-Enthusiasm139 to převedl na míru očekávání otázkou, jak daleko ještě jsme od „Her“, a u/follimath rozvíjí praktický dopad: „Umí zpracovat živé video. Sakra. To mi vrací život do hobby projektu klonu Skydive!“ Zvědavost je i po tom nejobyčejnějším — u/longtimenoseebro se ptá „GGUF kdy?“ a u/muxxington hlásí, že to běží překvapivě dobře na dvou starších Teslách P40.
+
+Řada lidí řeší spíš workflow než benchmarky. u/Recent_Finger_2699 chce vědět, jak přesně se s modelem dělá skutečný realtime hovor, a nechce přitom „nějaký náhodný llama patch“; u/russlixx a u/theone_2099 se ptají, jaký harness duplexní konverzaci vůbec podpoří. u/spaceman_ zvažuje, jestli mají modely OpenBMB smysl pro obecné agentní úlohy, a kdy by je vybral před Qwenem 4. u/Gomitopia si všímá, že Qwen 4 v běžných benchmarkech chybí, a dodává, že jemu stačí psaní a čtení. u/SarcasticBaka označil za podezřelou shodu, že model vychází ve stejnou chvíli jako plně duplexní model od InclusionAI.
+
+Zkušenosti se různí. u/chibop1 řekl, že je to první lokální duplexní model, který udrží rozumně koherentní rozhovor — dosavadní pokusy jako Kyutai Moshi, NVIDIA Nemotron VoiceChat, Hertz-dev od Standard Intelligence nebo LLaDA3.0-Live od InclusionAI mu přišly „extrémně tupé“. u/fragment_me naopak testoval a nebyl nadšený: hlavní problémy podle něj asi budou v harnessu, který k modelu dodávají, než v modelu samém. u/TapAggressive9530 ho používá jako hlasový frontend: v OpenBMB webovém UI přidal tlačítko na přidání obrázku a historii vytvořených scén, vyfotil sněhovou kouli a řekl „postav mi takovou kouli“, načež kód napsal Claude Code běžící na Mistral 5 Nano. Celé to šlapalo lokálně na dvou RTX PRO 6000 Blackwell s 96 GB každá — MiniCPM-o 5.5 v BF16 na jedné, Mistral na druhé.
+
+Z diskuse je cítit, že za „Her“ to ještě není a první zkušenost závisí na tom, co modelu kdo zapojí za okolí.

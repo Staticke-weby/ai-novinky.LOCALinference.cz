@@ -1,0 +1,14 @@
+# 1yxc53x
+**Unsloth Creative Studio: lokální studio pro obrázky, video i LoRA**
+
+r/LocalLLaMA · u/danielhanchen · 30. prosinec 2026, 15:54 · 371 bodů / 101 komentářů · [diskuse](https://www.reddit.com/r/LocalLLaMA/comments/1yxc53x/)
+
+Unsloth představil Creative Studio, přepracované rozhraní pro tvorbu obrázků, videa a zvuku, kde všechno běží 100% lokálně. Je to jedna desktopová aplikace pro Mac, Windows i Linux: zvládne FLUX.3, Qwen-Image 2.1, Kokoro, MiniMax H3 i LTX-2.5, klonování hlasů, tvorbu písniček, podcastů a zvukových efektů, úpravu i animaci obrázků a trénink LoRA pro obraz, video i audio. K tomu firma přidala OpenAI-kompatibilní API pro vzdálený přístup z jakéhokoli zařízení, dávkové obsluhování požadavků s frontou a odkládáním modelů z paměti, auto offloading, vlastní jádra Triton a optimalizace FA4, torch.compile, FP8, INT8 i GGUF. Celé studio je open source.
+
+u/siege72a s díky uvítal, že přibyla podpora `.safetensors`, u/R0lO studio zhodnotil krátkým „Vypadá to hladce 👏" a u/FernandoGTS se těší, až to vyzkouší doma. Nejvíc hlasů ale posbírala otázka u/solarlofi, která využila aktuální nálady: „S aplikací Unsloth mám moc rád. S tím, co se teď povídá o tom, jak si Claude desktop prohlíží uživatele, sbírá desktopová aplikace nějaká data, i kdyby anonymně?" Otázka o soukromí zůstala jednou z nejhlasovanějších v celém vlákně.
+
+Otázka běžného uživatele přišla od u/abeecrombieho: UI je podle něj intuitivnější než u jiných nástrojů, ale nemá velkou GPU a ptá se, kolik toho realisticky zvládne na systému s 12 GB VRAM a jestli jde snadno volat i model přes OpenRouter. Podobně se u/Fried_Yoda zajímá, čím se Creative Studio vlastně liší od Unsloth Desktop, když většina voleb už v jeho postranním panelu je — jestli jde o zjednodušenou verzi zaměřenou přímo na tvorbu. Prakticky laděné dotazy přidávají i další: jestli podpora safetensors rozjede Ming Image 0.2, zda se počítá s Ideogram 4.6 a jeho region boxes, jestli je aplikace optimalizovaná i pro AMD (NPU i DGPU) nebo zda bude dostupná jako plugin pro vlastní backend.
+
+Pro linuxové publikum je klíčová otázka u/shroddyho, jestli se studio chystá na Flathub, ideálně úplně sandboxované, nebo do repozitářů distribucí. „Podle mě by to byl velký signál, že lokální AI je mainstream," píše. Z folkloru potěšil u/prompt-cache-69, který si už vyzkoušel tvorbu obrázků: stažení modelu bylo snadné, zadání popisu rychlé a jiné nástroje mu připadaly, jako by k nim potřeboval „ml PhD". u/HistoricalStrength21 by ocenil, kdyby se studio propojilo s chatem: stačilo by poprosit svůj LLM o podcast a Unsloth by ho pak sám sestavil. u/Independent-Math-167, který aplikaci používá denně, doufá v mobilní verzi.
+
+Creative Studio je tedy hlavně zpráva, že lokální multimodální tvorba se dočkala jednoho přehledného okna — a komunita hned řeší, jestli za tím oknem nejsou sbíraná data, na čem to poběží a kdy to bude na Flathubu.

@@ -1,0 +1,18 @@
+# 51119124
+**Kalifornie zavádí právo mluvit s člověkem místo s chatbotem**
+
+Hacker News · cainxinth · 30. prosinec 2026, 15:15 · 546 bodů / 291 komentářů · [diskuse](https://news.ycombinator.com/item?id=51119124)
+
+Kalifornie chce zákazníkům garantovat, že se při řešení problému nakonec dovolají živého člověka, a ne jen automatizované linky nebo chatbota. Server The Washington Post, který o změně informoval, ji rámuje jako reakci na nekonečné telefonní stromy a boty, které skutečný problém stejně nevyřeší. Téma na Hacker News rychle přerostlo v diskusi o tom, jestli zákon změní chování firem, nebo jen přidá další frontu.
+
+První a nejvíc opakovaná námitka je prostá ironie: podle uživatele jtokoph bude živý operátor nejspíš sedět nad stejnou AI, jakou by dostal zákazník v jiném státě. snlwl to obrací: „Ano, ale musíte započítat katarzní efekt — možnost vykřičet se na člověka, i když vám nedokáže pomoct.“ msm_ dodává, že samotná existence lidské linky by zastavila kafkovské situace, kdy firma udělá něco nesmyslného, nedá se s ní spojit a bot odpovídá bláboly. Rebelgecko z vlastní zkušenosti potvrzuje uvíznutí v nekonečných smyčkách telefonních stromů, které by zákon měl vyřešit.
+
+Jiní se ptají, co to udělá s náklady. nothercastle ironicky píše „jak to ta technologická firma vůbec zvládne“, libertine vidí dvě cesty: firmy přestanou brát další zákazníky, protože na ně nemají podporu, nebo se část monopolů rozdělí na menší hráče. wodenokoto přidává zkušenost z Dubaje, kde mají linku na člověka skoro všude, ale ten je „absolutně bezmocný pomoct“ — wmchen se ptá proč a vzpomíná na agenta u Bed, Bath and Beyond, který dělal všechno pro to, aby se k nadřízenému nedovolal.
+
+Podle lucasyvas je špatná podpora jen ostudou, kterou dosud šlo schovat: buď firma udělá AI podporu tak dobrou, že nikdo člověka nechce, nebo skončí „sen o nízkém úsilí“. fortyseven je skeptický — u YouTube nebo Googlu se lidské podpory stejně nedočkáte, ledaže znáte někoho uvnitř. Rebelgecko poukazuje na internetové a energetické firmy, které jsou víceméně monopoly, a milkytron dodává, že existují služby, kde zákazník není uživatel, nebo nemá na výběr.
+
+Do taktiky se pak strefuje throwup238: firmy prý nechají zákazníka naskenovat občanku kvůli ověření, že je v Kalifornii, „a pak vás po patnáctihodinové frontě neochotně pustí k člověku“. speak_plainly by raději napsal zprávu botovi, felipesoc ale upozorňuje, že to zákon nemění — jde o lidi, kteří se s botem nedohodli. the_sleaze_ to shrnuje: chce někoho s kritickým myšlením a schopností problém opravit, protože „promiňte, systém se dnes chová divně“ ho dovádí k šílenství.
+
+sutterd, kterého zablokoval paywall, se ptal, co to znamená pro malé vývojáře; samiwami odpovídá, že zákon míří jen na firmy s obratem kolem 500 milionů a určitým počtem zaměstnanců. Zbytek vlákna pak tvoří mrazivá příhoda a2128 z neobanky, kde bylo nové telefonní číslo už navázané na cizí účet, žádný telefon a jediným kontaktem byl e-mail s „nejhloupějším AI botem“: chtěl výpis, pak tvrdil, že je začerněný, a nakonec žádal selfie s pasem. Když chtěl autor člověka, bot mu sdělil, že lidská podpora existuje jen v aplikaci po přihlášení. r_lee k tomu dodává, že bot funguje přesně podle plánu: „skvělý, ještě něco?“ a KPI jde nahoru. fuzzybear7 jmenuje Revolut a tvrdí, že jeho AI předstírá lidské agenty a každých pár hodin mění jména. nickff ale upozorňuje na druhou stranu — podporu dnes zahlcuje podvod generovaný LLM a část volajících se k personálu chová hrubě.
+
+Zákon tedy alespoň oddělí firmu, která se chce zákazníkovi věnovat, od té, která ho schovává za frontu — jen to, jestli za přepážkou sedí člověk, nebo další model, si zákazník vždy neověří.

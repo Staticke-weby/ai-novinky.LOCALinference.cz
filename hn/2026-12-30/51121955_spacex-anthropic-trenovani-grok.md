@@ -1,0 +1,16 @@
+# 51121955
+**NYT: SpaceX měl využívat modely Anthropicu k trénování Groku**
+
+Hacker News · mraniki · 30. prosince 2026, 19:09 · 490 bodů / 405 komentářů · [diskuse](https://news.ycombinator.com/item?id=51121955)
+
+New York Times přišly s reportáží, podle níž SpaceX přes API Anthropicu používalo modely Claude nejen na práci a programování, ale i k trénování vlastních modelů Grok; druhá zpráva o tom vyšla v Reuters. Anthropic měl na incident upozornit a přístup byl následně omezen. Věc se odehrává na pozadí faktu, že Anthropic platí SpaceX miliardy za výpočetní kapacitu, což celému sporu dodává pikantní příchuť.
+
+Elon Musk na obvinění reagoval vlastním vyjádřením, které v diskusi doslovně přeposlal uživatel AIexander. „My trénujeme Grok na zhruba 130 bilionech tokenů. Nějaké mikroskopické množství kódovacích ukázek od Anthropicu je irelevantní,“ píše Musk a tvrdí, že to byl on, kdo SpaceX a Tesle přístup k Anthropicu dočasně utnul kvůli sporu o to, co nazývá „tainted data“. Zdůrazňuje, že Anthropic neodpojil je, ale on Anthropic, a že spornou otázku vyřešili „rychle a selským rozumem“ — přístup vrátil během několika dní. Tesla podle něj minulý týden s Anthropicem podepsala dlouhodobou dohodu o používání a vztah označuje za velmi dobrý.
+
+Diskuse se brzy stočila k tomu, zda vlastně jde o něco nového. platinumrad si všiml, že v textu nikde není pojem „distillation attack“ — sunbum odpovídá, že je ve druhém odstavci. AIexander míní, že článek je „velmi divně napsaný“: nejdřív tvrdí, že SpaceX použil Claude na práci i trénink, pak definuje destilaci, ale nikde neřekne, že ji SpaceX dělal, a nakonec oznámí stížnost Anthropicu a vypnutí přístupu. „Těžko říct, jestli je to novinka, což obvykle znamená, že není.“
+
+Nejvíc názorů se točí kolem etiky destilace. InsideOutSanta připomíná, že Musk už dřív pod přísahou u soudu proti OpenAI přiznal, že xAI destiluje modely konkurence — na otázku, zda xAI destiluje modely OpenAI, prý řekl „obecně to dělají všechny AI firmy“ a na žádost o ano/ne odpověděl „částečně“. Sám to ale považuje za neškodné: výstup LLM není autorsky chráněný a „krást zloději není zrovna těžký zločin“. minraws oponuje, že přiznání u soudu není žádné „ne tajné“ jednání, a předpovídá, že jakmile Anthropic vyřeší nedostatek výpočetní kapacity, přestane být ke SpaceX tak vstřícný. darth_avocado považuje rámec „destilace je špatná“ za problematický: proč by vadilo trénovat na datech z modelu, který sám vznikl na miliardách výstupů lidí, kteří k tomu nedali souhlas?
+
+Proti tomu stojí praktičtější hlas. jwlake se ptá „Copak netrénuje každý na každém?“ a reasonableklout kontruje tím, že Ant, OAI, GDM a MAI mají poměrně čisté modelové rodiny — Google podle něj na Twitteru dělá velké gesto kolem toho, že Gemini 4 nedistiloval, a MAI má „čistá data“ jako výslovnou zásadu v publikacích. mattnewton dodává, že laboratoře platí horentní sumy za scrapované a kurátorské datasety, a proto jsou na destilaci háklivé; slashdave odpovídá stručně „Cože? Ne.“ Mezi vtipy pak nejvíc boduje t1234s s přirovnáním k automobilkám, které si kupují auta konkurence a rozebírají je, a BatchJob s otázkou, za jak dlouho kouzlo vyprchá a nikoho to přestane zajímat.
+
+Z diskuse zůstává pocit, že víc než o technickou novinku jde o spor o pravidla: kdo komu smí zaplatit za výpočet a kdo se pak může dívat, co se na jeho železe počítá.

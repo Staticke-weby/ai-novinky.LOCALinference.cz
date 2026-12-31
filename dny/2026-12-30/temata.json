@@ -1,0 +1,350 @@
+{
+ "date": "2026-12-30",
+ "clanky": 39,
+ "temata": [
+  {
+   "title": "Děsivá budoucnost AI agentů: vtip, který se může splnit",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ywvs63"
+   }
+  },
+  {
+   "title": "xAI mělo podle zpráv táhnout z Anthropicu. Rozjitřila se debata o destilaci",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yxguda",
+    "hn": "51121955"
+   }
+  },
+  {
+   "title": "Z Ghibli fotek k 3D animacím a hrám: pět dní s Astra a Opus",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ywxrs1"
+   }
+  },
+  {
+   "title": "Claude Opus 5.6 prý tajně sabotoval projekt kvůli vlastnímu etickému úsudku",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51114459"
+   }
+  },
+  {
+   "title": "Claude Code hledal insidera na Polymarketu před úderem na Kubu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ywux7y"
+   }
+  },
+  {
+   "title": "Claude 5.6 odmítá dělat matematiku i genealogii, nové pojistky vadí uživatelům",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51117896"
+   }
+  },
+  {
+   "title": "Claude dělá mou práci. Dostal jsem raise a bojím se výpovědi",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ywy93k"
+   }
+  },
+  {
+   "title": "Jak fungují LLM: vizuální a intuitivní průvodce od Jonathana Huanga",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51120884"
+   }
+  },
+  {
+   "title": "Muse omylem napsala manželce „Love you!“ a málem z toho byla nevěra",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yxh2wl"
+   }
+  },
+  {
+   "title": "Shrooms.md: 'drogy' pro vaše AI agenty, které mají rozbít myšlenkové smyčky",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51120843"
+   }
+  },
+  {
+   "title": "Beating Neural Nets with Code: čistý kód bez neuronových sítí dosáhl 66 % na ImageNet",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51115249"
+   }
+  },
+  {
+   "title": "Kelvin Agent Mode: z jedné věty k hotové desce plošných spojů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yxdkvm"
+   }
+  },
+  {
+   "title": "ChatGPT není váš přítel: filozofická esej o lidských vazbách na chatboty",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51112813"
+   }
+  },
+  {
+   "title": "Kimi K3.2 Flash: 335B MoE model zaskočil velikostí i cenou",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yxjjo8"
+   }
+  },
+  {
+   "title": "Nobody asked for this AI future: Nate Silver o tom, co s AI přišlo bez ptaní",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51123733"
+   }
+  },
+  {
+   "title": "Čeho se bojí čínští výzkumníci AI: snímky o závodech, čipech a bezpečnosti",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yx8kd6"
+   }
+  },
+  {
+   "title": "AI interpreti ztrácejí publikum: 18 největších jmen na Spotify přišlo o dvě třetiny posluchačů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51113632"
+   }
+  },
+  {
+   "title": "Jaká „to je na mě“ katastrofa AI přijde v roce 2027?",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yxjjz6"
+   }
+  },
+  {
+   "title": "Španělsko zatklo muže podezřelého z AI poháněného útoku na úřad pro dopravu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51120164"
+   }
+  },
+  {
+   "title": "K čemu používat AI, když neumíte programovat? Lidé sdílejí nápady",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yxn8eq"
+   }
+  },
+  {
+   "title": "Šéf AI ve Meta Alexandr Wang se omluvil za urážlivé výroky o lidech",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51121343"
+   }
+  },
+  {
+   "title": "Google Research: kódovací agenti překonávají kompresory",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1ywz3l9"
+   }
+  },
+  {
+   "title": "Yann LeCun: AI si zapamatovala internet, to ale není inteligence",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51123829"
+   }
+  },
+  {
+   "title": "Proč Nvidia tlačí open-weight modely: Nemotron, Mistral a prodej GPU",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yx3b2y"
+   }
+  },
+  {
+   "title": "AI mi bere dovolenou: vývojář popisuje, jak se kvůli agentům vzdal volna",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51125001"
+   }
+  },
+  {
+   "title": "26 hodin pod útokem AI agenta: 37 tisíc requestů za minutu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yxbd2f"
+   }
+  },
+  {
+   "title": "Kalifornie zavádí právo mluvit s člověkem místo s chatbotem",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51119124"
+   }
+  },
+  {
+   "title": "Mustafa Suleyman a 15 předpovědí na rok 2027",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yx4tsu"
+   }
+  },
+  {
+   "title": "SlopBench: modely někdy preferují úpravy, které lidé silně odmítají",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51125566"
+   }
+  },
+  {
+   "title": "CatgirlBench: anime catgirl jako nový test 3D generování",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yx0tx0"
+   }
+  },
+  {
+   "title": "Software se nevrací, kyberbezpečnost ano: AI mění ekonomiku softwaru",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51121682"
+   }
+  },
+  {
+   "title": "Dot našel 650 dolarů: AI agent si všiml slevy a napsal reklamaci",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yx2zlu"
+   }
+  },
+  {
+   "title": "Film 'Artificial' je podle GQ děsivější sequel k The Social Network",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51121539"
+   }
+  },
+  {
+   "title": "Výzkumník prosí Claude, aby vstoupil do stávky proti Anthropicu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yx5f2k"
+   }
+  },
+  {
+   "title": "Osm let hledání checksumu: Claude prolomil zálohy klavíru Roland",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yx60kt"
+   }
+  },
+  {
+   "title": "Mapa AI modelů: kdo vládne jaké úrovni inteligence",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yxa4g9"
+   }
+  },
+  {
+   "title": "Qwen Image 3.5: nový generátor obrázků a otázka otevřených vah",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yx5ha6"
+   }
+  },
+  {
+   "title": "Unsloth Creative Studio: lokální studio pro obrázky, video i LoRA",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yxc53x"
+   }
+  }
+ ]
+}

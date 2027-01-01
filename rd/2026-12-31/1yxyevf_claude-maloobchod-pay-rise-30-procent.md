@@ -1,0 +1,16 @@
+# 1yxyevf
+**S Claudem dostal v maloobchodě přidáno 30 %, pomohl přitom celé firmě**
+
+r/ClaudeAI · u/Mitch_Henessey · 31. prosinec 2026, 08:44 · 435 bodů / 71 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1yxyevf/)
+
+Zaměstnanec malého starosvětského obchodu na venkově si za šest měsíců s Claudem předělal celý byznys. Postavil nový e-shop, který je plně napojený na pokladní systém a dnes generuje 20–25 % hrubého zisku firmy — prodává hlavně zboží, které firma normálně objednává do kamene. Šéf mu za to bez vyzvání zvýšil plat o 30 %, proplácí mu předplatné a zbylých 80 % plánu může zaměstnanec využívat soukromě. Původní web byl podle jeho slov k ničemu, prodeje na startu vlažné.
+
+Claude přitom neřešil jen prodej. Pomáhá se zabezpečením a nastavením Cloudflare, kde obchod „neustále blokuje hackery, scrapery a darebáky“. Příjem zboží se zkrátil zhruba z deseti minut na dvě na každou dodávku, inventura se obejde bez papíru a tužky. Mrtvé zásoby a slevové akce jsou teď procházkou po prodejně s headsetem a čtečkou: naskenuje SKU, Claude řekne, kdy produkt naposledy dorazil a za kolik ho prodávají konkurenti, a on rozhodne, jestli zboží vyřadí, zlevní, nebo z toho udělá akci.
+
+Diskuse se nese v duchu gratulací, ale hned první reakce míří dál: nejvýše hodnocený komentář od u/KungFuHustle_ navrhuje, aby se autor posunul k optimalizaci maržové mixu při plánování zásob, akcí, sezónnosti a využití pracovního kapitálu. Podle u/ahhwhoosh jsou malé firmy momentálně největší vítěz „s AI“ — a u/dimalysenko dodává, že AI nejen bere práci, ale někdy i pomáhá vydělat víc. Sám si prý včera domluvil s kamarádem, majitelem malého podniku, že zkusí do jeho procesů AI pustit taky.
+
+Nejkonkrétnější předpověď patří u/loosepantsbigwallet: za rok prý uvidíme inzeráty, kde středně velké firmy budou neustále hledat lidi, kteří umí používat Claude. Nejsou dost velké na konzultanty, ale chápou, že AI jim pomůže — a potřebují někoho, kdo to za ně implementuje. Je to podle něj skoro náhrada administrativních rolí, které zmizely za posledních dvacet let, jen nově obsazených „specialisty na Claude“, kteří firmě nastaví administrativní procesy.
+
+Prakticky se točí i několik dotazů. u/TotallyNotACorpAcct píše, že dělají něco podobného ve skladech a prodejnách, a ptá se, kde začít. u/zxyasa ocenil procházení uliček s headsetem a skenerem jako „opravdu chytré řešení“ a přidal otázku k realitě: co se dělá, když pokladní systém tvrdí šest kusů a na regálu jsou dva — řeší se to hned hlasem, nebo se sbírá seznam na později? Bot ve shrnutí po padesáti komentářích podotýká, že technicky zdatnější část diskuse dostala „kolektivní infarkt“ z autorova nastavení a prosí ho, aby okamžitě zavedl verzování v Git/GitHub, aby o práci nepřišel, a zmínil starou databázi Access 95. Autorovi pak doporučují, ať si co nejdřív řekne o podíl ve firmě, a u/Civil_Needleworker70 vtipkuje, že šéf teď asi znovu otevře Claude a zeptá se, jestli třicet procent nebylo moc.
+
+Zároveň to není jednomyslné nadšení: u/krylor21 to lidsky odbyl slovy, že vyspělost je pochopit, že jde o marketingový trik na jeho služby, a u/expendable6666 kontruje, že v tomhle případě je spíš autor ten AI a Claude je jen kalkulačka. Podle u/expendable6666 i dalších ale zůstává, že iniciativa byla jeho: deset minut na dvě u každé dodávky věděl autor proto, že u těch beden stojí sám.

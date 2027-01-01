@@ -1,0 +1,16 @@
+# 1yxzezk
+**LastKV: čínský výzkumník otevřel řešení KV cache se 90% úsporou paměti**
+
+r/LocalLLaMA · u/MundanePercentage674 · 31. prosinec 2026, 09:48 · 1499 bodů / 157 komentářů · [diskuse](https://www.reddit.com/r/LocalLLaMA/comments/1yxzezk/)
+
+Cai Zefan zveřejnil na GitHubu repozitář LastKV, k němu váhy modelů na Hugging Face a obsáhlé technické vysvětlení v čínštině na vlastním blogu. Podle popisu metoda snižuje globální využití GPU paměti pro KV cache o 90 %, zachovává 95,5 % původního průměrného skóre v benchmarkách a při kontextu milion tokenů zvyšuje propustnost na 4,49násobek. Příspěvek na r/LocalLLaMA nasbíral 1499 hlasů a 157 komentářů, o den později se stejná zpráva objevila i na r/LocalLLM s 937 hlasy a 97 komentáři.
+
+Diskusi otevřel nejsilněji hlasovaný komentář: „KV stav DS41flash má při milionu tokenů asi 900 MB.“ Uživatel gnoremepls k tomu dodal stručné „malé, pokud je to pravda“ a CATLLM připomněl, že modelová karta Qwen4 už uvádí desetinásobné zmenšení KV cache. Parking-Presence-366 vidí hlavní přínos v dostupnosti: nižší nároky na KV cache by podle něj mohly výrazně zpřístupnit dlouhokontextové modely na spotřebitelském hardwaru.
+
+Druhá polovina vlákna je ale nedůvěřivá. „Snake oil. Složitost attention zůstává kvadratická, nic to nevyřešilo. Recyklovaná stará myšlenka,“ napsal mhxb. Danieln1212 si všímá, že někdo tvrdí desetinásobné snížení GPU paměti a po dni o tom skoro nikdo nemluví — a ptá se, jestli to tedy není podvod. CommunicationNo7772 to přirovnává k „Turboquant all over again“ a Zenit_IIfx přidává odkaz na arXiv s tím, že něco podobného už zveřejnil DeepSeek, a ptá se, kde je ten průlom.
+
+Nejkonkrétnější technické výhrady přišly od lidí, kteří se do toho pustili. Podle nuclearbananany metoda ve zkratce zahazuje všechny položky KV cache kromě poslední vrstvy pro vše mimo prvních 1024 a posledních 2048 tokenů. No-Ocelot2450 počítal a upozorňuje, že je potřeba model naučit pomocný prvek, který rekonstruuje KV cache jednotlivých vrstev z té poslední — což dělá metodu závislou na konkrétním modelu a citlivou na další fine-tuning. Valarauca14 se proto diví zprávám, že to někomu „funguje a přesnost je v pořádku“, když si blog sám žádá rozsáhlé přetrénování a nový model by podle něj potřeboval 60 až 90 dní. Andreabarbato zkoušel LastKV na vlastním kvantu gpt oss 20b: patchování modelu i llama.cpp dalo hodně práce, ale reálně použitelnou KV cache to zdvojnásobilo, i když ne rychlost. Giveen z Basaltu napsal, že podporu LastKV tam včera zkoušel dodělat, ale kvalitu nedostal na potřebnou úroveň — úspory jsou prý ale skutečné.
+
+Proti tomu stojí naděje na praktické využití. Savings-Cry-3201 se ptá, jestli si konečně zahraje na 500tisícový kontext na 12GB kartě, koloved vidí potenciál pro videomodely a wapswaps oceňuje, že by metoda měla fungovat na jakémkoli modelu — díky tomu by šlo na jedné RTX 6000 obsloužit třeba 50 souběžných klientů, protože se uvolní VRAM pro výpočet. Dmter je skeptičtější: řešení jako strata a basalt mají podle něj KV cache přesouvanou do RAM už měsíce a novější modely ji mají tak malou, že se vejde do VRAM celá, takže je otázka, co vlastně zbývá vyřešit.
+
+Zatím tedy platí, že čísla jsou lákavá, ale cesta k nim vede přes úpravu architektury a trénink, ne přes jedno přepínač v konfiguraci.

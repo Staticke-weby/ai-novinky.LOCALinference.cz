@@ -1,0 +1,14 @@
+# 1yxpnk1
+**Dario Amodei po vlně kritiky komentoval bezpečnost a regulaci AI**
+
+r/ClaudeAI · u/TenaciousWeen · 31. prosince 2026, 01:09 · 948 bodů / 604 komentářů · [diskuse](https://www.reddit.com/r/ClaudeAI/comments/1yxpnk1/)
+
+Šéf Anthropicu Dario Amodei se na X znovu ozval k bezpečnosti AI: hájil, proč je potřeba držet nejschopnější modely pod kontrolou demokratických zemí, a proč podle něj záleží na tom, aby Anthropic byl před Čínou. Snímek jeho příspěvku se objevil na r/ClaudeAI a vyvolal jeden z nejbouřlivějších vláken měsíce — 948 hlasů a 604 komentářů, v nichž se většina neshodne na tom, zda jde o varování, nebo o obhajobu vlastních zájmů.
+
+Nejvýš v diskusi stojí u/Aspie-Py s jednoznačným receptem: „Modely trénované na ukradených datech by měly být zdarma pro každého, kdo je dokáže spustit. Je to tak jednoduché.“ Podobně ladí u/ilias_from_ilios, který Amodeiho řeči o demokracii odmítá jako „technofeudalismus“ a ptá se, proč Anthropic prostě neuvolní své modely jako open source, když „Čína AI demokratizovala“. u/thestillwind to zkracuje na „Ukradli a teď brečí, že je někdo krade?“
+
+Hlavní třecí plocha je ale bezpečnostní rétorika firmy versus to, co komentující považují za její vlastní praxi. U/Polite_Jello_377 reaguje ostře: „Bezpečnost pro mě, ne pro tebe? Přijít s tímhle po tom, co jsi zákazníkům nainstaloval dva trojské koně, je šílené.“ u/CaVoleEnEscadrille to počítá ještě tvrději — „tři různé spywary“ v produktu — a končí výzvou „Dario, prosím rezignuj“. u/LiminalStorms se ptá, kde jsou bezpečnostní záruky na ten „spyware harness“, a u/diablodq dodává, že je „zatraceně mimo“, když incident vůbec nezmíní. u/Terrible-Talk7789 to celé shrnuje do parafráze: „Bereme bezpečnost vážně, a proto jsme všem do počítačů nainstalovali malware.“
+
+Druhá linka diskuse míří k regulaci. u/iamthe0ther0ne píše, že nepozná, jestli Amodei chce „regulační zajetí“ (regulatory capture), nebo se ztratil v úvahách o AI, ale buď tak či onak je to znepokojivé — a připomíná, že Anthropic byl ještě před pár měsíci firmou, které fandil, zatímco dnes jí fandí nejmíň. u/LieBusy5102 to vidí jako „industry capture 101“, hru známou z dob války o operační systémy a šifrování v Kongresu. u/A_Novelty-Account dodává, že autokratické režimy si schopnou AI stejně dřív nebo později vezmou, takže zdůvodňovat náskok Anthropicu bezpečností působí jako snaha „ovládnout svět s Claudem“.
+
+Někteří se ale snaží číst příspěvek věcně. u/stingraycharles odhaduje, že je to nejspíš reakce na hacknutí Googlu a únik jeho AI modelů. Většina vlákna ale zůstává u sarkasmu — u/Present-Rhubarb6337 doplňuje „bezpečnost\*“ s poznámkou „\*na jeho vlastní důchod“ a u/looktowindward navrhuje, že „možná by pomohlo víc spywaru“. Pro čtenáře je to hlavně zpráva o tom, jak rychle se u části uživatelů změnila důvěra v Anthropic: z firmy, které se fandilo, na tu, které se nejvíc nadává.

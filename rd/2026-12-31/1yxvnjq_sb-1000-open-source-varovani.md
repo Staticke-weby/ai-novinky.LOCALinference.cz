@@ -1,0 +1,18 @@
+# 1yxvnjq
+**GitHub, Hugging Face, BFL a Mozilla varují před kalifornským zákonem SB-1000**
+
+r/StableDiffusion · u/Fresh_Sun_1017 · 31. prosince 2026, 06:07 · 635 bodů / 140 komentářů · [diskuse](https://www.reddit.com/r/StableDiffusion/comments/1yxvnjq/)
+
+Kalifornský zákon SB-1000 (California AI Transparency Act) začíná platit 1. ledna 2027 a GitHub, Hugging Face, Black Forest Labs a Mozilla Corporation proti němu sepsaly společný dopis, ve kterém varují před dopady na open-source komunitu. Podle příspěvku mohou GitHub a Hugging Face od 1. ledna vývojáře upozorňovat — i mimo Kalifornii — a žádat důkaz, že mají oprávněný důvod svůj kód a modely zpřístupnit kalifornským uživatelům. Jako jediný pozitivní dopad autor zmínil, že modely vydané pod MIT nebo Apache 2.0 si licence udrží, protože Kalifornie plánovala jejich odebrání.
+
+Varování přesahuje hranice státu: GitHub má sídlo v Kalifornii a Hugging Face obsluhuje kalifornské uživatele, takže mohou zavést globální pravidla pro nahrávání nebo vypínat repozitáře — dopad by to mělo na vývojáře obrázků, videa i audia po celém světě. Zákon přitom nikde nevyžaduje, aby vývojář v Kalifornii žil; na papíře se jako „covered provider" počítá každý, jehož kód nebo model je v Kalifornii veřejně dostupný. VPN podle autora pomůže kalifornskému uživateli model stáhnout, ale nezbaví nikoho odpovědnosti za nahrávání, úpravy nebo přispívání.
+
+Nejvýše hlasovaný komentář — u/PusheenHater s 177 body — to zkracuje na jedinou větu: „Krea je v Kalifornii. To znamená, že Krea 3 nedostaneme." Následují obvinění, že si politiky koupily velké AI firmy: podle u/PusheenHater zaplatil Anthropic a chce úplný zákaz open-source modelů, aby získal monopol. u/bodiam to obrací s podivem, že Dario dělá pro zničení AI víc než kdokoli jiný, a přesto lidé jeho produkty používají — „řešení je přitom docela zřejmé".
+
+Věcnější linii otevírá u/_BreakingGood_ (83 bodů): celý spor se podle něj zbytečně zúžil na vodoznaky, které se open-source nedotknou. Skutečný problém je požadavek, aby open-source projekty uměly lidem, kteří poruší zákon, odebrat licenci — což open source principiálně neumí. „Comfy nemůže vlézt do vašeho počítače a vypnout vám ComfyUI." u/diff2 přidává, že nejdražší částí je požadavek na „bezplatný ověřovací nástroj", zatímco samotné vodoznaky jde obejít opsáním obrázku u jiného poskytovatele.
+
+Část diskuse doufá v soud. u/jazir55 (30 bodů) vidí šanci v prvním dodatku ústavy a radí obracet se na ACLU, Electronic Frontier Foundation, FIRE a NetChoice; žalobu může prý podat i soukromá osoba a precedenty na ochranu modelů a zdrojového kódu existují. Jiní přiznávají, že návrhu nerozumí: u/StormDragonAlthazar žádá vysvětlení polopaticky kvůli návrhu, který mu připadá extrémně nesrozumitelný.
+
+Kritika míří i na časování a na samotné tvůrce zákona. u/Nullberri (5 bodů) píše, že nahrát varování „T-minus 24 hodin" před platností je pozdě a koalice měla lobbovat hned od návrhu; u/Melodic-Slice-3826 dodává, že „peníze na tvůrce zákonů už dávno poslali". Opakovaně se objevuje nápad přesunout sídlo a kalifornské uživatele geoblockovat (u/misteryk, u/Reasonable-Plum7059, u/Amorphant), což u/Amorphant formuluje jako ostré veřejné „ne". u/PerAngusta-AdAugusta varuje, že zátěž dopadne na malé firmy: „džin je dávno z láhve venku" a kdo chce tvořit deepfakes, použije staré modely — výsledkem bude jen víc malware v domácím softwaru a platformy jako Comfy jako vektor šíření.
+
+Zbytek vlákna se nese v duchu absurdity situace, od vtipu u/goatonastik o tom, že Spojené státy nejdřív brzdí Čínu vývozními omezeními čipů a pak jí pomůžou s open-source modely, po shrnutí u/monsterReborn2026: „Nepřečetl jsem si jejich bláboly o zákoně, takže se mu musí ohnout celý vesmír a nechat se kalifornsky ovládat."

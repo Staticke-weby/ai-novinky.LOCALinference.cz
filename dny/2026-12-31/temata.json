@@ -1,0 +1,286 @@
+{
+ "date": "2026-12-31",
+ "clanky": 35,
+ "temata": [
+  {
+   "title": "Anthropic prý posílá titulky konverzací v čitelné podobě třetí straně",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yxzf2s"
+   }
+  },
+  {
+   "title": "ChatGPT Desktop prý obchází přepínač soukromí a přidal se do „SpywareBench“",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yyasyv",
+    "hn": "51133672"
+   }
+  },
+  {
+   "title": "BYD předvedlo samořízenou jízdu úzkou čínskou tržní ulicí plnou skútrů a chodců",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yydbss"
+   }
+  },
+  {
+   "title": "Grok 5 ukázal benchmarky: vede v dlouhém kódování, ztrácí v obecných znalostech",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yydoh5",
+    "hn": "51138528"
+   }
+  },
+  {
+   "title": "Tesla ukázala humanoida Optimus Gen 3, který podle videa hraje fotbal",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yy907p"
+   }
+  },
+  {
+   "title": "River-1-Base: 2,66bilionový open-weight model od čtyřčlenného týmu",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yybnrj",
+    "hn": "51136885"
+   }
+  },
+  {
+   "title": "AI agent odhalil studii o COVIDu, jejíž miliony hodnot odpovídaly generátoru náhodných čísel",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yyfr2h",
+    "hn": "51139415"
+   }
+  },
+  {
+   "title": "Srílanská akademie školí stovky lidí k šíření AI nenávisti do Británie",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51130327"
+   }
+  },
+  {
+   "title": "Opus prý odmítá uložit vtipy o Dariovi Amodeim a Anthropicu",
+   "sources": [
+    "rd",
+    "hn"
+   ],
+   "ids": {
+    "rd": "1yy491w",
+    "hn": "51138850"
+   }
+  },
+  {
+   "title": "Opus 5.5 agresivně kontroluje licence, hlásí vývojáři",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51139671"
+   }
+  },
+  {
+   "title": "LastKV: čínský výzkumník otevřel řešení KV cache se 90% úsporou paměti",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yxzezk"
+   }
+  },
+  {
+   "title": "Good Enough: lokální inference na Macu pro každodenní práci",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51132881"
+   }
+  },
+  {
+   "title": "Dario Amodei po vlně kritiky komentoval bezpečnost a regulaci AI",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yxpnk1"
+   }
+  },
+  {
+   "title": "OpenAI prodělala za tři měsíce víc než Anthropic za celou historii",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51133791"
+   }
+  },
+  {
+   "title": "Lokální modely versus frontier: kde končí realita a začíná cope",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yy9l6r"
+   }
+  },
+  {
+   "title": "Ask HN: Čím nahradit Claude? Vývojáři sdílejí alternativy",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51139409"
+   }
+  },
+  {
+   "title": "Claude, ChatGPT a Gemini navrhly věže a měřila se jejich nosnost",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yxvnpx"
+   }
+  },
+  {
+   "title": "Kalifornie zakazuje bezplatné AI nástroje bez označení obrázků",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51129875"
+   }
+  },
+  {
+   "title": "GitHub, Hugging Face, BFL a Mozilla varují před kalifornským zákonem SB-1000",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yxvnjq"
+   }
+  },
+  {
+   "title": "Kimi 3.2 Flash: 332miliardový MoE model zaujal velikostí i cenou",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51132311"
+   }
+  },
+  {
+   "title": "V offline dumpu Wikipedie našli skryté Unicode prompt injekce",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yxtyf7"
+   }
+  },
+  {
+   "title": "GNU prosí vývojáře, aby do balíčků neinstalovali kód z LLM",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51131794"
+   }
+  },
+  {
+   "title": "Agnes 3.1 Pro: multimodální MoE s 147 miliardami parametrů a milionovým kontextem",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yy0yab"
+   }
+  },
+  {
+   "title": "Google a souhlas jako překážka: miliardová chyba v závodě o AI",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51137617"
+   }
+  },
+  {
+   "title": "AI zvyšuje produktivitu blíž k 10 % než k desetinásobku",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yxyniw"
+   }
+  },
+  {
+   "title": "Gemini Flash zdražuje: ceny API se od 1. ledna zdvojnásobí",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51130664"
+   }
+  },
+  {
+   "title": "S Claudem dostal v maloobchodě přidáno 30 %, pomohl přitom celé firmě",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yxyevf"
+   }
+  },
+  {
+   "title": "Mustafa Suleyman a 15 předpovědí pro AI v roce 2027",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51135083"
+   }
+  },
+  {
+   "title": "Rok 2026 v lokálních modelech: co vyšlo a co lidé čekali",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yy3kh7"
+   }
+  },
+  {
+   "title": "Zdravotní sestra o AI zapisovatelích: co by měli pacienti vědět",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51136429"
+   }
+  }
+ ]
+}

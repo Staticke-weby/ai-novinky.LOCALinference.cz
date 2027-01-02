@@ -1,0 +1,16 @@
+# 51147603
+**37signals odhalil data 75 868 zákaznických účtů**
+
+Hacker News · tortilla · 1. leden 2027, 16:11 · 121 bodů / 44 komentářů · [diskuse](https://news.ycombinator.com/item?id=51147603)
+
+Někdo zvenčí použil 30. prosince interní klíč 37signals a přečetl si údaje 75 868 zákaznických účtů z fakturačního systému. Klíč přitom firma sama zveřejnila v kódu produktu Fizzy už v roce 2025. Šlo o jména a e-maily majitelů, názvy účtů, plány a data jejich založení, u části účtů i faktury, fakturační adresy a značku karty, její poslední čtyři číslice a expiraci. Hesla, celá čísla karet ani obsah zákaznických dat ve produktech přečteny nebyly.
+
+Ve svém postmortemu firma přiznává řetěz „obyčejných chyb“: stejný klíč pro vývoj i produkci (červen 2025), jeho zapsání do kódu (listopad 2025), zveřejnění kódu (prosinec 2025) a nakonec označení klíče za bezpečný bez otestování — jeden ze zaměstnanců si všiml, že klíč vypadá divně, ale místo výměny přidal do kódu poznámku „development-only token“, aby ho scanner přehlížel, a změnu sloučil za dvě minuty bez review. Klíč navíc fungoval odkudkoli z internetu a otevíral účty všech produktů, ne jen Fizzy. 43 668 z 75 868 účtů už bylo zavřených a 37 707 z nich firmě nikdy nezaplatilo. 37signals varuje před podvodnými e-maily s falešnými fakturami a slibuje smazání starých záznamů do 15. ledna a hlášení úřadům, včetně FBI.
+
+Diskuse se ale z velké části stočila k něčemu jinému: k tomu, že text zjevně psal jazykový model. Uživatel LadyCailin otevřel vlákno tvrdě: „Kriste. Ani se neobtěžujete, aby tenhle příspěvek napsal člověk? Žádná diva, že vám unikly zákaznické údaje, a pořád jste se nepoučili.“ Ozval se ale i nesouhlas — thinkindie připomněl, že ne každý má angličtinu jako mateřštinu, a CodingJeebus dodal, že „přesná a včasná AI zpráva je lepší než ticho“, protože kritika AI tu nesmí vést firmy k tomu, aby přestaly být transparentní.
+
+Jiní šli po obsahu, ne po stylu. wiltystyle ocenil, že firma vypsala všechny své chyby a hlavně to, čím si nemůže být jistá, což bývá v podobných reportech vzácné. eterm si všiml věty o příliš dlouhém uchovávání zavřených účtů: „To je vzácná přiznání porušení GDPR, jedno z nejzákladnějších pravidel ochrany dat.“ A tyre se opřel do závěru, že každá chyba byla „rozumným rozhodnutím někoho, kdo věděl, co dělá“: upozornil, že scanner přece zapískal a oni ho umlčeli, a to bez code review. gregrobson dodal, že vývojový klíč by nikdy neměl fungovat v produkci — Stripe to řeší předponami jako `sk_live_...`, takže je na první pohled jasné, kam klíč patří.
+
+Technická linka nabídla i návody: CodingJeebus doporučil scanner tajemství jako trufflehog v CI, dboreham poznamenal, že i Claude při běžném dotazu na bezpečnostní rizika sám prošel git historii kvůli credentialům, a hanikesn připomněl, že firma zjevně neměla pravidelnou rotaci produkčních klíčů. Zaznělo i to, že 37signals kdysi stavěla svou pověst na psaní — „a teď nenapíšou ani obyčejný incident report“, jak poznamenal headz.
+
+Z incidentu tak zbývá dvojí dojem: rychlá a neobvykle upřímná reakce, která sama přiznala, že klíč v kódu neměl být, a diskuse, která se přes ni stejně nedokázala přenést přes podezření, že i omluvu napsal stroj.

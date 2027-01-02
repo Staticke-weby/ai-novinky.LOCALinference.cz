@@ -1,0 +1,16 @@
+# 1yyjxmt
+**PewDiePie vydal Ajax-9B: doladěný Qwen 3.5 pro web a agenty**
+
+r/LocalLLaMA · u/xenovatech · 1. leden 2027, 03:24 · 1314 bodů / 289 komentářů · [diskuse](https://www.reddit.com/r/LocalLLaMA/comments/1yyjxmt/)
+
+PewDiePie zveřejnil na Hugging Face model Ajax-9B, fine-tuning základu Qwen 3.5 9B zaměřený na hledání na webu a agentní úkoly. Podle karty modelu je stavěný speciálně pro běh v nástroji Odysseus a jeho autoři nedoporučují používat ho jinde, protože byl trénovaný na konkrétní nástroje Odyssea. K dispozici jsou kvantizace GGUF, MLX v 8bitové i 4bitové verzi a GPTQ-Int4, ke každé je přiložený 0,35 GB adaptér. Jako doporučenou variantu autoři uvádějí GPTQ-Int4 a vydali i samostatný Ajax Router.
+
+Naměřené výsledky jsou přesvědčivé především proti základu bez tréninku: v GAIA skóruje Ajax 54,7 bodu proti 26,2, v BrowseComp 31,0 proti 8,0 a ve WideSearch 51,3 proti 32,3. I čtyřbitová verze si drží 52,2 v GAIA a v BrowseComp dokonce 35,3, tedy více než plný model. Tréninková data podle karty vznikla ze skutečných zdrojů s odpověďmi dopracovanými v kódu a učitelem byl DeepSeek V4 Flash, který vyřešil 98 % z 5 360 řádků; následovaly tři kola LoRA a GRPO na 336 úlohách. Odmítnutí má model odstraněné už úpravou vah.
+
+Nejvíc hlasů v diskusi má u/AGM_GM, který tomu tleská z jiného důvodu než výkonem: „Nepoužívám jeho model, ale je skvělé, že ho máme jako opravdového nadšence a že svou publiku do toho zatáhne. Pro svět je to dobré." Podobný tón má u/LosEagle, kterého kdysi nebavil, ale přiznává respekt: „Naučil se Arch, lokální LLM, vydal Odyssea, dolaďuje modely…" Uživatel mggrath-it se zase ohradil proti nenávisti v diskusi s tím, že PewDiePie má o LLM pravděpodobně větší přehled než většina lidí tady.
+
+Vlna vtípků visí nad tím celým jako předzvěst: u/ROOKIE_MY_GOAT ji zahajuje otázkou „PewDiePie? ten hraniční AI výzkumník? A najmout by mohl XQC?"; u/iAccurian se ptá, jestli to někdo vůbec zkusí změřit proti podobně velkým modelům, a u/sdwvit se podivuje „Cože, fakt ten PewDiePie?" Ještě ostreji míří u/manituana na jeho slova o dvou RTX 5090 a deseti tokenech za sekundu: „Mohl si přečíst tuhle subreddit deset minut a udělal by to lépe s 1660ti."
+
+Věcnější vlákno se točí kolem Odyssea jako hlavního přínosu. u/epSos-DE píše, že PewDiePie to dotlačil na maximum, ale „jeho hlavní přínos může být ten harness, který k tomu postavil". u/schaka má model sám v provozu pro výzkumné agenty a vadí mu vázanost na volání nástrojů OpenClaw: „Nápad je to ale dobrý. Když zveřejní data, určitě si na tom natrénuji vlastní LoRA." u/Nice_Profession_9078 mezitím pustil Odyssea na Qwen 3.8 27B, protože v Pewově videu prý zaznělo, že chce dál dělat 27B verzi, a na jedné 3090 mu agentní režim běžel zhruba 197 tokenů za sekundu. Dodal i varování: „Pozor při porovnávání rychlostí v Odysseusu, tamější čísla jsou na některých backendech úplně mimo — mně to ukázalo 2 414" a poslal fix jako PR #7738.
+
+Pro část komunity je to hlavně symbol. u/BumbleSlob vidí „čím více spojenců proti Anthropic a OpenAI, tím lépe" a dodává, že zpřístupnit lokální AI běžným lidem je klíčové. u/This_Maintenance_834 to shrnuje z druhé strany: „Je úžasné, co moderní modely umí. Kluk bez akademického počítačového vzdělání dokáže dnes natrénovat vlastní LLM."

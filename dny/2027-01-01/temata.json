@@ -1,0 +1,321 @@
+{
+ "date": "2027-01-01",
+ "clanky": 35,
+ "temata": [
+  {
+   "title": "M5 Ultra Studio Cluster: 4× 512 GB RAM za 100 tisíc dolarů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yyks8x"
+   }
+  },
+  {
+   "title": "Microsoft TRELLIS.3: generování 3D geometrie agenty",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51148915"
+   }
+  },
+  {
+   "title": "4 TB necenzurovaných LLM na jednom disku: archiv pro všechny časy",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yytogl"
+   }
+  },
+  {
+   "title": "Je úzkým hrdlem softwaru poptávka, ne nabídka?",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51147917"
+   }
+  },
+  {
+   "title": "PewDiePie vydal Ajax-9B: doladěný Qwen 3.5 pro web a agenty",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yyjxmt"
+   }
+  },
+  {
+   "title": "Silicon Valley posedlost AI připomíná náboženství",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51147543"
+   }
+  },
+  {
+   "title": "Alibaba vydala SkyCUA: open-source GUI agent rychlejší než Skydive",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yz50xo"
+   }
+  },
+  {
+   "title": "Anthropic nelze změnit e-mail u osobního účtu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51145835"
+   }
+  },
+  {
+   "title": "Claude si sám pustil hudbu na spaní, uživatel nevěří vlastním očím",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yyt5t2"
+   }
+  },
+  {
+   "title": "Travis CI končí do července 2027",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51150413"
+   }
+  },
+  {
+   "title": "Varování z r/agi: běžní lidé mohou být trvale uzamčeni mimo historii",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yyrw3s"
+   }
+  },
+  {
+   "title": "Hračkový telefon z Amazonu měl skrytý program",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51144190"
+   }
+  },
+  {
+   "title": "OpenAI prý vyvrátila slabou i silnou hypotézu kosmické cenzury",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yyj3xf"
+   }
+  },
+  {
+   "title": "Frustrace ze Show HN ve věku AI",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51147905"
+   }
+  },
+  {
+   "title": "Petice: laboratoře by po vyřazení modelů měly uvolnit váhy pro lokální běh",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yylfdw"
+   }
+  },
+  {
+   "title": "SpaceX získává vlastnická práva k vstupům Grok",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51149357"
+   }
+  },
+  {
+   "title": "Robotika na strmé křivce: LLM kódovací agenti prý trojnásobí výkon robotů",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yymjif"
+   }
+  },
+  {
+   "title": "Novější Claude ochotněji přidá sledování uživatelů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51148557"
+   }
+  },
+  {
+   "title": "Qwen3 1.7B doladěný na 3 000 nejotravnějších komentářů z Redditu",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yyq13x"
+   }
+  },
+  {
+   "title": "Doktorand: můj problém řeší AI",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51144680"
+   }
+  },
+  {
+   "title": "Google v Gemini Live testuje Skydive pro Android: ovládání telefonu hlasem",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yynfde"
+   }
+  },
+  {
+   "title": "OoOpsie: vizualizátor out-of-order pipeline CPU",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51146566"
+   }
+  },
+  {
+   "title": "Predikce: dalším průlomem AI bude simulace a chemie",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yyndri"
+   }
+  },
+  {
+   "title": "AI není mimo kontrolu, její šéfové ano",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51141318"
+   }
+  },
+  {
+   "title": "Fizgig 10.0.2: Krea 2 dostává Fast Identity a LoRA izolaci pro MiniMax H3",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yytx2d"
+   }
+  },
+  {
+   "title": "Detekce řeči bez AI v 18 KiB C",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51152038"
+   }
+  },
+  {
+   "title": "Claude Code potřebuje režim „jdu se sprchovat“, říká uživatel",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yz7a8g"
+   }
+  },
+  {
+   "title": "37signals odhalil data 75 868 zákaznických účtů",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51147603"
+   }
+  },
+  {
+   "title": "Jak poznat, že váš agentní sandbox je skutečně sandbox",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yyzko9"
+   }
+  },
+  {
+   "title": "Crusader Kings III a přiznání použití AI",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51148392"
+   }
+  },
+  {
+   "title": "Půl roku s Claudem bez agentů a CLAUDE.md: chybí mi něco?",
+   "sources": [
+    "rd"
+   ],
+   "ids": {
+    "rd": "1yz1umi"
+   }
+  },
+  {
+   "title": "Cloudflare odstřihl platební platformu kvůli phishingu",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51150910"
+   }
+  },
+  {
+   "title": "Open Game Master: AI dungeon master pro D&D",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51141341"
+   }
+  },
+  {
+   "title": "Levné modely překonávají Opus 5.5 v kódování",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51141956"
+   }
+  },
+  {
+   "title": "Plaud přiznal kybernetický incident: uniklý záznamy, přepisy a AI shrnutí",
+   "sources": [
+    "hn"
+   ],
+   "ids": {
+    "hn": "51140232"
+   }
+  }
+ ]
+}

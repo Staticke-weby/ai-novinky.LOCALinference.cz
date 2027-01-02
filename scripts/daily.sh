@@ -173,7 +173,7 @@ if [[ $DRY -eq 1 ]]; then
   echo "seznam už vyšlých témat: $RECENT_FILE"
   echo "nejdřív bych spustil: python3 scripts/$COLLECT_SCRIPT $DATE"
   [[ $PUBLISH -eq 1 ]] && echo "po generování bych publikoval: python3 scripts/publish-docs.py $REL_DIR"
-  echo "spustil bych (v $PROJECT_DIR): $OPENCODE_BIN run --auto --model '$MODEL' --title '$TITLE' \"\$(cat '$PROMPT_FILE')\""
+  echo "spustil bych (v $PROJECT_DIR): $OPENCODE_BIN run --auto --archived --model '$MODEL' --title '$TITLE' \"\$(cat '$PROMPT_FILE')\""
   exit 0
 fi
 
@@ -198,7 +198,9 @@ if [[ "$COLLECT_CODE" -ne 0 ]]; then
   exit "$COLLECT_CODE"
 fi
 
-( cd "$PROJECT_DIR" && "$OPENCODE_BIN" run --auto --model "$MODEL" --title "$TITLE" "$(cat "$PROMPT_FILE")" ) 2>&1 | tee -a "$LOG"
+# --archived: session se vytvoří archivovaná, takže se neplete do seznamu sessions
+# (v DB zůstává kvůli dohledatelnosti běhu).
+( cd "$PROJECT_DIR" && "$OPENCODE_BIN" run --auto --archived --model "$MODEL" --title "$TITLE" "$(cat "$PROMPT_FILE")" ) 2>&1 | tee -a "$LOG"
 echo "[$(date -Is)] hotovo $REL_DIR" | tee -a "$LOG"
 
 # Kontrola, že se do dne nevrátila témata z posledních 3 dnů. Jen varování:
